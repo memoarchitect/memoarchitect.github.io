@@ -49,6 +49,63 @@
       <section class="technical-section" id="memo">
         <div class="section-title">
           <p class="eyebrow">Ontology &middot; <code>@memoarchitect/ontology</code></p>
+          <h2>0.23.0</h2>
+        </div>
+        <h3>Breaking</h3>
+        <div class="detail-grid">
+          <article>
+            <small>Operational level</small>
+            <h2>The middle level is Operational</h2>
+            <p>
+              <code>SystemUseCase</code> is now <code>OperationalUseCase</code> and <code>SystemWorkflow</code> is now <code>OperationalWorkflow</code>; the abstract parent is <code>Workflow</code>. A model that types an element by an old name stops compiling.
+            </p>
+          </article>
+          <article>
+            <small>Workflows</small>
+            <h2>A workflow has no conditions</h2>
+            <p>
+              <code>entryCondition</code> and <code>completionCondition</code> leave workflows. Each scenario states where it starts and ends with <code>preCondition</code> and <code>postCondition</code>.
+            </p>
+          </article>
+        </div>
+        <h3>Added</h3>
+        <div class="detail-grid">
+          <article>
+            <small>Method</small>
+            <h2>The method is data</h2>
+            <p>
+              <code>MethodLayer</code> and <code>MethodWorkTask</code> declare the layers of the method map and the guided tasks in each.
+            </p>
+          </article>
+          <article>
+            <small>Rules</small>
+            <h2>Systems are defined in one package</h2>
+            <p>
+              <code>CR-ONT-106</code> to <code>CR-ONT-108</code>: a model's system definitions are in one package, and no usage is typed by <code>System</code> or <code>SystemOfSystems</code> itself.
+            </p>
+          </article>
+          <article>
+            <small>Views</small>
+            <h2>Label style in the layout</h2>
+            <p>
+              A port's name and a connector's label take a colour, size and weight, and any label can read bottom to top.
+            </p>
+          </article>
+        </div>
+        <div class="section-title">
+          <h2>0.22.0</h2>
+        </div>
+        <h3>Breaking</h3>
+        <div class="detail-grid">
+          <article>
+            <small>Identity</small>
+            <h2>A definition's name is its label</h2>
+            <p>
+              Every definition carries its readable name as <code>@MemoIdentity { :&gt;&gt; label = &hellip;; }</code>. The concern definitions' <code>name</code> and <code>description</code> attributes are gone: the description is <code>doc</code>.
+            </p>
+          </article>
+        </div>
+        <div class="section-title">
           <h2>0.21.0</h2>
         </div>
         <h3>Breaking</h3>
@@ -144,6 +201,36 @@
       <section class="technical-section" id="memo-tools">
         <div class="section-title">
           <p class="eyebrow">Tools &middot; <code>@memoarchitect/tools</code></p>
+          <h2>0.23.0</h2>
+        </div>
+        <h3>Breaking</h3>
+        <div class="detail-grid">
+          <article>
+            <small>Ontology</small>
+            <h2>Follows the ontology</h2>
+            <p>
+              A model that types an element by <code>SystemUseCase</code> or <code>SystemWorkflow</code>, or sets a workflow's conditions, fails to compile. Ids keep their prefixes.
+            </p>
+          </article>
+        </div>
+        <h3>Added</h3>
+        <div class="detail-grid">
+          <article>
+            <small>Guide</small>
+            <h2>The method map from the ontology</h2>
+            <p>
+              The guide reads the method's layers and guided tasks from the ontology.
+            </p>
+          </article>
+          <article>
+            <small>Writers</small>
+            <h2>Guided work is written natively</h2>
+            <p>
+              Use cases, workflows, scenarios, function trees, functional flows and allocations are edited and written as native SysML.
+            </p>
+          </article>
+        </div>
+        <div class="section-title">
           <h2>0.21.0</h2>
         </div>
         <h3>Breaking</h3>
@@ -281,6 +368,36 @@
       <section class="technical-section" id="memo-architect">
         <div class="section-title">
           <p class="eyebrow">Architect &middot; <code>@memoarchitect/architect</code></p>
+          <h2>0.23.0</h2>
+        </div>
+        <h3>Breaking</h3>
+        <div class="detail-grid">
+          <article>
+            <small>Navigation</small>
+            <h2>Guided Pathways replaces the Guide</h2>
+            <p>
+              The Guide page and Method panel are replaced by the method map; <code>/guide</code> opens it. It is experimental: run with <code>--experimental</code> or turn on Guided Pathways.
+            </p>
+          </article>
+        </div>
+        <h3>Added</h3>
+        <div class="detail-grid">
+          <article>
+            <small>Pathways</small>
+            <h2>Guided layer workbenches</h2>
+            <p>
+              Each layer opens a workbench scoped to one system: context, use cases, workflows and scenarios, functions, logical, implementation and deployment.
+            </p>
+          </article>
+          <article>
+            <small>Canvas</small>
+            <h2>Style labels</h2>
+            <p>
+              Style a port's name and a connector's label, turn a label to read bottom to top, and drag a connector's label.
+            </p>
+          </article>
+        </div>
+        <div class="section-title">
           <h2>0.20.0</h2>
         </div>
         <h3>Added</h3>
