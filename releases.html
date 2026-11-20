@@ -49,6 +49,19 @@
       <section class="technical-section" id="memo">
         <div class="section-title">
           <p class="eyebrow">Ontology &middot; <code>@memoarchitect/ontology</code></p>
+          <h2>0.24.0</h2>
+        </div>
+        <h3>Breaking</h3>
+        <div class="detail-grid">
+          <article>
+            <small>Method</small>
+            <h2>Allocation kinds are a list</h2>
+            <p>
+              A method task's <code>taskAllocationKind</code> is now <code>taskAllocationKinds</code>. The Functional tree task lists where a system function may be allocated; the realization task lists where a component function goes. A methodology that sets the old attribute stops compiling.
+            </p>
+          </article>
+        </div>
+        <div class="section-title">
           <h2>0.23.0</h2>
         </div>
         <h3>Breaking</h3>
@@ -201,6 +214,60 @@
       <section class="technical-section" id="memo-tools">
         <div class="section-title">
           <p class="eyebrow">Tools &middot; <code>@memoarchitect/tools</code></p>
+          <h2>0.24.0</h2>
+        </div>
+        <h3>Breaking</h3>
+        <div class="detail-grid">
+          <article>
+            <small>MCP</small>
+            <h2>AI tools propose, you apply</h2>
+            <p>
+              The MCP server's <code>memo_create_element</code>, which wrote straight to the source, is gone. With <code>--write</code> a tool proposes changes with the Model Assistant's tools, and each waits until it is applied in Architect.
+            </p>
+          </article>
+        </div>
+        <h3>Fixed</h3>
+        <div class="detail-grid">
+          <article>
+            <small>Validation</small>
+            <h2>One rule set everywhere</h2>
+            <p>
+              <code>memo_validate</code> over MCP, <code>memo ask</code>, <code>memo dhf</code> and a static viewer run the project's effective rule set, the one <code>memo validate</code> and Architect run.
+            </p>
+          </article>
+          <article>
+            <small>MCP</small>
+            <h2><code>mcp init</code> registers a server that starts</h2>
+            <p>
+              It registered a <code>memo mcp</code> command that does not exist; it now registers <code>memo-architect mcp</code>.
+            </p>
+          </article>
+        </div>
+        <h3>Added</h3>
+        <div class="detail-grid">
+          <article>
+            <small>MCP</small>
+            <h2>More for AI tools to read</h2>
+            <p>
+              The method guide per layer, allocation, interfaces, change impact, views, and a session scoped to one system; answers link into Architect; a prompt for each method step; the model as resources.
+            </p>
+          </article>
+          <article>
+            <small>CI</small>
+            <h2><code>check-change</code></h2>
+            <p>
+              <code>memo-architect check-change --base main</code> reports what a change reaches, breaking interface changes and new findings, and fails a build on what <code>--fail-on</code> names.
+            </p>
+          </article>
+          <article>
+            <small>Agents</small>
+            <h2>The model as text</h2>
+            <p>
+              <code>llms.txt</code> and <code>model.md</code> beside a static build.
+            </p>
+          </article>
+        </div>
+        <div class="section-title">
           <h2>0.23.0</h2>
         </div>
         <h3>Breaking</h3>
@@ -368,6 +435,43 @@
       <section class="technical-section" id="memo-architect">
         <div class="section-title">
           <p class="eyebrow">Architect &middot; <code>@memoarchitect/architect</code></p>
+          <h2>0.24.0</h2>
+        </div>
+        <h3>Added</h3>
+        <div class="detail-grid">
+          <article>
+            <small>Settings</small>
+            <h2>Jupyter and AI tools in one place</h2>
+            <p>
+              Start, restart and stop JupyterLab and choose its program; connect Claude Code, Cursor and VS Code, check each connection, and open the model in VS Code or Cursor.
+            </p>
+          </article>
+          <article>
+            <small>AI Tools</small>
+            <h2>Pending changes</h2>
+            <p>
+              What AI coding tools propose waits under AI Tools &rsaquo; Pending changes until you apply or discard it.
+            </p>
+          </article>
+          <article>
+            <small>Assistant</small>
+            <h2>Answers as it writes</h2>
+            <p>
+              The Model Assistant streams its answer, links the elements it names, and reads the method, allocation, interfaces and change impact.
+            </p>
+          </article>
+        </div>
+        <h3>Changed</h3>
+        <div class="detail-grid">
+          <article>
+            <small>Features</small>
+            <h2>On for everyone, switchable</h2>
+            <p>
+              AI Tools, Guided Pathways and Custom Dashboards are on by default; anyone can switch one off in Settings &rsaquo; Features.
+            </p>
+          </article>
+        </div>
+        <div class="section-title">
           <h2>0.23.0</h2>
         </div>
         <h3>Breaking</h3>
