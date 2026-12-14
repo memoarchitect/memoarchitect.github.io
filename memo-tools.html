@@ -26,28 +26,19 @@
       <a class="back-link" href="/">&larr; Back to overview</a>
       <section class="detail-hero">
         <p class="eyebrow">Layer 03 &middot; Tools <span class="wip-badge">Published preview</span></p>
-        <h1>Parse, check, generate<span>.</span></h1>
+        <h1>Compile, validate, report<span>.</span></h1>
         <p class="lede">
-          A Langium-based model engine and CLI parse text-first SysML v2 into a
-          semantic graph, then run domain rules and closure checks. Run
-          <code>memo validate</code> in CI, and each change produces a defined
-          re-review scope.
+          SysML v2 compilation, semantic model builder, rule validator, and CLI
+          for MEMO. Run <code>memo compile</code> and <code>memo validate</code>
+          locally or in CI with <code>sysml-toolkit</code>, SysIDE, or OpenSysML.
         </p>
         <div class="hero-actions">
           <a class="btn-primary" href="#install">Install from npm</a>
           <a class="btn-secondary" href="https://memoarchitect.com/memo-tools/">Documentation</a>
-          <a class="btn-secondary" href="https://github.com/memoarchitect/memo-tools">GitHub repository</a>
+          <a class="btn-secondary" href="https://github.com/memoarchitect/memo/tree/main/packages/tools">GitHub repository</a>
           <a class="btn-secondary" href="https://www.npmjs.com/package/@memoarchitect/tools">View on npm</a>
         </div>
       </section>
-
-      <aside class="stability-notice" aria-label="Experimental release notice">
-        <strong>0.15.0 is an experimental release.</strong>
-        It adds support for the OpenSysML compiler alongside SysIDE. The OpenSysML
-        path is new and has had less use, and some of what it enables (such as the
-        compact transport form) is not switched on yet. The next version will be
-        more stable. Pin an exact version.
-      </aside>
 
       <aside class="stability-notice" aria-label="Pre-1.0 stability notice">
         <strong>Pre-1.0 stability notice.</strong>
@@ -68,7 +59,7 @@
             <span class="terminal-dot"></span>
             <span class="terminal-title">terminal</span>
           </div>
-          <pre class="terminal-body"><span class="t-prompt">$</span> <span class="t-cmd">npm install --save-exact @memoarchitect/tools@0.26.2</span>
+          <pre class="terminal-body"><span class="t-prompt">$</span> <span class="t-cmd">npm install --save-exact @memoarchitect/tools@0.26.3</span>
 <span class="t-prompt">$</span> <span class="t-cmd">npx memo --help</span></pre>
         </div>
         <p>
@@ -97,12 +88,13 @@
           </p>
         </article>
         <article>
-          <small>Artifact generation</small>
-          <h2>Documents as generated views</h2>
+          <small>Standards coverage</small>
+          <h2>Trace rules to regulatory clauses</h2>
           <p>
-            Generate DHF artifacts. Import/export: Enterprise Architect, Cameo,
-            OWL, CSV. Safety and regulatory artifacts with provenance, version
-            stamping, and deterministic outputs.
+            Run <code>memo validate --standards</code> to inspect ISO 14971,
+            IEC 62304, and IEC 62366-1 clause coverage claimed by your model.
+            Project authoring, DHF generation, and packaging live in
+            <a href="memo-architect.html">MEMO Architect</a>.
           </p>
         </article>
       </section>
@@ -119,8 +111,8 @@
             <span class="terminal-dot"></span>
             <span class="terminal-title">terminal</span>
           </div>
-          <pre class="terminal-body"><span class="t-prompt">$</span> <span class="t-cmd">cd examples/gpca-pump && memo dev</span>
-<span class="t-out">&rarr; live model + validation at localhost</span>
+          <pre class="terminal-body"><span class="t-prompt">$</span> <span class="t-cmd">memo compile .</span>
+<span class="t-out">&rarr; compiled SysML v2 model with selected toolchain</span>
 
 <span class="t-prompt">$</span> <span class="t-cmd">memo validate</span>
 <span class="t-err">CR-MED-001</span>  Hazard must have &ge;1 risk control       <span class="t-dim">(ISO 14971)</span>
@@ -164,7 +156,7 @@
           <a href="memo-architect.html">Architect</a>
           <a href="releases.html">Release notes</a>
           <a href="https://memoarchitect.com/memo-tools/">Documentation</a>
-          <a href="https://github.com/memoarchitect/memo-tools">GitHub repository</a>
+          <a href="https://github.com/memoarchitect/memo/tree/main/packages/tools">GitHub repository</a>
         </div>
         <div class="footer-copy">MIT License &middot; MEMO Tools 0.6.6</div>
       </div>
