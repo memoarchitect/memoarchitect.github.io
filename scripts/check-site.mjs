@@ -18,7 +18,7 @@ const packagePages = {
     packageName: '@memoarchitect/tools',
     version: pkg.memoVersions.tools,
     docsUrl: 'https://memoarchitect.com/memo-tools/',
-    repoUrl: 'https://github.com/memoarchitect/memo-tools',
+    repoUrl: 'https://github.com/memoarchitect/memo/tree/main/packages/tools',
     npmUrl: 'https://www.npmjs.com/package/@memoarchitect/tools',
   },
   'memo-architect.html': {
