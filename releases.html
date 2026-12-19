@@ -38,17 +38,54 @@
         </p>
       </section>
 
-      <aside class="stability-notice" aria-label="Experimental release notice">
-        <strong>0.15.0 is an experimental release.</strong>
-        It adds support for the OpenSysML compiler alongside SysIDE. The OpenSysML
-        path is new and has had less use, and some of what it enables (such as the
-        compact transport form) is not switched on yet. The next version will be
-        more stable. Pin an exact version.
+      <aside class="stability-notice" aria-label="Release notice">
+        <strong>0.30 is the current release.</strong>
+        This page gives the main changes. For every release, with migration steps, read the
+        <a href="https://memoarchitect.com/memo/release-notes/">ontology and tools release notes</a>
+        and the <a href="https://memoarchitect.com/memo-architect/release-notes/">Architect release notes</a>.
+        Pin an exact version.
       </aside>
 
       <section class="technical-section" id="memo">
         <div class="section-title">
           <p class="eyebrow">Ontology &middot; <code>@memoarchitect/ontology</code></p>
+          <h2>0.30.1</h2>
+        </div>
+        <h3>Breaking</h3>
+        <div class="detail-grid">
+          <article>
+            <small>Functional layer</small>
+            <h2>End-to-end budgets name their data</h2>
+            <p>
+              <code>FunctionalFlow::endToEndLatencyBudgetMs</code> is deprecated. Set <code>latencyBudgetMs</code> on an <code>EndToEndFlow</code> that names <code>data</code>, <code>sourceFunction</code> and <code>sinkFunction</code>. <code>CR-ONT-131</code> reports the old attribute.
+            </p>
+          </article>
+        </div>
+        <h3>Added</h3>
+        <div class="detail-grid">
+          <article>
+            <small>Functional layer</small>
+            <h2>Data flow from functions</h2>
+            <p>
+              MEMO works out the data flow from the <code>in</code> and <code>out</code> items of functions, through parts at any depth. <code>CR-ONT-132</code> to <code>CR-ONT-137</code> report unfed inputs, ambiguous sources, uncarried links, steps out of order, unmapped fields and budgets below the sum of their hops.
+            </p>
+          </article>
+          <article>
+            <small>Data</small>
+            <h2>Data mappings</h2>
+            <p>
+              <code>DataMapping</code> binds each field of a carrier, such as a message or a file, to the part of the data that it holds.
+            </p>
+          </article>
+          <article>
+            <small>Guides</small>
+            <h2>Model hardware, software and ROS 2</h2>
+            <p>
+              New how-to guides show ports, nested ports, connectors, item flows, processes, containers and ROS 2 topics.
+            </p>
+          </article>
+        </div>
+        <div class="section-title">
           <h2>0.24.0</h2>
         </div>
         <h3>Breaking</h3>
@@ -214,6 +251,33 @@
       <section class="technical-section" id="memo-tools">
         <div class="section-title">
           <p class="eyebrow">Tools &middot; <code>@memoarchitect/tools</code></p>
+          <h2>0.30.1</h2>
+        </div>
+        <h3>Changed</h3>
+        <div class="detail-grid">
+          <article>
+            <small>Package</small>
+            <h2>Tools live in the memo repository</h2>
+            <p>
+              <code>@memoarchitect/tools</code> is built and released from <a href="https://github.com/memoarchitect/memo/tree/main/packages/tools">memo/packages/tools</a>, together with the ontology.
+            </p>
+          </article>
+          <article>
+            <small>Quantities</small>
+            <h2>ISQ quantities in the package</h2>
+            <p>
+              0.30.1 ships the ISQ quantity definitions. An attribute typed by an ISQ quantity, such as a duration, is a quantity with its unit in an installed copy.
+            </p>
+          </article>
+          <article>
+            <small>Compiler</small>
+            <h2>Bindings and filters</h2>
+            <p>
+              A binding between the own features of a definition stays on those features. A view filter reads its metaclass from the typed parameter with every supported compiler.
+            </p>
+          </article>
+        </div>
+        <div class="section-title">
           <h2>0.24.0</h2>
         </div>
         <h3>Breaking</h3>
@@ -435,6 +499,33 @@
       <section class="technical-section" id="memo-architect">
         <div class="section-title">
           <p class="eyebrow">Architect &middot; <code>@memoarchitect/architect</code></p>
+          <h2>0.30.0</h2>
+        </div>
+        <h3>Added</h3>
+        <div class="detail-grid">
+          <article>
+            <small>Home</small>
+            <h2>Systems, books and a launcher</h2>
+            <p>
+              Start at Home and choose a system to browse its architecture, documents and books. The <strong>Launcher</strong> in the Tools menu opens the MEMO examples in one scrolling row.
+            </p>
+          </article>
+          <article>
+            <small>Diagrams</small>
+            <h2>Trace data</h2>
+            <p>
+              Trace data through the functions that take and give it, inspect the payload of a flow on its connector, and move between layers.
+            </p>
+          </article>
+          <article>
+            <small>IBD editor</small>
+            <h2>Routing is kept</h2>
+            <p>
+              A connector keeps its routing type when you leave the view right after you change it.
+            </p>
+          </article>
+        </div>
+        <div class="section-title">
           <h2>0.24.0</h2>
         </div>
         <h3>Added</h3>
