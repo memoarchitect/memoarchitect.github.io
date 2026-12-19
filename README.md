@@ -1,35 +1,53 @@
 # MEMO Architect website
 
-The public website for [memoarchitect.com](https://memoarchitect.com). It
-introduces the MEMO product family and directs visitors to the appropriate
-product guide:
+This repository holds the public website at
+[memoarchitect.com](https://memoarchitect.com). The website introduces the
+MEMO product family and links each product to its guide.
 
-- **MEMO Ontology** — typed SysML v2 vocabulary and modeling guidance for
-  medical-device engineering.
-- **MEMO Tools** — model parsing, validation, closure checks, and artifact
-  generation.
-- **MEMO Architect** — visual review views for diagrams, traceability,
-  scenarios, DSM, and DHF work.
+## Pages and live sites
+
+| URL | What it shows |
+|---|---|
+| [memoarchitect.com](https://memoarchitect.com/) | The overview of MEMO |
+| [memoarchitect.com/memo.html](https://memoarchitect.com/memo.html) | MEMO Ontology: the typed SysML v2 vocabulary and modeling guidance for medical-device engineering |
+| [memoarchitect.com/memo-tools.html](https://memoarchitect.com/memo-tools.html) | MEMO Tools: compile a model and check it against the MEMO rules |
+| [memoarchitect.com/memo-architect.html](https://memoarchitect.com/memo-architect.html) | MEMO Architect: diagrams, traceability, books and DHF documents |
+| [memoarchitect.com/releases.html](https://memoarchitect.com/releases.html) | The main changes in each release |
+
+Other repositories publish these sites under the same domain:
+
+| URL | Source |
+|---|---|
+| [memoarchitect.com/memo](https://memoarchitect.com/memo/) | The ontology and tools documentation, from [memo](https://github.com/memoarchitect/memo) |
+| [memoarchitect.com/memo-architect](https://memoarchitect.com/memo-architect/) | The Architect documentation, from [memo-architect](https://github.com/memoarchitect/memo-architect) |
+| [memoarchitect.com/memo-gpca-example](https://memoarchitect.com/memo-gpca-example/) | The live GPCA infusion pump model, from [memo-gpca-example](https://github.com/memoarchitect/memo-gpca-example) |
+| [memoarchitect.com/memo-surgical-robotics-example](https://memoarchitect.com/memo-surgical-robotics-example/) | The live surgical robot and robot cell models, from [memo-surgical-robotics-example](https://github.com/memoarchitect/memo-surgical-robotics-example) |
 
 ## Development
 
-The site is static HTML, CSS, and assets. No build step is required for local
-review; open `index.html` through a local web server.
+The site is static HTML, CSS and assets. It has no build step. To examine it
+locally, open `index.html` through a local web server.
 
-Run the repository check before publishing:
+Before you publish, run the repository check:
 
 ```bash
 npm run check
 ```
 
+The check makes sure that each product page has the install command for the
+version in `package.json`, and that all local links resolve.
+
 ## Publishing
 
-GitHub Pages serves the `main` branch from the repository root. The `CNAME`
-file configures the production domain and must remain at the repository root.
+GitHub Pages serves the `main` branch from the repository root. A push to
+`main` publishes the site. The `CNAME` file sets the production domain.
+
+CAUTION: Keep `CNAME` at the repository root. If you move or delete it, the
+site stops at memoarchitect.com.
 
 ## Release alignment
 
-The website version follows MEMO Architect’s release version. The
-`memo-meta/scripts/check-release-versions.sh` check verifies the intended
-release alignment while allowing MEMO Ontology and MEMO Tools to have
-independent patch versions within the same major/minor compatibility line.
+The website version is the same as the MEMO Architect version.
+`memo-meta/scripts/check-release-versions.sh` examines this alignment. MEMO
+Ontology and MEMO Tools can have a different patch version, but all three
+products must have the same major and minor version.
