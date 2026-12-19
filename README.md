@@ -39,8 +39,9 @@ version in `package.json`, and that all local links resolve.
 
 ## Publishing
 
-GitHub Pages serves the `main` branch from the repository root. A push to
-`main` publishes the site. The `CNAME` file sets the production domain.
+GitHub Pages serves the `main` branch from the repository root. A rule on
+`main` accepts changes only from a pull request. When you merge a pull
+request, GitHub Pages publishes the site. The `CNAME` file sets the production domain.
 
 CAUTION: Keep `CNAME` at the repository root. If you move or delete it, the
 site stops at memoarchitect.com.
