@@ -525,6 +525,21 @@
       <section class="technical-section" id="memo-architect">
         <div class="section-title">
           <p class="eyebrow">Architect &middot; <code>@memoarchitect/architect</code></p>
+          <h2>0.30.4</h2>
+        </div>
+        <h3>Fixed</h3>
+        <div class="detail-grid">
+          <article>
+            <small>Offline viewer</small>
+            <h2>Share models without exposing local file paths</h2>
+            <p>
+              Source references now use paths relative to the project or ontology package.
+              Moving the project to another folder keeps its content revision unchanged.
+              Export older viewers again with <code>memo-architect view</code> and replace shared copies to remove local paths.
+            </p>
+          </article>
+        </div>
+        <div class="section-title">
           <h2>0.30.3</h2>
         </div>
         <h3>Changed</h3>
