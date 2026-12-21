@@ -1,10 +1,10 @@
 {
   "name": "@memo/website",
-  "version": "0.30.3",
+  "version": "0.30.4",
   "memoVersions": {
     "ontology": "0.30.2",
     "tools": "0.30.2",
-    "architect": "0.30.3"
+    "architect": "0.30.4"
   },
   "private": true,
   "description": "Static product website for the MEMO stack",
