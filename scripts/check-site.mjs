@@ -47,6 +47,10 @@ for (const name of htmlFiles) {
   if (product && !html.includes(product.npmUrl)) {
     failures.push(`${name}: missing its npm package URL ${product.npmUrl}`);
   }
+  const footer = html.slice(html.indexOf('<footer'));
+  if (product && !footer.includes(` ${product.version}`)) {
+    failures.push(`${name}: the footer does not name version ${product.version}`);
+  }
   if (product && !html.includes('Pre-1.0 stability notice.')) {
     failures.push(`${name}: missing the pre-1.0 stability notice`);
   }

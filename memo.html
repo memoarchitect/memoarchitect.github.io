@@ -82,7 +82,7 @@
           <pre class="terminal-body"><span class="t-prompt">$</span> <span class="t-cmd">npm install --save-exact @memoarchitect/ontology@0.30.2</span></pre>
         </div>
         <p>
-          Requires Node.js 20 or later. This content-only package provides the
+          Requires Node.js 26 or later. This content-only package provides the
           portable SysML v2 ontology and methodology; it contains no runtime engine.
           <a href="https://www.npmjs.com/package/@memoarchitect/ontology">View the package on npm</a>.
         </p>
@@ -96,17 +96,18 @@
             Safety-relevant concepts are typed definitions and usages with regulator-relevant attributes:
             IntendedUse, ReasonablyForeseeableMisuse, SafetyRelatedCharacteristic,
             HazardCause, Hazard, SequenceOfEvents, HazardousSituation, Harm, Risk,
-            RiskControlMeasure, ResidualRisk, Benefit, Requirement, Architecture,
-            Behavior, VerificationCase, and Evidence.
+            RiskControlMeasure, ResidualRisk, Benefit, Requirement, SystemFunction,
+            LogicalComponent, VerificationCase, and MemoEvidence.
           </p>
         </article>
         <article>
           <small>Semantic links</small>
           <h2>What the links mean</h2>
           <p>
-            Every relation is a native SysML v2 <code>connection def</code> &mdash;
-            its name is the verb, its typed ends carry the roles. DerivesFrom,
-            SatisfiedBy, MitigatesHazard, VerifiedBy, ProducesEvidence.
+            MEMO uses SysML v2's own relationships, such as satisfy, verify and
+            allocate, where the language has them. It adds typed relationships
+            where it does not: DerivesFrom, Mitigates, RealizedBy, ProducesEvidence.
+            The name is the verb, and the typed ends carry the roles.
           </p>
         </article>
         <article>
@@ -137,7 +138,7 @@
             <p>Needs and requirements, safety risk, cybersecurity, human factors, verification, validation, and their evidence.</p>
           </div>
           <div class="pkg-item" style="border-left-color: #8971dc">
-            <h3>memo::artifacts &middot; compliance</h3>
+            <h3>memo::artifacts</h3>
             <span class="pkg-label">Controlled outputs</span>
             <p>Artifact definitions, change and postmarket records, document views, and ISO 14971 risk-management-file content.</p>
           </div>
@@ -152,7 +153,7 @@
             <p>Profiles, patterns, rules, workflows, gates, archetypes, and project-specific method resolution.</p>
           </div>
           <div class="pkg-item" style="border-left-color: #3ec98b">
-            <h3>memo::rules &middot; viewpoints</h3>
+            <h3>memo::rules &middot; viewpoints &middot; middleware</h3>
             <span class="pkg-label">Checks and review projections</span>
             <p>Closure, coverage, cross-layer, lifecycle, ontology, and quantitative rules plus reusable diagram and document views grouped by viewpoint.</p>
           </div>
@@ -167,19 +168,19 @@
         <div class="link-table">
           <div class="link-row">
             <span class="link-domain">Requirement</span>
-            <span class="link-names">DerivesFrom &middot; SatisfiedBy &middot; DerivesInto</span>
+            <span class="link-names">DerivesFrom &middot; satisfy (native)</span>
           </div>
           <div class="link-row">
             <span class="link-domain">Function</span>
-            <span class="link-names">AllocatedTo</span>
+            <span class="link-names">allocate (native)</span>
           </div>
           <div class="link-row">
             <span class="link-domain">Interface</span>
-            <span class="link-names">Realizes &middot; CrossesTrustBoundary &middot; BindsToInterface</span>
+            <span class="link-names">CrossesTrustBoundary &middot; BindsToInterface</span>
           </div>
           <div class="link-row">
             <span class="link-domain">Verification</span>
-            <span class="link-names">VerifiedBy &middot; ProducesEvidence &middot; Validates &middot; IncludedIn</span>
+            <span class="link-names">verify (native) &middot; ProducesEvidence &middot; Validates</span>
           </div>
           <div class="link-row">
             <span class="link-domain">Risk</span>
@@ -208,7 +209,7 @@
           </article>
           <article>
             <h3>Rules &amp; gates</h3>
-            <p>ElementUsageRule and RelationUsageRule carry a RuleStrengthKind; WorkflowSteps and QualityGate exit criteria.</p>
+            <p>ElementUsageRule and RelationUsageRule carry a RuleStrengthKind; MethodologyWorkflowSteps and QualityGate exit criteria.</p>
           </article>
           <article>
             <h3>Project binding</h3>
@@ -232,7 +233,7 @@
           <a href="https://memoarchitect.com/memo/">Documentation</a>
           <a href="https://github.com/memoarchitect/memo">GitHub repository</a>
         </div>
-        <div class="footer-copy">MIT License &middot; MEMO Ontology 0.6.4</div>
+        <div class="footer-copy">MIT License &middot; MEMO Ontology 0.30.2</div>
       </div>
     </footer>
   <!-- Statcounter (invisible): page-view counts for memoarchitect.com -->

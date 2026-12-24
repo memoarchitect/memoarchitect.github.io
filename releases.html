@@ -46,6 +46,54 @@
         Pin an exact version.
       </aside>
 
+      <section class="technical-section" id="next-release">
+        <div class="section-title">
+          <p class="eyebrow">Not yet published</p>
+          <h2>Next release</h2>
+        </div>
+        <h3>Breaking</h3>
+        <div class="detail-grid">
+          <article>
+            <small>Deployment</small>
+            <h2>Deployment relations renamed</h2>
+            <p>
+              <code>BuildsInto</code> becomes <code>PackagedIn</code>, <code>DeployedOn</code> becomes <code>RunsOn</code>, and <code>DeploysTo</code> becomes <code>DeployedOn</code>. Rename <code>DeployedOn</code> first. Containment replaces <code>HostedBy</code>.
+            </p>
+          </article>
+          <article>
+            <small>Clinical and operational layers</small>
+            <h2>Scenarios and steps have a level</h2>
+            <p>
+              A clinical workflow uses <code>ClinicalScenario</code> and <code>ClinicalStep</code>. A use case states <code>useCaseStatement</code>, which was <code>goalStatement</code>.
+            </p>
+          </article>
+        </div>
+        <h3>Added</h3>
+        <div class="detail-grid">
+          <article>
+            <small>Logical layer</small>
+            <h2>States and behavior trees</h2>
+            <p>
+              State machines move to the logical layer, and <code>BehaviorTree</code> is new. <code>InvokesFunction</code> links a state or a node to the function it invokes.
+            </p>
+          </article>
+          <article>
+            <small>Cybersecurity</small>
+            <h2>Attack surface and triage</h2>
+            <p>
+              Architect works out the entry points of a system from its architecture and records the decision on each vulnerability. It exports OpenVEX, and draft tables based on SPECTRA.
+            </p>
+          </article>
+          <article>
+            <small>Hardware and software</small>
+            <h2>Port types and API calls</h2>
+            <p>
+              Physical ports have types for the technology they use. <code>APICall</code> records a call to a SOUP item and the versions it was checked against.
+            </p>
+          </article>
+        </div>
+      </section>
+
       <section class="technical-section" id="memo">
         <div class="section-title">
           <p class="eyebrow">Ontology &middot; <code>@memoarchitect/ontology</code></p>
