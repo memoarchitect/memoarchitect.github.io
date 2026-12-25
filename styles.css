@@ -1413,3 +1413,7 @@ h2 span {
   .topbar { position: static; flex-direction: column; align-items: flex-start; }
   .topbar nav { justify-content: flex-start; }
 }
+
+/* Prevent long inline code tokens in release cards from overflowing narrow viewports. */
+article, .section-head, .eyebrow { min-width: 0; }
+article h2, article p, .eyebrow, code { overflow-wrap: anywhere; }
