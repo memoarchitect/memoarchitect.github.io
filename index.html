@@ -71,30 +71,35 @@
 
       <section class="problem">
         <div class="problem-copy">
-          <p class="eyebrow">Why teams get stuck</p>
-          <h2>Your design evolves daily. Your documents don&rsquo;t.</h2>
+          <p class="eyebrow">The problem</p>
+          <h2>Medical devices are complex systems. Most teams still manage them as disconnected text.</h2>
           <p>
-            Requirements-only ALM tools and spreadsheets link text to text, blind to
-            the real design. Change one sensor interface or software module, and your
-            diagrams, Excel ICDs, ISO 14971 risk tables, and Word DHF quietly disagree.
+            A modern medical device spans clinical workflows, hardware assemblies,
+            embedded firmware, application software, UI screens, cybersecurity boundaries,
+            and third-party SOUP &mdash; built by parallel teams moving on different cadences.
           </p>
           <p>
-            Without architecture at the center, teams can&rsquo;t answer the hardest audit
-            question: <em>where is this risk control actually implemented, and what broke
-            when we changed it?</em>
+            Yet engineering evidence is scattered across Word docs, Visio diagrams,
+            Excel ICDs, PLM BOMs, SBOMs, and requirements-only ALM tools that only link
+            flat text to flat text. None of them understand the actual architecture:
+            which subsystem owns a function, which port carries a safety-critical signal,
+            or which ISO 14971 risk control breaks when a module changes.
           </p>
           <p>
-            Legacy MBSE tools promised to fix this &mdash; but locked your architecture
-            inside proprietary binary databases that only a few specialists can open.
+            So before every design freeze, 510(k), PMA, or EU MDR audit, senior engineers
+            stop building product for weeks to reconstruct traceability and DHF alignment
+            by hand. Meanwhile, legacy desktop MBSE tools lock architecture inside proprietary
+            binary databases that cannot live in Git, cannot federate PLM/CI/test data,
+            and cannot be read by clinical or RA/QA reviewers.
           </p>
         </div>
         <div class="evidence-map" aria-label="Evidence drift map">
-          <div class="map-title">Where medical-device teams lose weeks</div>
-          <div class="map-row"><b>Design &amp; ICD drift</b><span>Diagrams and Excel ICDs fall behind hardware and software</span></div>
-          <div class="map-row"><b>Risk &amp; DHF gaps</b><span>ISO 14971 controls drift from requirements and tests</span></div>
-          <div class="map-row"><b>Siloed teams</b><span>Clinical, SW, HW, cyber, and RA/QA work from different copies</span></div>
-          <div class="map-row"><b>Audit fire drills</b><span>Traceability matrices get rebuilt by hand before submission</span></div>
-          <div class="map-callout">The audit question: which evidence is still valid today?</div>
+          <div class="map-title">Why compliance breaks when design moves</div>
+          <div class="map-row"><b>Architecture blind spots</b><span>ALM tools link text to text without knowing which component implements a control</span></div>
+          <div class="map-row"><b>Cross-tool fragmentation</b><span>PLM BOMs, SBOMs, ICDs, risk sheets, and test logs never share one model</span></div>
+          <div class="map-row"><b>Silent DHF drift</b><span>One interface or software update invalidates diagrams, risks, and tests quietly</span></div>
+          <div class="map-row"><b>Walled-garden MBSE</b><span>Legacy binary tools lock out Git, CI automation, and non-specialist reviewers</span></div>
+          <div class="map-callout">The question every auditor asks: prove what changed, what it affected, and what evidence is still valid.</div>
         </div>
       </section>
 
