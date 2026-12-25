@@ -51,8 +51,8 @@ for (const name of htmlFiles) {
   if (product && !footer.includes(` ${product.version}`)) {
     failures.push(`${name}: the footer does not name version ${product.version}`);
   }
-  if (product && !html.includes('Pre-1.0 stability notice.')) {
-    failures.push(`${name}: missing the pre-1.0 stability notice`);
+  if (product && !html.includes('1.0 stability guarantee.')) {
+    failures.push(`${name}: missing the 1.0 stability guarantee notice`);
   }
   if (html.includes('memoarchitect.github.io')) {
     failures.push(`${name}: use the canonical memoarchitect.com documentation URL`);
