@@ -238,8 +238,52 @@ h2 span {
 
 .cover-actions {
   display: flex;
+  flex-wrap: wrap;
   gap: 14px;
   margin-top: 36px;
+}
+
+.repo-strip {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+  margin-top: 22px;
+}
+
+.repo-strip-label {
+  color: rgba(255, 255, 255, 0.52);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  margin-right: 4px;
+}
+
+.repo-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 11px;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.16);
+  background: rgba(255, 255, 255, 0.05);
+  color: rgba(255, 255, 255, 0.86);
+  font-size: 0.8rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background 140ms ease, border-color 140ms ease, color 140ms ease;
+}
+
+.repo-pill:hover {
+  background: rgba(255, 255, 255, 0.14);
+  border-color: var(--teal);
+  color: #ffffff;
+}
+
+.repo-pill svg {
+  flex: none;
+  opacity: 0.85;
 }
 
 .cover-meta {
