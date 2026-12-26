@@ -19,6 +19,10 @@
         <a href="memo-architect.html">architect</a>
         <a href="releases.html">releases</a>
         <a href="https://memoarchitect.com/memo-tools/" class="nav-docs">documentation</a>
+        <a href="https://memoarchitect.com/blog/">blog</a>
+        <a href="https://memoarchitect.com/community/">community</a>
+        <a href="https://github.com/memoarchitect/community/discussions/categories/announcements">announcements</a>
+        <a href="https://github.com/memoarchitect">GitHub</a>
       </nav>
     </header>
 
@@ -40,11 +44,11 @@
         </div>
       </section>
 
-      <aside class="stability-notice" aria-label="Pre-1.0 stability notice">
-        <strong>Pre-1.0 stability notice.</strong>
-        MEMO Tools and the ontology APIs may change before 1.0. Use a tagged release
-        and an exact npm version for reproducible projects instead of tracking
-        <code>main</code> or a floating version range.
+      <aside class="stability-notice" aria-label="1.0 stability guarantee">
+        <strong>1.0 stability guarantee.</strong>
+        MEMO Tools 1.0.0 follows Semantic Versioning (SemVer). CLI commands, compiled JSON schemas,
+        and validation rules remain backwards-compatible across 1.x releases; pin an exact version
+        for reproducible CI and regulatory builds.
       </aside>
 
       <section class="technical-section" id="install">
@@ -59,7 +63,7 @@
             <span class="terminal-dot"></span>
             <span class="terminal-title">terminal</span>
           </div>
-          <pre class="terminal-body"><span class="t-prompt">$</span> <span class="t-cmd">npm install --save-exact @memoarchitect/tools@0.30.2</span>
+          <pre class="terminal-body"><span class="t-prompt">$</span> <span class="t-cmd">npm install --save-exact @memoarchitect/tools@1.0.0</span>
 <span class="t-prompt">$</span> <span class="t-cmd">npx memo --help</span></pre>
         </div>
         <p>
@@ -82,7 +86,7 @@
           <small>Closure checks</small>
           <h2>Compile the safety argument</h2>
           <p>
-            Run native KerML closure and consistency checks &mdash; errors, warnings,
+            Run closure and consistency rules &mdash; errors, warnings,
             completeness. Find gaps before design review or audit. Make closure
             visible to software, systems, risk, and V&V at once.
           </p>
@@ -114,14 +118,13 @@
           <pre class="terminal-body"><span class="t-prompt">$</span> <span class="t-cmd">memo compile .</span>
 <span class="t-out">&rarr; compiled SysML v2 model with selected toolchain</span>
 
-<span class="t-prompt">$</span> <span class="t-cmd">memo validate</span>
-<span class="t-err">CR-MED-001</span>  Hazard must have &ge;1 risk control       <span class="t-dim">(ISO 14971)</span>
-            Missing mitigation: hazAirInLine
-<span class="t-err">CR-MED-003</span>  Risk control must be verified           <span class="t-dim">(ISO 14971 &sect;7.4)</span>
-            Missing verification: rcDoorOpenAlarm
-<span class="t-warn">CR-MED-004</span>  Pre-mitigation risk must be assessed    <span class="t-dim">(ISO 14971)</span>
+<span class="t-prompt">$</span> <span class="t-cmd">memo validate .</span>
+Model: 27 elements, 22 relationships
+Errors (1):
+  <span class="t-err">&#10006; [CR-MED-001]</span> Hazard/Undetected temperature deviation: ISO 14971 requires
+    each identified hazard to have risk control measures.
 
-<span class="t-out">Result: 2 errors &middot; 1 warning &middot; thread HZ-001 closed</span></pre>
+<span class="t-out">Overall: 96% (25/26 elements complete)</span></pre>
         </div>
         <div class="technical-grid" style="margin-top: 36px">
           <article>
@@ -129,16 +132,16 @@
             <p>Load ontology and methodology packages, parse project SysML, resolve relationships, and build a queryable evidence graph.</p>
           </article>
           <article>
-            <h3>Change impact analysis</h3>
-            <p>Use structural dependencies, behavior links, and verification links to propose a defensible re-review and re-verification scope.</p>
+            <h3>Rules</h3>
+            <p>Evaluate the closure, coverage, cross-layer, lifecycle and quantitative rules of the ontology and of the project, and report each finding with its element.</p>
           </article>
           <article>
-            <h3>DSM &amp; DHF generation</h3>
-            <p>Generate dependency structure matrices, design history file views, and completeness dashboards from the model.</p>
+            <h3>Reports for CI</h3>
+            <p>Write the result as text, JSON or JUnit, so that a build fails on an error before merge or release.</p>
           </article>
           <article>
-            <h3>Import &amp; export</h3>
-            <p>Enterprise Architect, Cameo, OWL, CSV. CI validation before merge or release. Future connectors for ALM, QMS, and test systems.</p>
+            <h3>In MEMO Architect</h3>
+            <p>Change impact, structure matrices, design history file documents, and import and export are in <a href="memo-architect.html">MEMO Architect</a>.</p>
           </article>
         </div>
       </section>
@@ -156,9 +159,12 @@
           <a href="memo-architect.html">Architect</a>
           <a href="releases.html">Release notes</a>
           <a href="https://memoarchitect.com/memo-tools/">Documentation</a>
+          <a href="https://memoarchitect.com/blog/">Blog</a>
+          <a href="https://memoarchitect.com/community/">Community &amp; Discussions</a>
+          <a href="https://github.com/memoarchitect/community/discussions/categories/announcements">Announcements</a>
           <a href="https://github.com/memoarchitect/memo/tree/main/packages/tools">GitHub repository</a>
         </div>
-        <div class="footer-copy">MIT License &middot; MEMO Tools 0.6.6</div>
+        <div class="footer-copy">MIT License &middot; MEMO Tools 1.0.0</div>
       </div>
     </footer>
   <!-- Statcounter (invisible): page-view counts for memoarchitect.com -->

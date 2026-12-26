@@ -19,6 +19,10 @@
         <a href="memo-architect.html">architect</a>
         <a href="releases.html">releases</a>
         <a href="https://memoarchitect.com/memo-tools/" class="nav-docs">documentation</a>
+        <a href="https://memoarchitect.com/blog/">blog</a>
+        <a href="https://memoarchitect.com/community/">community</a>
+        <a href="https://github.com/memoarchitect/community/discussions/categories/announcements">announcements</a>
+        <a href="https://github.com/memoarchitect">GitHub</a>
       </nav>
     </header>
 
@@ -39,16 +43,77 @@
       </section>
 
       <aside class="stability-notice" aria-label="Release notice">
-        <strong>0.30 is the current release.</strong>
+        <strong>1.0.0 is the current stable release.</strong>
         This page gives the main changes. For every release, with migration steps, read the
         <a href="https://memoarchitect.com/memo/release-notes/">ontology and tools release notes</a>
         and the <a href="https://memoarchitect.com/memo-architect/release-notes/">Architect release notes</a>.
-        Pin an exact version.
+        All three packages follow Semantic Versioning across 1.x.
       </aside>
+
+      <section class="technical-section" id="release-1-0">
+        <div class="section-title">
+          <p class="eyebrow">Stable release &middot; Semantic Versioning</p>
+          <h2>MEMO 1.0.0</h2>
+        </div>
+        <h3>Breaking</h3>
+        <div class="detail-grid">
+          <article>
+            <small>Deployment</small>
+            <h2>Deployment relations renamed</h2>
+            <p>
+              <code>BuildsInto</code> becomes <code>PackagedIn</code>, <code>DeployedOn</code> becomes <code>RunsOn</code>, and <code>DeploysTo</code> becomes <code>DeployedOn</code>. Rename <code>DeployedOn</code> first. Containment replaces <code>HostedBy</code>.
+            </p>
+          </article>
+          <article>
+            <small>Clinical and operational layers</small>
+            <h2>Scenarios and steps have a level</h2>
+            <p>
+              A clinical workflow uses <code>ClinicalScenario</code> and <code>ClinicalStep</code>. A use case states <code>useCaseStatement</code>, which was <code>goalStatement</code>.
+            </p>
+          </article>
+        </div>
+        <h3>Added</h3>
+        <div class="detail-grid">
+          <article>
+            <small>Logical layer</small>
+            <h2>States and behavior trees</h2>
+            <p>
+              State machines move to the logical layer, and <code>BehaviorTree</code> is new. <code>InvokesFunction</code> links a state or a node to the function it invokes.
+            </p>
+          </article>
+          <article>
+            <small>Cybersecurity</small>
+            <h2>Attack surface and triage</h2>
+            <p>
+              Architect works out the entry points of a system from its architecture and records the decision on each vulnerability. It exports OpenVEX, and draft tables based on SPECTRA.
+            </p>
+          </article>
+          <article>
+            <small>Hardware and software</small>
+            <h2>Port types and API calls</h2>
+            <p>
+              Physical ports have types for the technology they use. <code>APICall</code> records a call to a SOUP item and the versions it was checked against.
+            </p>
+          </article>
+        </div>
+      </section>
 
       <section class="technical-section" id="memo">
         <div class="section-title">
           <p class="eyebrow">Ontology &middot; <code>@memoarchitect/ontology</code></p>
+          <h2>1.0.0</h2>
+        </div>
+        <h3>Added &amp; Stabilized</h3>
+        <div class="detail-grid">
+          <article>
+            <small>1.0 Stability</small>
+            <h2>First stable SysML v2 medical-device ontology</h2>
+            <p>
+              Locks core layer vocabulary, deployment relations (<code>PackagedIn</code>, <code>RunsOn</code>, <code>DeployedOn</code>), clinical/operational scenarios, <code>TestWorkflow</code>/<code>TestScenario</code> with <code>TestCategoryKind</code> and <code>TestLevelKind</code>, and opt-in extensions (<code>clinical</code>, <code>anatomy</code>, <code>messaging</code>, <code>ros</code>) under Semantic Versioning.
+            </p>
+          </article>
+        </div>
+        <div class="section-title">
           <h2>0.30.2</h2>
         </div>
         <h3>Changed</h3>
@@ -264,6 +329,19 @@
       <section class="technical-section" id="memo-tools">
         <div class="section-title">
           <p class="eyebrow">Tools &middot; <code>@memoarchitect/tools</code></p>
+          <h2>1.0.0</h2>
+        </div>
+        <h3>Added &amp; Stabilized</h3>
+        <div class="detail-grid">
+          <article>
+            <small>Compiler &amp; Validation</small>
+            <h2>Stable CLI, lockfile verification, and 1.0 rule suite</h2>
+            <p>
+              Stabilizes <code>memo compile</code>, <code>memo validate</code>, <code>memo query</code>, and <code>memo toolchain</code> across <code>sysml-toolkit</code> and <code>syside</code>, with incremental compilation caching and full 1.0 ontology conformance rules.
+            </p>
+          </article>
+        </div>
+        <div class="section-title">
           <h2>0.30.2</h2>
         </div>
         <h3>Changed</h3>
@@ -525,6 +603,19 @@
       <section class="technical-section" id="memo-architect">
         <div class="section-title">
           <p class="eyebrow">Architect &middot; <code>@memoarchitect/architect</code></p>
+          <h2>1.0.0</h2>
+        </div>
+        <h3>Added &amp; Stabilized</h3>
+        <div class="detail-grid">
+          <article>
+            <small>Workbench</small>
+            <h2>Per-system workspaces, Focus Mode, and BOM/SBOM importers</h2>
+            <p>
+              Scopes Logical, Software, Hardware, Interfaces, UI Screens, SOUP, and DHF by System of Systems and constituent system; adds dedicated V&amp;V Test Workflows &amp; Function Coverage views with <code>TestCategoryKind</code>/<code>TestLevelKind</code> filters and inline <code>ExercisesFunction</code> linking, Nested System Explorer Focus Mode, dedicated Glossary &amp; Acronyms, Hardware BOM JSON import, CycloneDX SBOM import, and MCP server integration.
+            </p>
+          </article>
+        </div>
+        <div class="section-title">
           <h2>0.30.4</h2>
         </div>
         <h3>Fixed</h3>
@@ -777,6 +868,9 @@
           <a href="memo-architect.html">Architect</a>
           <a href="releases.html">Release notes</a>
           <a href="https://memoarchitect.com/memo-tools/">Documentation</a>
+          <a href="https://memoarchitect.com/blog/">Blog</a>
+          <a href="https://memoarchitect.com/community/">Community &amp; Discussions</a>
+          <a href="https://github.com/memoarchitect/community/discussions/categories/announcements">Announcements</a>
           <a href="https://github.com/memoarchitect/memo/tree/main/packages/tools">GitHub repository</a>
         </div>
         <div class="footer-copy">MIT License &middot; Release notes</div>

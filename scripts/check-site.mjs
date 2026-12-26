@@ -47,8 +47,12 @@ for (const name of htmlFiles) {
   if (product && !html.includes(product.npmUrl)) {
     failures.push(`${name}: missing its npm package URL ${product.npmUrl}`);
   }
-  if (product && !html.includes('Pre-1.0 stability notice.')) {
-    failures.push(`${name}: missing the pre-1.0 stability notice`);
+  const footer = html.slice(html.indexOf('<footer'));
+  if (product && !footer.includes(` ${product.version}`)) {
+    failures.push(`${name}: the footer does not name version ${product.version}`);
+  }
+  if (product && !html.includes('1.0 stability guarantee.')) {
+    failures.push(`${name}: missing the 1.0 stability guarantee notice`);
   }
   if (html.includes('memoarchitect.github.io')) {
     failures.push(`${name}: use the canonical memoarchitect.com documentation URL`);

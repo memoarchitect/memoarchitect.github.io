@@ -48,7 +48,6 @@ site stops at memoarchitect.com.
 
 ## Release alignment
 
-The website version is the same as the MEMO Architect version.
-`memo-meta/scripts/check-release-versions.sh` examines this alignment. MEMO
-Ontology and MEMO Tools can have a different patch version, but all three
-products must have the same major and minor version.
+The website version matches the MEMO Architect version. MEMO Ontology and MEMO
+Tools can have a different patch version, but all three packages align on major
+and minor versions.
