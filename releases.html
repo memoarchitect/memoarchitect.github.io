@@ -43,12 +43,74 @@
       </section>
 
       <aside class="stability-notice" aria-label="Release notice">
-        <strong>1.0.0 is the current stable release.</strong>
+        <strong>1.1.0 is the current stable release.</strong>
         This page gives the main changes. For every release, with migration steps, read the
         <a href="https://memoarchitect.com/memo/release-notes/">ontology and tools release notes</a>
         and the <a href="https://memoarchitect.com/memo-architect/release-notes/">Architect release notes</a>.
         All three packages follow Semantic Versioning across 1.x.
       </aside>
+
+      <section class="technical-section" id="release-1-1">
+        <div class="section-title">
+          <p class="eyebrow">Stable release &middot; Semantic Versioning</p>
+          <h2>MEMO 1.1.0</h2>
+        </div>
+        <p>
+          Update Tools and Architect together: <code>npm install -g @memoarchitect/tools @memoarchitect/architect</code>.
+          Architect 1.0.0 cannot read the document templates of MEMO 1.1.0.
+        </p>
+        <h3>Breaking</h3>
+        <div class="detail-grid">
+          <article>
+            <small>Documents</small>
+            <h2>No generated documents without a project document</h2>
+            <p>
+              <code>memo dhf review-packet</code>, and <code>memo export dhf</code> in a project without documents, write no files. They say how to start a document. The page <code>/documents/legacy</code> is gone.
+            </p>
+          </article>
+          <article>
+            <small>Queries</small>
+            <h2><code>kind:</code> includes the more specific kinds</h2>
+            <p>
+              A <code>memo-query</code> also reads the kinds that specialize the one it names, so an existing table can show more rows. Name the kinds to leave out in <code>except:</code>.
+            </p>
+          </article>
+        </div>
+        <h3>Security</h3>
+        <div class="detail-grid">
+          <article>
+            <small>Architect</small>
+            <h2>Only its own page can use Architect</h2>
+            <p>
+              In 1.0.0, any website open in the same browser could read and change the model while Architect ran, and <code>dhf preview</code> could be opened from other computers. Update to 1.1.0.
+            </p>
+          </article>
+        </div>
+        <h3>Added and fixed</h3>
+        <div class="detail-grid">
+          <article>
+            <small>Command line</small>
+            <h2>Every command starts with <code>memo</code></h2>
+            <p>
+              <code>memo-architect dev</code> is now <code>memo dev</code>, and the same for the other commands. <code>memo-architect</code> still works.
+            </p>
+          </article>
+          <article>
+            <small>Import and AI edits</small>
+            <h2>Import never writes over a file</h2>
+            <p>
+              Import keeps <code>status</code>. Edits that an AI tool proposes can be reviewed, applied and discarded again.
+            </p>
+          </article>
+          <article>
+            <small>Rules</small>
+            <h2>Ports state what they are</h2>
+            <p>
+              A warning, <code>CR-ONT-152</code>, names a port whose type is not logical, physical or software.
+            </p>
+          </article>
+        </div>
+      </section>
 
       <section class="technical-section" id="release-1-0">
         <div class="section-title">
