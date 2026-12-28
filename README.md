@@ -13,6 +13,7 @@ MEMO product family and links each product to its guide.
 | [memoarchitect.com/memo-tools.html](https://memoarchitect.com/memo-tools.html) | MEMO Tools: compile a model and check it against the MEMO rules |
 | [memoarchitect.com/memo-architect.html](https://memoarchitect.com/memo-architect.html) | MEMO Architect: diagrams, traceability, books and DHF documents |
 | [memoarchitect.com/releases.html](https://memoarchitect.com/releases.html) | The main changes in each release |
+| [memoarchitect.com/attributions.html](https://memoarchitect.com/attributions.html) | The sources and licenses of included content, and the standards, methods and tools MEMO is based on |
 
 Other repositories publish these sites under the same domain:
 
