@@ -1471,7 +1471,14 @@ article h2, article p, .eyebrow, code { overflow-wrap: anywhere; }
 /* ── Attributions page ── */
 
 .credit-grid {
+  grid-template-columns: repeat(2, 1fr);
   margin-top: 32px;
+}
+
+.credit-grid article:nth-child(4) { border-top-color: var(--orange); }
+
+@media (max-width: 920px) {
+  .credit-grid { grid-template-columns: 1fr; }
 }
 
 .credit-grid p strong {
