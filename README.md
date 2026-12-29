@@ -8,17 +8,25 @@ MEMO product family and links each product to its guide.
 
 | URL | What it shows |
 |---|---|
-| [memoarchitect.com](https://memoarchitect.com/) | The overview of MEMO, and where each kind of reader should go |
+| [memoarchitect.com](https://memoarchitect.com/) | A short landing page: what MEMO is, and three cards that lead to the main pages |
 | [memoarchitect.com/memo.html](https://memoarchitect.com/memo.html) | Ontology & Tools: the SysML v2 definitions, and the `memo` command that checks a model |
 | [memoarchitect.com/memo-architect.html](https://memoarchitect.com/memo-architect.html) | MEMO Architect: diagrams, traceability, books and DHF documents |
 | [memoarchitect.com/examples.html](https://memoarchitect.com/examples.html) | Examples & Case Studies: the complete device models and the small examples |
-| [memoarchitect.com/talks.html](https://memoarchitect.com/talks.html) | Talks & Articles: talks, slides and articles about MEMO |
+| [memoarchitect.com/talks.html](https://memoarchitect.com/talks.html) | Talks & Articles: talks, slides and articles, why MEMO exists, and the repositories |
 | [memoarchitect.com/releases.html](https://memoarchitect.com/releases.html) | The main changes in each release |
 | [memoarchitect.com/attributions.html](https://memoarchitect.com/attributions.html) | Attributions: the authors and licenses of included content, and the standards, methods and tools MEMO is based on |
 
 `memo-tools.html` redirects to the Ontology & Tools page, so that old links work.
 
 Every page has the same menu. When you change it, change it on every page.
+
+Every page except the home page has a side menu. `side-menu.js` lists the pages
+once, and reads the sections of the open page from the page itself: each
+`section` with an `id`.
+
+Pages link `styles.css` and `side-menu.js` with `?v=` and a hash of the content,
+so that a browser never combines a new page with an older copy. When you change
+one of the two files, `npm run check` gives the new address.
 
 Other repositories publish these sites under the same domain:
 
