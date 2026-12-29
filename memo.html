@@ -17,8 +17,8 @@
         <a href="memo.html" class="active" aria-current="page">Ontology &amp; Tools</a>
         <a href="memo-architect.html">Architect</a>
         <a href="examples.html">Examples &amp; Case Studies</a>
-        <a href="/#resources">Documentation</a>
-        <a href="https://memoarchitect.com/blog/">Blog</a>
+        <a href="talks-and-references.html">Talks &amp; References</a>
+        <a href="https://memoarchitect.com/memo/">Documentation</a>
         <a href="https://github.com/memoarchitect">GitHub</a>
       </nav>
     </header>
@@ -32,14 +32,16 @@
         </p>
         <div class="hero-actions">
           <a class="btn-primary" href="#install">Install</a>
+          <a class="btn-secondary" href="#ontology">The ontology</a>
+          <a class="btn-secondary" href="#tools">The tools</a>
           <a class="btn-secondary" href="https://memoarchitect.com/memo/">Documentation</a>
           <a class="btn-secondary" href="https://github.com/memoarchitect/memo">GitHub repository</a>
         </div>
       </section>
 
-      <section class="technical-section" id="choose">
+      <section class="technical-section" id="install">
         <div class="section-title">
-          <h2>What do I need?</h2>
+          <h2>What to install</h2>
         </div>
         <table class="data-table">
           <thead><tr><th scope="col">You want to</th><th scope="col">Install</th></tr></thead>
@@ -49,6 +51,40 @@
             <tr><th scope="row">Work with diagrams, traceability and documents</th><td data-label="Install"><a href="memo-architect.html#install">MEMO Architect</a> and the tools.</td></tr>
           </tbody>
         </table>
+        <p class="model-overview-lede">Requires Node.js 26 or later. Install in the folder of your device model, so the version stays with the model.</p>
+        <div class="install-grid">
+          <div>
+            <h3>Tools, with the ontology</h3>
+        <div class="terminal-block">
+          <div class="terminal-header">
+            <span class="terminal-dot"></span>
+            <span class="terminal-dot"></span>
+            <span class="terminal-dot"></span>
+            <span class="terminal-title">terminal</span>
+          </div>
+          <pre class="terminal-body"><span class="t-prompt">$</span> <span class="t-cmd">npm install --save-exact @memoarchitect/tools@1.1.0</span>
+<span class="t-prompt">$</span> <span class="t-cmd">npx memo --help</span></pre>
+        </div>
+            <p><a href="https://www.npmjs.com/package/@memoarchitect/tools">Tools on npm</a></p>
+          </div>
+          <div>
+            <h3>Ontology only</h3>
+        <div class="terminal-block">
+          <div class="terminal-header">
+            <span class="terminal-dot"></span>
+            <span class="terminal-dot"></span>
+            <span class="terminal-dot"></span>
+            <span class="terminal-title">terminal</span>
+          </div>
+          <pre class="terminal-body"><span class="t-prompt">$</span> <span class="t-cmd">npm install --save-exact @memoarchitect/ontology@1.1.0</span></pre>
+        </div>
+            <p><a href="https://www.npmjs.com/package/@memoarchitect/ontology">Ontology on npm</a></p>
+          </div>
+        </div>
+        <p class="fine-print">
+          <strong>1.0 stability guarantee.</strong> The ontology and tools follow Semantic Versioning. Definitions, relationships,
+          commands and rules stay backwards-compatible across 1.x releases. See the <a href="releases.html">release notes</a>.
+        </p>
       </section>
 
       <section class="technical-section" id="ontology">
@@ -156,46 +192,6 @@ Errors (1):
           </article>
         </div>
       </section>
-
-      <section class="technical-section" id="install">
-        <div class="section-title">
-          <h2>Install</h2>
-        </div>
-        <p class="model-overview-lede">Requires Node.js 26 or later. Install in the folder of your device model, so the version stays with the model.</p>
-        <div class="install-grid">
-          <div>
-            <h3>Tools, with the ontology</h3>
-        <div class="terminal-block">
-          <div class="terminal-header">
-            <span class="terminal-dot"></span>
-            <span class="terminal-dot"></span>
-            <span class="terminal-dot"></span>
-            <span class="terminal-title">terminal</span>
-          </div>
-          <pre class="terminal-body"><span class="t-prompt">$</span> <span class="t-cmd">npm install --save-exact @memoarchitect/tools@1.1.0</span>
-<span class="t-prompt">$</span> <span class="t-cmd">npx memo --help</span></pre>
-        </div>
-            <p><a href="https://www.npmjs.com/package/@memoarchitect/tools">Tools on npm</a></p>
-          </div>
-          <div>
-            <h3>Ontology only</h3>
-        <div class="terminal-block">
-          <div class="terminal-header">
-            <span class="terminal-dot"></span>
-            <span class="terminal-dot"></span>
-            <span class="terminal-dot"></span>
-            <span class="terminal-title">terminal</span>
-          </div>
-          <pre class="terminal-body"><span class="t-prompt">$</span> <span class="t-cmd">npm install --save-exact @memoarchitect/ontology@1.1.0</span></pre>
-        </div>
-            <p><a href="https://www.npmjs.com/package/@memoarchitect/ontology">Ontology on npm</a></p>
-          </div>
-        </div>
-        <p class="fine-print">
-          <strong>1.0 stability guarantee.</strong> The ontology and tools follow Semantic Versioning. Definitions, relationships,
-          commands and rules stay backwards-compatible across 1.x releases. See the <a href="releases.html">release notes</a>.
-        </p>
-      </section>
     </main>
 
     <footer class="site-footer">
@@ -215,11 +211,12 @@ Errors (1):
           <h2>Documentation</h2>
           <a href="https://memoarchitect.com/memo/">Ontology and tools docs</a>
           <a href="https://memoarchitect.com/memo-architect/">Architect docs</a>
-          <a href="https://memoarchitect.com/memo/case-studies/">Case studies</a>
+          <a href="https://memoarchitect.com/memo/getting-started/">Getting started</a>
           <a href="https://memoarchitect.com/blog/">Blog</a>
         </div>
         <div class="footer-group">
           <h2>Community</h2>
+          <a href="talks-and-references.html">Talks &amp; References</a>
           <a href="https://memoarchitect.com/community/">Community &amp; Discussions</a>
           <a href="https://github.com/memoarchitect/community/discussions/categories/announcements">Announcements</a>
           <a href="https://github.com/memoarchitect">GitHub</a>
