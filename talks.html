@@ -6,7 +6,7 @@
     <title>meMO Talks &amp; Articles</title>
     <meta name="description" content="Talks, slides and articles about MEMO, and where to read more.">
     <link rel="icon" type="image/png" href="assets/favicon.png">
-    <link rel="stylesheet" href="styles.css?v=6896938c79">
+    <link rel="stylesheet" href="styles.css?v=ff00eccb9c">
   </head>
   <body>
     <header class="topbar">
@@ -14,131 +14,157 @@
         <img src="assets/memo-mark.png" alt="" width="80" height="64">
       </a>
       <nav aria-label="Primary navigation">
-        <a href="memo.html">Ontology &amp; Tools</a>
-        <a href="memo-architect.html">Architect</a>
+        <div class="nav-group">
+          <a href="memo.html">Ontology &amp; Tools</a>
+          <button type="button" aria-expanded="false" aria-controls="nav-ontology" aria-label="More on Ontology and Tools"></button>
+          <ul id="nav-ontology">
+            <li><a href="memo.html#about">About</a></li>
+            <li><a href="memo.html#install">Install</a></li>
+            <li><a href="https://memoarchitect.com/memo/">Documentation</a></li>
+            <li><a href="https://memoarchitect.com/memo/getting-started/">Getting started</a></li>
+            <li><a href="https://github.com/memoarchitect/memo">GitHub repository</a></li>
+            <li><a href="releases.html">Release notes</a></li>
+          </ul>
+        </div>
+        <div class="nav-group">
+          <a href="memo-architect.html">Architect</a>
+          <button type="button" aria-expanded="false" aria-controls="nav-architect" aria-label="More on Architect"></button>
+          <ul id="nav-architect">
+            <li><a href="memo-architect.html#about">About</a></li>
+            <li><a href="memo-architect.html#install">Install</a></li>
+            <li><a href="https://memoarchitect.com/memo-architect/">Documentation</a></li>
+            <li><a href="https://github.com/memoarchitect/memo-architect">GitHub repository</a></li>
+          </ul>
+        </div>
         <a href="examples.html">Examples &amp; Case Studies</a>
         <a href="talks.html" class="active" aria-current="page">Talks &amp; Articles</a>
-        <a href="https://memoarchitect.com/memo/">Documentation</a>
+        <div class="nav-group">
+          <a href="community.html">Community</a>
+          <button type="button" aria-expanded="false" aria-controls="nav-community" aria-label="More on Community"></button>
+          <ul id="nav-community">
+            <li><a href="community.html">About</a></li>
+            <li><a href="https://github.com/orgs/memoarchitect/discussions">Discussions</a></li>
+            <li><a href="https://github.com/memoarchitect/community/discussions/categories/announcements">Announcements</a></li>
+            <li><a href="https://memoarchitect.com/blog/">Blog</a></li>
+          </ul>
+        </div>
         <a href="attributions.html">Attributions</a>
-        <a href="https://github.com/memoarchitect">GitHub</a>
       </nav>
     </header>
 
     <div class="page-layout">
-    <aside class="side-menu" role="navigation" aria-label="Pages and sections"></aside>
+    <aside class="side-menu" role="navigation" aria-label="Talks &amp; Articles">
+      <p>Talks &amp; Articles</p>
+      <ul>
+        <li><a href="https://memoarchitect.com/blog/">Engineering blog</a></li>
+        <li><a href="https://github.com/memoarchitect/community/discussions/categories/blog-discussions">Blog discussions</a></li>
+      </ul>
+    </aside>
     <main class="detail">
-      <section class="detail-hero">
+      <section class="detail-hero" id="about" aria-label="About">
+        <p class="eyebrow">Read and watch</p>
         <h1>Talks &amp; Articles<span>.</span></h1>
-        <p class="lede">For anyone new to MEMO: <a href="#why">why it exists</a>, a talk, slides and articles. For contributors: the <a href="#repositories">repositories</a> and the <a href="https://memoarchitect.com/community/">community</a>.</p>
+        <p class="lede">Articles on why medical device safety starts with the architecture, a talk, and its slides.</p>
       </section>
 
-      <section class="talks" id="talks" aria-label="Talks and articles">
-        <a class="stack-card" href="https://www.youtube.com/watch?v=fGEGZoKZZOA">
+      <section class="technical-section" id="articles">
+        <div class="section-title">
+          <h2>Articles</h2>
+        </div>
+        <div class="articles">
+        <a class="article-card" href="https://memoarchitect.com/blog/articles/introducing-memo-1-0-and-memo-architect/">
+          <img src="assets/article-memo-1-0.webp" width="2000" height="1125" alt="The design changed. What evidence is still valid?" loading="lazy">
+          <span>
+            <small>Blog</small>
+            <b>Introducing MEMO 1.0 and MEMO Architect</b>
+            <span>Why MEMO exists, what it is, and how to start with one use case. Medical device safety depends on how the parts of a system work together.</span>
+          </span>
+        </a>
+        </div>
+        <p class="after-terminal"><a href="https://memoarchitect.com/blog/">All articles on the engineering blog</a></p>
+      </section>
+
+      <section class="technical-section" id="talks">
+        <div class="section-title">
+          <h2>Talks</h2>
+        </div>
+        <div class="talks">
+        <a class="talk" href="https://www.youtube.com/watch?v=fGEGZoKZZOA">
+          <span class="cover-tile tone-blue"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7Z"/></svg><b>Architecture Modeling as Code</b></span>
           <small>Video</small>
-          <h2>Medical Device Architecture Modeling as Code</h2>
+          <h3>Medical Device Architecture Modeling as Code</h3>
           <p>Somesh Kashyap presents ontology-backed safety assurance and the MEMO approach.</p>
         </a>
-        <a class="stack-card" href="assets/resources/MEMO_Introduction.pdf">
+        <a class="talk" href="assets/resources/MEMO_Introduction.pdf">
+          <span class="cover-tile tone-teal"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v12H3zM12 16v4M8 20h8"/></svg><b>meMO Introduction</b></span>
           <small>Slides, PDF</small>
-          <h2>meMO Introduction</h2>
+          <h3>meMO Introduction</h3>
           <p>System-as-Code Fest 2026. 34 slides on the ontology, the methodology, the GPCA example and adoption.</p>
         </a>
-        <a class="stack-card" href="https://memoarchitect.com/blog/articles/introducing-memo-1-0-and-memo-architect/">
-          <small>Blog</small>
-          <h2>Introducing MEMO 1.0 and MEMO Architect</h2>
-          <p>Why medical device safety depends on how the parts of a system work together.</p>
-        </a>
+        </div>
       </section>
+      <script type="module">
+        // Sections that moved to the Ontology & Tools page.
+        const moved = { '#why': 'why', '#repositories': 'repositories', '#more': 'repositories' }[location.hash];
+        if (moved) location.replace(`memo.html#${moved}`);
 
-      <section class="technical-section" id="why">
-        <div class="section-title">
-          <h2>Why MEMO</h2>
-        </div>
-        <div class="why">
-          <div>
-            <h3>One change can quietly break the evidence</h3>
-          <p>
-            A medical device combines clinical workflows, hardware, firmware, software, screens, cybersecurity boundaries and SOUP,
-            built by teams that work in parallel. The evidence is spread over documents, drawings, spreadsheets and tools that link text to text.
-          </p>
-          <p>
-            Before a design freeze, a 510(k), a PMA or an EU MDR audit, engineers rebuild the traceability by hand.
-            The auditor asks what changed, what it affected and which evidence is still valid.
-          </p>
-          </div>
-        <a class="problem-figure" href="assets/architecture-centric-development.svg" aria-label="Open the full-size picture of architecture-centric development">
-          <img
-            src="assets/architecture-centric-development.svg"
-            alt="Architecture-centric medical device development: building the system and assuring the system both connect to a central MEMO model"
-            loading="lazy"
-          >
-        </a>
-        </div>
-        <div class="plain-grid four problem-causes">
-          <article><h3>Architecture is not visible</h3><p>Requirements tools do not know which component implements a control.</p></article>
-          <article><h3>Tools are separate</h3><p>BOMs, SBOMs, interface documents, risk sheets and test logs never share one model.</p></article>
-          <article><h3>Documents go out of date</h3><p>One interface or software update makes diagrams, risks and tests invalid, and nothing reports it.</p></article>
-          <article><h3>Models are locked in</h3><p>Binary model files do not work with Git or CI, and reviewers cannot open them.</p></article>
-        </div>
-        <h3 class="credit-heading">MEMO connects every safety claim to the architecture</h3>
-        <p class="chain">Need &rarr; Requirement &rarr; Architecture &rarr; Behavior &rarr; Risk control &rarr; Verification &rarr; Evidence &rarr; View</p>
-      </section>
-
-      <section class="technical-section" id="more">
-        <div class="section-title">
-          <h2>Read more</h2>
-        </div>
-        <ul class="example-list">
-          <li><a href="https://memoarchitect.com/blog/">Engineering blog</a><span>Articles on SysML v2 modeling, ISO 14971 safety threads, IEC 62304 assurance and the MEMO architecture.</span></li>
-          <li><a href="https://memoarchitect.com/memo/tutorials/">Tutorials</a><span>Build a first model, one step at a time.</span></li>
-          <li><a href="https://memoarchitect.com/community/">Community &amp; Discussions</a><span>Ask questions, share modeling conventions and propose changes.</span></li>
-          <li><a href="https://github.com/memoarchitect/community/discussions/categories/announcements">Announcements</a><span>Releases, ontology updates and the roadmap.</span></li>
-        </ul>
-      </section>
-
-      <section class="technical-section" id="repositories">
-        <div class="section-title">
-          <h2>Repositories</h2>
-        </div>
-        <ul class="example-list">
-          <li><a href="https://github.com/memoarchitect/memo">memo</a><span>The ontology and methodology in SysML v2, with small examples. The <a href="https://github.com/memoarchitect/memo/tree/main/packages/tools">tools</a> are in <code>packages/tools</code>.</span></li>
-          <li><a href="https://github.com/memoarchitect/memo-architect">memo-architect</a><span>The web app for diagrams, traceability, scenarios, structure matrices, validation and document review.</span></li>
-          <li><a href="https://github.com/memoarchitect/memo-gpca-example">memo-gpca-example</a><span>The model of the GPCA infusion pump.</span></li>
-          <li><a href="https://github.com/memoarchitect/memo-surgical-robotics-example">memo-surgical-robotics-example</a><span>The models of the surgical robot and the robot cell.</span></li>
-          <li><a href="https://github.com/memoarchitect/community">community</a><span>Questions, proposals and <a href="https://github.com/memoarchitect/community/discussions/categories/announcements">announcements</a> in GitHub Discussions.</span></li>
-          <li><a href="https://github.com/memoarchitect">All repositories</a><span>The MEMO organization on GitHub.</span></li>
-        </ul>
-      </section>
+        // The three newest articles. The page holds the first one, and the feed of the blog names the rest.
+        const articles = document.querySelector('.articles');
+        const [written] = articles.children;
+        try {
+          const feed = new DOMParser().parseFromString(await (await fetch('/blog/feed.xml')).text(), 'text/xml');
+          const newest = [...feed.querySelectorAll('item')].slice(0, 3).map((item) => {
+            const [title, link, date] = ['title', 'link', 'pubDate'].map((tag) => item.querySelector(tag).textContent);
+            if (link === written.href) return written;
+            const card = written.cloneNode(true);
+            card.href = new URL(link, 'https://memoarchitect.com/blog/').href;
+            const cover = document.createElement('span');
+            cover.className = 'cover-tile tone-purple';
+            card.querySelector('img').replaceWith(cover);
+            card.querySelector('b').textContent = title;
+            card.querySelector('span span').textContent = new Date(date).toLocaleDateString('en', { dateStyle: 'long', timeZone: 'UTC' });
+            return card;
+          });
+          if (newest.length) articles.replaceChildren(...newest);
+        } catch { /* Without the feed, the article on the page stays. */ }
+      </script>
     </main>
     </div>
 
     <footer class="site-footer">
       <div class="footer-inner">
         <div class="footer-brand">
-          <img src="assets/memo-mark.png" alt="" width="80" height="64">
-          <span>meMO</span>
+          <img src="assets/memo-mark.png" alt="meMO" width="80" height="64">
         </div>
         <div class="footer-group">
-          <h2>Product</h2>
+          <h2>Ontology</h2>
           <a href="memo.html">Ontology &amp; Tools</a>
-          <a href="memo-architect.html">Architect</a>
-          <a href="examples.html">Examples &amp; Case Studies</a>
+          <a href="https://memoarchitect.com/memo/">Documentation</a>
+          <a href="https://memoarchitect.com/memo/getting-started/">Getting started</a>
+          <a href="https://github.com/memoarchitect/memo">GitHub repository</a>
           <a href="releases.html">Release notes</a>
         </div>
         <div class="footer-group">
-          <h2>Documentation</h2>
-          <a href="https://memoarchitect.com/memo/">Ontology and tools docs</a>
-          <a href="https://memoarchitect.com/memo-architect/">Architect docs</a>
-          <a href="https://memoarchitect.com/memo/getting-started/">Getting started</a>
+          <h2>Architect</h2>
+          <a href="memo-architect.html">MEMO Architect</a>
+          <a href="https://memoarchitect.com/memo-architect/">Documentation</a>
+          <a href="memo-architect.html#install">Install</a>
+          <a href="https://github.com/memoarchitect/memo-architect">GitHub repository</a>
+          <a href="https://memoarchitect.com/memo-architect/release-notes/">Release notes</a>
+        </div>
+        <div class="footer-group">
+          <h2>Explore</h2>
+          <a href="examples.html">Examples &amp; Case Studies</a>
+          <a href="talks.html">Talks &amp; Articles</a>
           <a href="https://memoarchitect.com/blog/">Blog</a>
+          <a href="attributions.html">Attributions</a>
         </div>
         <div class="footer-group">
           <h2>Community</h2>
-          <a href="talks.html">Talks &amp; Articles</a>
-          <a href="https://memoarchitect.com/community/">Community &amp; Discussions</a>
+          <a href="community.html">About the community</a>
+          <a href="https://github.com/orgs/memoarchitect/discussions">Discussions</a>
           <a href="https://github.com/memoarchitect/community/discussions/categories/announcements">Announcements</a>
-          <a href="https://github.com/memoarchitect">GitHub</a>
-          <a href="attributions.html">Attributions</a>
+          <a href="community.html#join-a-conversation">Contribute</a>
         </div>
         <div class="footer-copy">MIT License &middot; MEMO 1.1.0</div>
       </div>
@@ -152,6 +178,7 @@
   <script type="text/javascript" src="https://www.statcounter.com/counter/counter.js" async></script>
   <noscript><img src="https://c.statcounter.com/13358161/0/22784a47/1/" alt="" width="1" height="1" style="position:absolute;left:-9999px" referrerpolicy="no-referrer-when-downgrade"></noscript>
   <!-- End of Statcounter -->
-    <script type="module" src="side-menu.js?v=2ab6f28ea6"></script>
+    <script type="module" src="side-menu.js?v=3897ba24a7"></script>
+    <script type="module" src="top-menu.js?v=4a1b0a8351"></script>
   </body>
 </html>
