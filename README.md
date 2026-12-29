@@ -12,9 +12,9 @@ MEMO product family and links each product to its guide.
 | [memoarchitect.com/memo.html](https://memoarchitect.com/memo.html) | Ontology & Tools: the SysML v2 definitions, and the `memo` command that checks a model |
 | [memoarchitect.com/memo-architect.html](https://memoarchitect.com/memo-architect.html) | MEMO Architect: diagrams, traceability, books and DHF documents |
 | [memoarchitect.com/examples.html](https://memoarchitect.com/examples.html) | Examples & Case Studies: the complete device models and the small examples |
-| [memoarchitect.com/talks-and-references.html](https://memoarchitect.com/talks-and-references.html) | Talks & References: talks, slides and articles, and the standards, methods and tools MEMO is based on |
+| [memoarchitect.com/talks.html](https://memoarchitect.com/talks.html) | Talks & Articles: talks, slides and articles about MEMO |
 | [memoarchitect.com/releases.html](https://memoarchitect.com/releases.html) | The main changes in each release |
-| [memoarchitect.com/attributions.html](https://memoarchitect.com/attributions.html) | Attributions: the authors and licenses of included content |
+| [memoarchitect.com/attributions.html](https://memoarchitect.com/attributions.html) | Attributions: the authors and licenses of included content, and the standards, methods and tools MEMO is based on |
 
 `memo-tools.html` redirects to the Ontology & Tools page, so that old links work.
 
