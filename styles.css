@@ -838,3 +838,34 @@ nav a { color: rgba(255, 255, 255, 0.76); font-size: 0.92rem; }
   .data-table td,
   .examples-table th:first-child { display: block; width: auto; padding: 2px 0; border: 0; }
 }
+
+/* ── One left and right edge for the bar, the content and the footer ── */
+
+:root { --gutter: max(76px, calc((100% - 1288px) / 2)); }
+main.detail { max-width: none; box-shadow: none; }
+.topbar,
+.cover,
+.stack-section,
+.problem,
+.detail,
+.footer-inner { padding-inline: var(--gutter); }
+.footer-inner { max-width: none; }
+
+.topbar { min-height: 84px; }
+.brand { gap: 14px; font-size: 1.35rem; }
+.brand img,
+.footer-brand img { display: block; width: auto; height: 64px; filter: brightness(1.35); }
+.footer-brand { gap: 12px; font-size: 1.1rem; }
+[id] { scroll-margin-top: 104px; }
+
+@media (max-width: 1120px) {
+  :root { --gutter: 28px; }
+  .topbar { padding-block: 10px; }
+}
+
+@media (max-width: 720px) {
+  :root { --gutter: 18px; }
+  .topbar { gap: 8px; }
+  .brand img { height: 56px; }
+  [id] { scroll-margin-top: 16px; }
+}
