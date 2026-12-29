@@ -1,0 +1,255 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>meMO Attributions | Sources and licenses</title>
+    <meta name="description" content="The authors, sources and licenses of the content in meMO, and the standards, methods and tools it is based on.">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="MEMO home">
+        <img src="assets/memo-mark.png" alt="" width="80" height="64">
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="memo.html">Ontology &amp; Tools</a>
+        <a href="memo-architect.html">Architect</a>
+        <a href="examples.html">Examples &amp; Case Studies</a>
+        <a href="talks.html">Talks &amp; Articles</a>
+        <a href="https://memoarchitect.com/memo/">Documentation</a>
+        <a href="attributions.html" class="active" aria-current="page">Attributions</a>
+        <a href="https://github.com/memoarchitect">GitHub</a>
+      </nav>
+    </header>
+
+    <main class="detail">
+      <section class="detail-hero">
+        <h1>Attributions<span>.</span></h1>
+        <p class="lede">
+          MEMO is available under the MIT License. It includes work by other authors and builds on
+          published standards, methods and tools. This page names them.
+        </p>
+      </section>
+
+      <table class="data-table needs-table attribution-needs">
+        <thead><tr><th scope="col">You need to</th><th scope="col">Go to</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">Reuse or redistribute the ontology or the tools</th><td><a href="#included">Content included in MEMO</a></td></tr>
+          <tr><th scope="row">Redistribute Architect, or review its licenses</th><td><a href="#architect">Software in MEMO Architect</a></td></tr>
+          <tr><th scope="row">Find the standards and methods MEMO is based on</th><td><a href="#references">Standards, methods and tools</a></td></tr>
+          <tr><th scope="row">Find the sources of the infusion pump example</th><td><a href="#gpca">GPCA infusion pump</a></td></tr>
+        </tbody>
+      </table>
+      <aside class="stability-notice" aria-label="No endorsement">
+        <strong>No endorsement.</strong>
+        The authors and publishers on this page do not endorse MEMO. A reference to a standard does not mean
+        that MEMO, or a model made with it, conforms to the standard or is certified. All names and trademarks belong to their owners.
+      </aside>
+
+      <section class="technical-section" id="included">
+        <div class="section-title">
+          <p class="eyebrow">Part of the MEMO packages</p>
+          <h2>Content included in MEMO</h2>
+        </div>
+        <p class="model-overview-lede">These works keep their own licenses. The MIT License of MEMO does not apply to them.</p>
+        <div class="detail-grid credit-grid">
+          <article>
+            <small>Ontology &middot; AADL</small>
+            <h2><a href="https://github.com/Systems-Modeling/SysML-v2-AADL-Release">SysML v2 Library for AADL</a></h2>
+            <p><strong>Authors:</strong> Jerome Hugues (Galois Inc.), Joe Seibel and Lutz Wrage (CMU/SEI) and Pierre Dissaux (Ellidiss), of the OMG Real-Time, Embedded, and Safety-Critical Systems Working Group.</p>
+            <p><strong>License:</strong> <a href="https://creativecommons.org/licenses/by-nd/4.0/">CC BY-ND 4.0</a>.</p>
+            <p><strong>Changes:</strong> none. MEMO includes copies of the library files. The <a href="https://github.com/memoarchitect/memo/blob/main/externals/sysmlv2-aadl/NOTICE.md">notice</a> names the exact version.</p>
+          </article>
+          <article>
+            <small>Ontology &middot; Anatomy extension</small>
+            <h2><a href="https://github.com/uw-sig/FMA">Foundational Model of Anatomy 5.1.0</a></h2>
+            <p><strong>Author:</strong> Structural Informatics Group, University of Washington.</p>
+            <p><strong>License:</strong> <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
+            <p><strong>Changes:</strong> MEMO converted a part of the model from OWL to SysML v2 and added a few structures of its own. The <a href="https://github.com/memoarchitect/memo/blob/main/extensions/anatomy/NOTICE.md">notice</a> lists the changes. The gastric bypass example includes an extract.</p>
+          </article>
+          <article>
+            <small>Tools &middot; Units and grammar</small>
+            <h2><a href="https://github.com/Systems-Modeling/SysML-v2-Release">SysML v2 Release</a></h2>
+            <p><strong>Authors:</strong> the copyright holders named in the <a href="https://github.com/Systems-Modeling/SysML-v2-Release#licensing">SysML v2 Release</a> repository.</p>
+            <p><strong>License:</strong> <a href="https://www.eclipse.org/legal/epl-2.0/">Eclipse Public License 2.0</a>.</p>
+            <p><strong>Changes:</strong> none. MEMO Tools includes copies of the quantity and unit libraries (ISQ and SI) and of the graphical grammar.</p>
+          </article>
+          <article>
+            <small>Ontology &middot; Conditions</small>
+            <h2><a href="https://github.com/MBSE4U/sysmod-sysmlv2">SYSMOD library for SysML v2</a></h2>
+            <p><strong>Author:</strong> Tim Weilkiens, MBSE4U.</p>
+            <p><strong>License:</strong> <a href="https://www.apache.org/licenses/LICENSE-2.0">Apache License 2.0</a>.</p>
+            <p><strong>Changes:</strong> MEMO adapted one definition, <code>ConstrainedOccurrence</code>, as <code>MemoConstrainedOccurrence</code>. It gives a function its precondition and postcondition.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="technical-section" id="architect">
+        <div class="section-title">
+          <p class="eyebrow">Part of MEMO Architect</p>
+          <h2>Software in MEMO Architect</h2>
+        </div>
+        <p class="model-overview-lede">These are the main open-source components in the MEMO Architect application.</p>
+        <h3 class="credit-heading">Libraries</h3>
+        <table class="credit-table" aria-label="Libraries in MEMO Architect">
+          <thead><tr><th scope="col">Library</th><th scope="col">Author</th><th scope="col">License</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="https://github.com/facebook/react">React</a></th><td data-label="Author">Meta Platforms, Inc. and affiliates</td><td data-label="License">MIT</td></tr>
+            <tr><th scope="row"><a href="https://github.com/remix-run/react-router">React Router</a></th><td data-label="Author">Remix Software Inc.</td><td data-label="License">MIT</td></tr>
+            <tr><th scope="row"><a href="https://github.com/pmndrs/zustand">Zustand</a></th><td data-label="Author">Paul Henschel</td><td data-label="License">MIT</td></tr>
+            <tr><th scope="row"><a href="https://github.com/xyflow/xyflow">React Flow</a></th><td data-label="Author">webkid GmbH</td><td data-label="License">MIT</td></tr>
+            <tr><th scope="row"><a href="https://github.com/kieler/elkjs">elkjs</a></th><td data-label="Author">The KIELER project and the Eclipse Layout Kernel contributors</td><td data-label="License">EPL 2.0</td></tr>
+            <tr><th scope="row"><a href="https://github.com/dagrejs/dagre">dagre</a></th><td data-label="Author">Chris Pettitt</td><td data-label="License">MIT</td></tr>
+            <tr><th scope="row"><a href="https://github.com/maxGraph/maxGraph">maxGraph</a></th><td data-label="Author">The maxGraph contributors</td><td data-label="License">Apache 2.0</td></tr>
+            <tr><th scope="row"><a href="https://github.com/microsoft/monaco-editor">Monaco Editor</a></th><td data-label="Author">Microsoft Corporation</td><td data-label="License">MIT</td></tr>
+            <tr><th scope="row"><a href="https://github.com/microsoft/vscode-codicons">Codicons</a>, the icon font of Monaco Editor</th><td data-label="Author">Microsoft Corporation</td><td data-label="License">CC BY 4.0</td></tr>
+            <tr><th scope="row"><a href="https://github.com/parallax/jsPDF">jsPDF</a></th><td data-label="Author">James Hall and yWorks GmbH</td><td data-label="License">MIT</td></tr>
+            <tr><th scope="row"><a href="https://github.com/niklasvh/html2canvas">html2canvas</a></th><td data-label="Author">Niklas von Hertzen</td><td data-label="License">MIT</td></tr>
+            <tr><th scope="row"><a href="https://github.com/cure53/DOMPurify">DOMPurify</a></th><td data-label="Author">Cure53 and other contributors</td><td data-label="License">Apache 2.0 or MPL 2.0</td></tr>
+            <tr><th scope="row"><a href="https://github.com/dolanmiu/docx">docx</a></th><td data-label="Author">Dolan Miu</td><td data-label="License">MIT</td></tr>
+          </tbody>
+        </table>
+        <h3 class="credit-heading">Adapted source code</h3>
+        <table class="credit-table" aria-label="Source code adapted in MEMO Architect">
+          <thead><tr><th scope="col">Source</th><th scope="col">Author</th><th scope="col">License</th><th scope="col">Use in MEMO Architect</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="https://github.com/event-catalog/eventcatalog/tree/main/packages/visualiser">EventCatalog visualiser</a></th><td data-label="Author">boyney123</td><td data-label="License">MIT</td><td data-label="Use in MEMO Architect">Adapted for the flow walkthrough and for the animation and packing of diagram layouts.</td></tr>
+            <tr><th scope="row"><a href="https://github.com/Rotorsoft/act-root">Act</a></th><td data-label="Author">Roger Torres</td><td data-label="License">MIT</td><td data-label="Use in MEMO Architect">Adapted for the token that moves along a connector.</td></tr>
+          </tbody>
+        </table>
+        <h3 class="credit-heading">Fonts</h3>
+        <p class="credit-note">MEMO Architect loads these fonts from Google Fonts. They are not part of the package.</p>
+        <table class="credit-table" aria-label="Fonts used by MEMO Architect">
+          <thead><tr><th scope="col">Font</th><th scope="col">Author</th><th scope="col">License</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="https://github.com/googlefonts/nunito">Nunito</a></th><td data-label="Author">The Nunito Project Authors</td><td data-label="License">SIL OFL 1.1</td></tr>
+            <tr><th scope="row"><a href="https://github.com/rsms/inter">Inter</a> and <a href="https://github.com/rsms/inter-tight">Inter Tight</a></th><td data-label="Author">The Inter Project Authors</td><td data-label="License">SIL OFL 1.1</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="technical-section" id="references">
+        <div class="section-title">
+          <p class="eyebrow">Based on published work</p>
+          <h2>Standards, methods and tools</h2>
+        </div>
+        <p class="model-overview-lede">MEMO is based on ideas from these sources, or works with them. The standards of ISO, IEC, IEEE and SAE are sold by their publishers.</p>
+        <h3 class="credit-heading">Modeling language</h3>
+        <table class="credit-table" aria-label="Modeling language">
+          <thead><tr><th scope="col">Reference</th><th scope="col">Publisher or author</th><th scope="col">Use in MEMO</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="https://www.omg.org/spec/SysML/2.0/">SysML v2</a> and <a href="https://www.omg.org/spec/KerML/1.0/">KerML</a></th><td data-label="Publisher or author">Object Management Group (OMG)</td><td data-label="Use in MEMO">The language of every MEMO definition and model.</td></tr>
+            <tr><th scope="row"><a href="https://www.sae.org/standards/as5506d-architecture-analysis-design-language-aadl/">AADL, SAE AS5506</a></th><td data-label="Publisher or author">SAE International</td><td data-label="Use in MEMO">Processes, threads, ports, timing and the binding of software to hardware.</td></tr>
+          </tbody>
+        </table>
+        <h3 class="credit-heading">Architecture and behavior</h3>
+        <table class="credit-table" aria-label="Architecture and behavior">
+          <thead><tr><th scope="col">Reference</th><th scope="col">Publisher or author</th><th scope="col">Use in MEMO</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="https://mbse-capella.org/arcadia.html">Arcadia</a></th><td data-label="Publisher or author">Eclipse Capella project</td><td data-label="Use in MEMO">The progression from operational analysis to functional and logical architecture.</td></tr>
+            <tr><th scope="row"><a href="https://mbse4u.com/sysmod/">SYSMOD</a></th><td data-label="Publisher or author">Tim Weilkiens, MBSE4U</td><td data-label="Use in MEMO">The allocation from the logical architecture to what realizes it, and the conditions of a function.</td></tr>
+            <tr><th scope="row"><a href="https://www.sei.cmu.edu/library/documenting-software-architectures-views-and-beyond-second-edition/">Views and Beyond</a></th><td data-label="Publisher or author">Paul C. Clements and others, Software Engineering Institute</td><td data-label="Use in MEMO">Module, component-and-connector and layered views of software.</td></tr>
+            <tr><th scope="row"><a href="https://standards.ieee.org/ieee/42010/6846/">ISO/IEC/IEEE 42010</a></th><td data-label="Publisher or author">ISO, IEC and IEEE</td><td data-label="Use in MEMO">Stakeholders, concerns, viewpoints, views and correspondences.</td></tr>
+            <tr><th scope="row"><a href="https://www.behaviortree.dev/">BehaviorTree.CPP</a></th><td data-label="Publisher or author">BehaviorTree.CPP project</td><td data-label="Use in MEMO">The node families of a behavior tree, and the XML format for import and export.</td></tr>
+            <tr><th scope="row"><a href="https://docs.ros.org/">ROS 2</a></th><td data-label="Publisher or author">ROS 2 project</td><td data-label="Use in MEMO">Nodes, topics, services, actions and quality-of-service settings.</td></tr>
+          </tbody>
+        </table>
+        <h3 class="credit-heading">Safety, software and usability</h3>
+        <table class="credit-table" aria-label="Safety, software and usability">
+          <thead><tr><th scope="col">Reference</th><th scope="col">Publisher or author</th><th scope="col">Use in MEMO</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="https://www.iso.org/standard/72704.html">ISO 14971</a></th><td data-label="Publisher or author">ISO</td><td data-label="Use in MEMO">The path from hazard to harm, risk evaluation and risk control.</td></tr>
+            <tr><th scope="row"><a href="https://www.iso.org/standard/59752.html">ISO 13485</a></th><td data-label="Publisher or author">ISO</td><td data-label="Use in MEMO">Quality management records for design and development.</td></tr>
+            <tr><th scope="row"><a href="https://webstore.iec.ch/en/publication/6792">IEC 62304</a></th><td data-label="Publisher or author">IEC</td><td data-label="Use in MEMO">Software items and units, safety classes and SOUP.</td></tr>
+            <tr><th scope="row"><a href="https://webstore.iec.ch/en/publication/21863">IEC 62366-1</a></th><td data-label="Publisher or author">IEC</td><td data-label="Use in MEMO">Use specification, use errors and usability evaluation.</td></tr>
+            <tr><th scope="row"><a href="https://webstore.iec.ch/en/publication/67497">IEC 60601-1</a></th><td data-label="Publisher or author">IEC</td><td data-label="Use in MEMO">Basic safety and essential performance of electrical equipment.</td></tr>
+            <tr><th scope="row"><a href="https://webstore.iec.ch/en/publication/26359">IEC 60812</a> and <a href="https://webstore.iec.ch/en/publication/4311">IEC 61025</a></th><td data-label="Publisher or author">IEC</td><td data-label="Use in MEMO">Failure modes and effects analysis, and fault tree analysis.</td></tr>
+            <tr><th scope="row"><a href="https://www.fda.gov/medical-devices/postmarket-requirements-devices/quality-management-system-regulation-qmsr">FDA Quality Management System Regulation</a> and <a href="https://www.ecfr.gov/current/title-21/chapter-I/subchapter-H/part-801">21 CFR Part 801</a></th><td data-label="Publisher or author">U.S. Food and Drug Administration</td><td data-label="Use in MEMO">Design control records and device labeling.</td></tr>
+            <tr><th scope="row"><a href="https://eur-lex.europa.eu/eli/reg/2017/745/oj">Regulation (EU) 2017/745</a></th><td data-label="Publisher or author">European Union</td><td data-label="Use in MEMO">Medical device regulation.</td></tr>
+          </tbody>
+        </table>
+        <h3 class="credit-heading">Cybersecurity</h3>
+        <table class="credit-table" aria-label="Cybersecurity">
+          <thead><tr><th scope="col">Reference</th><th scope="col">Publisher or author</th><th scope="col">Use in MEMO</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="https://www.omg.org/spec/SPECTRA/">SPECTRA 1.0 beta 1</a></th><td data-label="Publisher or author">Object Management Group (OMG)</td><td data-label="Use in MEMO">The cybersecurity layer and the draft exchange tables are based on it.</td></tr>
+            <tr><th scope="row"><a href="https://learn.microsoft.com/en-us/azure/security/develop/threat-modeling-tool-threats">STRIDE</a></th><td data-label="Publisher or author">Microsoft</td><td data-label="Use in MEMO">Six of the threat categories.</td></tr>
+            <tr><th scope="row"><a href="https://webstore.iec.ch/en/publication/63293">IEC 81001-5-1</a></th><td data-label="Publisher or author">IEC</td><td data-label="Use in MEMO">Security activities in the health software life cycle.</td></tr>
+            <tr><th scope="row"><a href="https://www.fda.gov/regulatory-information/search-fda-guidance-documents/cybersecurity-medical-devices-quality-management-system-considerations-and-content-premarket">FDA cybersecurity guidance</a></th><td data-label="Publisher or author">U.S. Food and Drug Administration</td><td data-label="Use in MEMO">The cybersecurity records expected in a premarket submission.</td></tr>
+            <tr><th scope="row"><a href="https://attack.mitre.org/">ATT&amp;CK</a>, <a href="https://emb3d.mitre.org/">EMB3D</a>, <a href="https://capec.mitre.org/">CAPEC</a> and <a href="https://cwe.mitre.org/">CWE</a></th><td data-label="Publisher or author">The MITRE Corporation</td><td data-label="Use in MEMO">Identifiers for attack techniques and weaknesses.</td></tr>
+            <tr><th scope="row"><a href="https://www.cve.org/">CVE</a> and <a href="https://www.first.org/cvss/">CVSS</a></th><td data-label="Publisher or author">CVE Program; FIRST</td><td data-label="Use in MEMO">Identifiers and severity scores for known vulnerabilities.</td></tr>
+            <tr><th scope="row"><a href="https://github.com/openvex/spec">OpenVEX</a>, <a href="https://cyclonedx.org/">CycloneDX</a> and <a href="https://spdx.dev/">SPDX</a></th><td data-label="Publisher or author">OpenVEX, OWASP and Linux Foundation projects</td><td data-label="Use in MEMO">Formats for vulnerability assessments and software bills of materials.</td></tr>
+          </tbody>
+        </table>
+        <h3 class="credit-heading">Compilers, packaging and design influences</h3>
+        <table class="credit-table" aria-label="Compilers, packaging and design influences">
+          <thead><tr><th scope="col">Reference</th><th scope="col">Publisher or author</th><th scope="col">Use in MEMO</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="https://github.com/Open-MBEE/sysml-toolkit">SysML Toolkit</a></th><td data-label="Publisher or author">Open-MBEE</td><td data-label="Use in MEMO">Supported compiler. It is installed separately.</td></tr>
+            <tr><th scope="row"><a href="https://sensmetry.com/syside/">SysIDE</a> and <a href="https://docs.sysand.org/">Sysand</a></th><td data-label="Publisher or author">Sensmetry</td><td data-label="Use in MEMO">Supported commercial compiler, installed separately, and the package manager for model archives.</td></tr>
+            <tr><th scope="row"><a href="https://www.eventcatalog.dev/">EventCatalog</a></th><td data-label="Publisher or author">EventCatalog Ltd</td><td data-label="Use in MEMO">The structure of the MEMO Architect web application and its plugins.</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="technical-section" id="gpca">
+        <div class="section-title">
+          <p class="eyebrow">Example model</p>
+          <h2>GPCA infusion pump</h2>
+        </div>
+        <p class="model-overview-lede">The <a href="https://memoarchitect.com/memo-gpca-example/">GPCA example</a> is based on these publicly available sources.</p>
+        <table class="credit-table" aria-label="Sources of the GPCA infusion pump example">
+          <thead><tr><th scope="col">Source</th><th scope="col">Publisher</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><a href="https://crisys.cs.umn.edu/gpca.shtml">GPCA project</a>: system requirements and architecture model</th><td data-label="Publisher">Critical Systems Group, University of Minnesota</td></tr>
+            <tr><th scope="row"><a href="https://rtg.cis.upenn.edu/gip/">Generic Infusion Pump project</a></th><td data-label="Publisher">Researchers of the U.S. Food and Drug Administration, on the website of the University of Pennsylvania</td></tr>
+            <tr><th scope="row"><a href="https://repository.upenn.edu/cis_reports/893"><cite>Generic Infusion Pump Hazard Analysis and Safety Requirements</cite></a>, version 1.0, 2009</th><td data-label="Publisher">University of Pennsylvania</td></tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="assets/memo-mark.png" alt="" width="80" height="64">
+          <span>meMO</span>
+        </div>
+        <div class="footer-group">
+          <h2>Product</h2>
+          <a href="memo.html">Ontology &amp; Tools</a>
+          <a href="memo-architect.html">Architect</a>
+          <a href="examples.html">Examples &amp; Case Studies</a>
+          <a href="releases.html">Release notes</a>
+        </div>
+        <div class="footer-group">
+          <h2>Documentation</h2>
+          <a href="https://memoarchitect.com/memo/">Ontology and tools docs</a>
+          <a href="https://memoarchitect.com/memo-architect/">Architect docs</a>
+          <a href="https://memoarchitect.com/memo/getting-started/">Getting started</a>
+          <a href="https://memoarchitect.com/blog/">Blog</a>
+        </div>
+        <div class="footer-group">
+          <h2>Community</h2>
+          <a href="talks.html">Talks &amp; Articles</a>
+          <a href="https://memoarchitect.com/community/">Community &amp; Discussions</a>
+          <a href="https://github.com/memoarchitect/community/discussions/categories/announcements">Announcements</a>
+          <a href="https://github.com/memoarchitect">GitHub</a>
+          <a href="attributions.html">Attributions</a>
+        </div>
+        <div class="footer-copy">MIT License &middot; MEMO 1.1.0</div>
+      </div>
+    </footer>
+  <!-- Statcounter (invisible): page-view counts for memoarchitect.com -->
+  <script type="text/javascript">
+  var sc_project=13358161;
+  var sc_invisible=1;
+  var sc_security="22784a47";
+  </script>
+  <script type="text/javascript" src="https://www.statcounter.com/counter/counter.js" async></script>
+  <noscript><img src="https://c.statcounter.com/13358161/0/22784a47/1/" alt="" width="1" height="1" style="position:absolute;left:-9999px" referrerpolicy="no-referrer-when-downgrade"></noscript>
+  <!-- End of Statcounter -->
+  </body>
+</html>

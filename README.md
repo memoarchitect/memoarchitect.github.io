@@ -8,11 +8,17 @@ MEMO product family and links each product to its guide.
 
 | URL | What it shows |
 |---|---|
-| [memoarchitect.com](https://memoarchitect.com/) | The overview of MEMO |
-| [memoarchitect.com/memo.html](https://memoarchitect.com/memo.html) | MEMO Ontology: the typed SysML v2 vocabulary and modeling guidance for medical-device engineering |
-| [memoarchitect.com/memo-tools.html](https://memoarchitect.com/memo-tools.html) | MEMO Tools: compile a model and check it against the MEMO rules |
+| [memoarchitect.com](https://memoarchitect.com/) | The overview of MEMO, and where each kind of reader should go |
+| [memoarchitect.com/memo.html](https://memoarchitect.com/memo.html) | Ontology & Tools: the SysML v2 definitions, and the `memo` command that checks a model |
 | [memoarchitect.com/memo-architect.html](https://memoarchitect.com/memo-architect.html) | MEMO Architect: diagrams, traceability, books and DHF documents |
+| [memoarchitect.com/examples.html](https://memoarchitect.com/examples.html) | Examples & Case Studies: the complete device models and the small examples |
+| [memoarchitect.com/talks.html](https://memoarchitect.com/talks.html) | Talks & Articles: talks, slides and articles about MEMO |
 | [memoarchitect.com/releases.html](https://memoarchitect.com/releases.html) | The main changes in each release |
+| [memoarchitect.com/attributions.html](https://memoarchitect.com/attributions.html) | Attributions: the authors and licenses of included content, and the standards, methods and tools MEMO is based on |
+
+`memo-tools.html` redirects to the Ontology & Tools page, so that old links work.
+
+Every page has the same menu. When you change it, change it on every page.
 
 Other repositories publish these sites under the same domain:
 
@@ -20,6 +26,7 @@ Other repositories publish these sites under the same domain:
 |---|---|
 | [memoarchitect.com/memo](https://memoarchitect.com/memo/) | The ontology and tools documentation, from [memo](https://github.com/memoarchitect/memo) |
 | [memoarchitect.com/memo-architect](https://memoarchitect.com/memo-architect/) | The Architect documentation, from [memo-architect](https://github.com/memoarchitect/memo-architect) |
+| [memoarchitect.com/examples](https://memoarchitect.com/examples/) | The live small examples, from [examples](https://github.com/memoarchitect/examples) |
 | [memoarchitect.com/memo-gpca-example](https://memoarchitect.com/memo-gpca-example/) | The live GPCA infusion pump model, from [memo-gpca-example](https://github.com/memoarchitect/memo-gpca-example) |
 | [memoarchitect.com/memo-surgical-robotics-example](https://memoarchitect.com/memo-surgical-robotics-example/) | The live surgical robot and robot cell models, from [memo-surgical-robotics-example](https://github.com/memoarchitect/memo-surgical-robotics-example) |
 
@@ -35,7 +42,8 @@ npm run check
 ```
 
 The check makes sure that each product page has the install command for the
-version in `package.json`, and that all local links resolve.
+version in `package.json`, that every page has the same menu, and that all
+local links and section links resolve.
 
 ## Publishing
 

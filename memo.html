@@ -3,79 +3,76 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>meMO Ontology | Evidence Specification</title>
-    <meta name="description" content="meMO ontology and methodology — typed medical vocabulary for safety-critical medical devices.">
+    <title>meMO Ontology &amp; Tools</title>
+    <meta name="description" content="The MEMO ontology is a SysML v2 library of medical-device definitions. The memo command reads a model and checks it against the MEMO rules.">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
     <header class="topbar">
-      <a class="brand" href="/" aria-label="meMO home">
-        <img src="assets/logo.svg" alt="" width="34" height="31">
-        <span>meMO</span>
+      <a class="brand" href="/" aria-label="MEMO home">
+        <img src="assets/memo-mark.png" alt="" width="80" height="64">
       </a>
       <nav aria-label="Primary navigation">
-        <a href="memo.html" class="active">ontology</a>
-        <a href="memo-tools.html">tools</a>
-        <a href="memo-architect.html">architect</a>
-        <a href="releases.html">releases</a>
-        <a href="https://memoarchitect.com/memo/" class="nav-docs">documentation</a>
-        <a href="https://memoarchitect.com/blog/">blog</a>
-        <a href="https://memoarchitect.com/community/">community</a>
-        <a href="https://github.com/memoarchitect/community/discussions/categories/announcements">announcements</a>
+        <a href="memo.html" class="active" aria-current="page">Ontology &amp; Tools</a>
+        <a href="memo-architect.html">Architect</a>
+        <a href="examples.html">Examples &amp; Case Studies</a>
+        <a href="talks.html">Talks &amp; Articles</a>
+        <a href="https://memoarchitect.com/memo/">Documentation</a>
+        <a href="attributions.html">Attributions</a>
         <a href="https://github.com/memoarchitect">GitHub</a>
       </nav>
     </header>
 
     <main class="detail">
-      <a class="back-link" href="/">&larr; Back to overview</a>
       <section class="detail-hero">
-        <p class="eyebrow">Layer 01 &middot; Ontology + Methodology <span class="wip-badge">Published preview</span></p>
-        <h1>The missing semantic layer for medical devices<span>.</span></h1>
+        <h1>Ontology &amp; Tools<span>.</span></h1>
         <p class="lede">
-          A domain ontology for safety-critical medical devices: purpose-built for
-          regulated systems where architecture, risk, verification, and evidence must
-          stay connected. SysML v2 provides the language. meMO provides the
-          medical-device vocabulary and method.
+          The <strong>ontology</strong> is a SysML v2 library of medical-device definitions. You write your model with it.
+          The <strong>tools</strong> are one command, <code>memo</code>, that reads the model and checks it.
+          SysML v2 is the language. MEMO adds the medical-device vocabulary and the method.
         </p>
         <div class="hero-actions">
-          <a class="btn-primary" href="#install">Install from npm</a>
+          <a class="btn-primary" href="#install">Install</a>
+          <a class="btn-secondary" href="#ontology">The ontology</a>
+          <a class="btn-secondary" href="#methodology">The methodology</a>
+          <a class="btn-secondary" href="#standards">Standards coverage</a>
+          <a class="btn-secondary" href="#tools">The tools</a>
           <a class="btn-secondary" href="https://memoarchitect.com/memo/">Documentation</a>
           <a class="btn-secondary" href="https://github.com/memoarchitect/memo">GitHub repository</a>
-          <a class="btn-secondary" href="https://www.npmjs.com/package/@memoarchitect/ontology">View on npm</a>
         </div>
-      </section>
-
-      <aside class="stability-notice" aria-label="1.0 stability guarantee">
-        <strong>1.0 stability guarantee.</strong>
-        MEMO Ontology 1.1.0 follows Semantic Versioning (SemVer). Core ontology definitions,
-        relationship semantics, and file layouts remain backwards-compatible across 1.x releases;
-        pin an exact version in <code>package.json</code> for reproducible regulatory builds.
-      </aside>
-
-      <section class="technical-section model-overview">
-        <div class="section-title">
-          <p class="eyebrow">Architecture + assurance</p>
-          <h2>The MEMO V-model</h2>
-        </div>
-        <p class="model-overview-lede">
-          Five architecture layers move from operational intent to realization,
-          while requirements, safety, cybersecurity, human factors, verification,
-          and validation remain connected across the lifecycle.
-        </p>
-        <a href="https://memoarchitect.com/memo/assets/memo-architecture-assurance-v-model.png"
-           aria-label="Open the full-size MEMO architecture and assurance V-model">
-          <img class="model-overview-image"
-               src="https://memoarchitect.com/memo/assets/memo-architecture-assurance-v-model.png"
-               alt="MEMO architecture and assurance V-model showing five architecture layers and cross-cutting lifecycle disciplines"
-               loading="lazy">
-        </a>
       </section>
 
       <section class="technical-section" id="install">
         <div class="section-title">
-          <p class="eyebrow">Installation</p>
-          <h2>Add the ontology to a Node.js project</h2>
+          <h2>What to install</h2>
         </div>
+        <table class="data-table">
+          <thead><tr><th scope="col">You want to</th><th scope="col">Install</th></tr></thead>
+          <tbody>
+            <tr><th scope="row"><small>System architects</small> Write a model in your own SysML v2 editor</th><td data-label="Install">The ontology. It holds only SysML v2 files, with no program to run.</td></tr>
+            <tr><th scope="row"><small>Software and hardware engineers</small> Check a model on your computer or in CI</th><td data-label="Install">The tools. The matching ontology comes with them.</td></tr>
+            <tr><th scope="row"><small>Safety, verification, regulatory and quality</small> Work with diagrams, traceability and documents</th><td data-label="Install"><a href="memo-architect.html#install">MEMO Architect</a> and the tools.</td></tr>
+          </tbody>
+        </table>
+        <p class="model-overview-lede">Requires Node.js 26 or later. Install in the folder of your device model, so the version stays with the model.</p>
+        <div class="install-grid">
+          <div>
+            <h3>Tools, with the ontology</h3>
+        <div class="terminal-block">
+          <div class="terminal-header">
+            <span class="terminal-dot"></span>
+            <span class="terminal-dot"></span>
+            <span class="terminal-dot"></span>
+            <span class="terminal-title">terminal</span>
+          </div>
+          <pre class="terminal-body"><span class="t-prompt">$</span> <span class="t-cmd">npm install --save-exact @memoarchitect/tools@1.1.0</span>
+<span class="t-prompt">$</span> <span class="t-cmd">npx memo --help</span></pre>
+        </div>
+            <p><a href="https://www.npmjs.com/package/@memoarchitect/tools">Tools on npm</a></p>
+          </div>
+          <div>
+            <h3>Ontology only</h3>
         <div class="terminal-block">
           <div class="terminal-header">
             <span class="terminal-dot"></span>
@@ -85,139 +82,171 @@
           </div>
           <pre class="terminal-body"><span class="t-prompt">$</span> <span class="t-cmd">npm install --save-exact @memoarchitect/ontology@1.1.0</span></pre>
         </div>
-        <p>
-          Requires Node.js 26 or later. This content-only package provides the
-          portable SysML v2 ontology and methodology; it contains no runtime engine.
-          <a href="https://www.npmjs.com/package/@memoarchitect/ontology">View the package on npm</a>.
+            <p><a href="https://www.npmjs.com/package/@memoarchitect/ontology">Ontology on npm</a></p>
+          </div>
+        </div>
+        <p class="fine-print">
+          <strong>1.0 stability guarantee.</strong> The ontology and tools follow Semantic Versioning. Definitions, relationships,
+          commands, compiled JSON schemas, rules and file layouts stay backwards-compatible across 1.x releases.
+          Pin an exact version in <code>package.json</code> for reproducible CI and regulatory builds. See the <a href="releases.html">release notes</a>.
         </p>
       </section>
 
-      <section class="detail-grid">
-        <article>
-          <small>Typed elements</small>
-          <h2>What the model can talk about</h2>
-          <p>
-            Safety-relevant concepts are typed definitions and usages with regulator-relevant attributes:
-            IntendedUse, ReasonablyForeseeableMisuse, SafetyRelatedCharacteristic,
-            HazardCause, Hazard, SequenceOfEvents, HazardousSituation, Harm, Risk,
-            RiskControlMeasure, ResidualRisk, Benefit, Requirement, SystemFunction,
-            LogicalComponent, VerificationCase, and MemoEvidence.
-          </p>
-        </article>
-        <article>
-          <small>Semantic links</small>
-          <h2>What the links mean</h2>
-          <p>
-            MEMO uses SysML v2's own relationships, such as satisfy, verify and
-            allocate, where the language has them. It adds typed relationships
-            where it does not: DerivesFrom, Mitigates, RealizedBy, ProducesEvidence.
-            The name is the verb, and the typed ends carry the roles.
-          </p>
-        </article>
-        <article>
-          <small>Closure rules</small>
-          <h2>What must be complete</h2>
-          <p>
-            Rules walk required semantic links and flag missing paths. Every hazard
-            needs a control. Every control needs verification. Every verification
-            needs evidence. Gaps surface before design review.
-          </p>
-        </article>
-      </section>
-
-      <section class="technical-section">
+      <section class="technical-section" id="ontology">
         <div class="section-title">
-          <p class="eyebrow">Package structure</p>
-          <h2>Eight top-level surfaces under <code>memo::</code></h2>
+          <h2>The ontology</h2>
         </div>
-        <div class="pkg-list">
-          <div class="pkg-item" style="border-left-color: #2dd4a8">
-            <h3>memo::architecture</h3>
-            <span class="pkg-label">What the device is and does</span>
-            <p>Operational context, functions, behavior, logical structure, interfaces, software, hardware, deployment, and physical realization.</p>
-          </div>
-          <div class="pkg-item" style="border-left-color: #438ed0">
-            <h3>memo::assurance</h3>
-            <span class="pkg-label">Why the design is acceptable</span>
-            <p>Needs and requirements, safety risk, cybersecurity, human factors, verification, validation, and their evidence.</p>
-          </div>
-          <div class="pkg-item" style="border-left-color: #8971dc">
-            <h3>memo::artifacts</h3>
-            <span class="pkg-label">Controlled outputs</span>
-            <p>Artifact definitions, change and postmarket records, document views, and ISO 14971 risk-management-file content.</p>
-          </div>
-          <div class="pkg-item" style="border-left-color: #ef9b51">
-            <h3>memo::core</h3>
-            <span class="pkg-label">Shared foundation</span>
-            <p>Identity, terminology, dimensions, controlled values, common semantic bases, and typed relationships.</p>
-          </div>
-          <div class="pkg-item" style="border-left-color: #e05d6f">
-            <h3>memo::methodology</h3>
-            <span class="pkg-label">How to apply the ontology</span>
-            <p>Profiles, patterns, rules, workflows, gates, archetypes, and project-specific method resolution.</p>
-          </div>
-          <div class="pkg-item" style="border-left-color: #3ec98b">
-            <h3>memo::rules &middot; viewpoints &middot; middleware</h3>
-            <span class="pkg-label">Checks and review projections</span>
-            <p>Closure, coverage, cross-layer, lifecycle, ontology, and quantitative rules plus reusable diagram and document views grouped by viewpoint.</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="technical-section">
-        <div class="section-title">
-          <p class="eyebrow">Semantic links</p>
-          <h2>Typed connections, not free-form arrows</h2>
-        </div>
-        <div class="link-table">
-          <div class="link-row">
-            <span class="link-domain">Requirement</span>
-            <span class="link-names">DerivesFrom &middot; satisfy (native)</span>
-          </div>
-          <div class="link-row">
-            <span class="link-domain">Function</span>
-            <span class="link-names">allocate (native)</span>
-          </div>
-          <div class="link-row">
-            <span class="link-domain">Interface</span>
-            <span class="link-names">CrossesTrustBoundary &middot; BindsToInterface</span>
-          </div>
-          <div class="link-row">
-            <span class="link-domain">Verification</span>
-            <span class="link-names">verify (native) &middot; ProducesEvidence &middot; Validates</span>
-          </div>
-          <div class="link-row">
-            <span class="link-domain">Risk</span>
-            <span class="link-names">Causes &middot; Mitigates &middot; TracesRisk &middot; AssessedAgainst</span>
-          </div>
-          <div class="link-row">
-            <span class="link-domain">Cybersecurity</span>
-            <span class="link-names">ThreatenedBy &middot; Exploits &middot; DerivesCyberRequirement &middot; ImpactsSafety</span>
-          </div>
-        </div>
-      </section>
-
-      <section class="technical-section">
-        <div class="section-title">
-          <p class="eyebrow">Methodology</p>
-          <h2>A starting structure, not an empty model</h2>
-        </div>
-        <div class="technical-grid">
+        <p class="model-overview-lede">
+          Five architecture layers go from how the device is used to how it is built. Requirements, safety risk,
+          cybersecurity, human factors, verification and validation connect to every layer.
+        </p>
+        <a href="https://memoarchitect.com/memo/assets/memo-architecture-assurance-v-model.png"
+           aria-label="Open the full-size MEMO architecture and assurance V-model">
+          <img class="model-overview-image"
+               src="https://memoarchitect.com/memo/assets/memo-architecture-assurance-v-model.png"
+               alt="MEMO architecture and assurance V-model showing five architecture layers and cross-cutting lifecycle disciplines"
+               loading="lazy">
+        </a>
+        <div class="plain-grid">
           <article>
-            <h3>Risk-proportionate scope</h3>
-            <p>ResolvedMethodology keys scope to SafetyClassKind (A/B/C) and lifecycle stage &mdash; not a rigor dial.</p>
+            <h3>Elements</h3>
+            <p>
+              Typed definitions with the attributes a regulator asks for: <code>IntendedUse</code>, <code>ReasonablyForeseeableMisuse</code>,
+              <code>SafetyRelatedCharacteristic</code>, <code>HazardCause</code>, <code>Hazard</code>, <code>SequenceOfEvents</code>,
+              <code>HazardousSituation</code>, <code>Harm</code>, <code>Risk</code>, <code>RiskControlMeasure</code>, <code>ResidualRisk</code>,
+              <code>Benefit</code>, <code>Requirement</code>, <code>SystemFunction</code>, <code>LogicalComponent</code>,
+              <code>VerificationCase</code> and <code>MemoEvidence</code>.
+            </p>
           </article>
           <article>
-            <h3>Viewpoints (ISO 42010)</h3>
-            <p>Viewpoints per audience and workflow stage; a View binds that intent to content.</p>
+            <h3>Relationships</h3>
+            <p>
+              SysML&rsquo;s own <code>satisfy</code>, <code>verify</code> and <code>allocate</code>, and typed ones where SysML has none:
+              <code>DerivesFrom</code>, <code>Mitigates</code>, <code>RealizedBy</code> and <code>ProducesEvidence</code>.
+              The name is the verb, and the typed ends carry the roles.
+            </p>
+            <h3 class="second">Rules</h3>
+            <p>
+              What a complete model must contain. A hazard needs a control, a control needs verification, and a verification needs evidence.
+              The rules follow these links and report a missing path before design review.
+            </p>
+          </article>
+        </div>
+        <h3 class="credit-heading">Packages in the ontology</h3>
+          <table class="data-table">
+            <thead><tr><th scope="col">Package</th><th scope="col">Contents</th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><small>What the device is and does</small><code>memo::architecture</code></th><td data-label="Contents">Operational context, functions, behavior, logical structure, interfaces, software, hardware, deployment and physical realization</td></tr>
+              <tr><th scope="row"><small>Why the design is acceptable</small><code>memo::assurance</code></th><td data-label="Contents">Needs and requirements, safety risk, cybersecurity, human factors, verification, validation and their evidence</td></tr>
+              <tr><th scope="row"><small>Controlled outputs</small><code>memo::artifacts</code></th><td data-label="Contents">Artifact definitions, change and postmarket records, document views and risk management file content</td></tr>
+              <tr><th scope="row"><small>Shared foundation</small><code>memo::core</code></th><td data-label="Contents">Identity, terminology, dimensions, controlled values, common semantic bases and typed relationships</td></tr>
+              <tr><th scope="row"><small>How to apply the ontology</small><code>memo::methodology</code></th><td data-label="Contents">Profiles, patterns, rules, workflows, gates, archetypes and project-specific method resolution</td></tr>
+              <tr><th scope="row"><small>Checks and review projections</small><code>memo::rules</code>, <code>viewpoints</code>, <code>middleware</code></th><td data-label="Contents">Closure, coverage, cross-layer, lifecycle, ontology and quantitative rules, and reusable diagram and document views</td></tr>
+            </tbody>
+          </table>
+        <h3 class="credit-heading">Relationships by discipline</h3>
+          <table class="data-table">
+            <thead><tr><th scope="col">Discipline</th><th scope="col">Relationships</th></tr></thead>
+            <tbody>
+              <tr><th scope="row">Requirement</th><td data-label="Relationships"><code>DerivesFrom</code>, <code>satisfy</code> (native)</td></tr>
+              <tr><th scope="row">Function</th><td data-label="Relationships"><code>allocate</code> (native)</td></tr>
+              <tr><th scope="row">Interface</th><td data-label="Relationships"><code>CrossesTrustBoundary</code>, <code>BindsToInterface</code></td></tr>
+              <tr><th scope="row">Verification</th><td data-label="Relationships"><code>verify</code> (native), <code>ProducesEvidence</code>, <code>Validates</code></td></tr>
+              <tr><th scope="row">Risk</th><td data-label="Relationships"><code>Causes</code>, <code>Mitigates</code>, <code>TracesRisk</code>, <code>AssessedAgainst</code></td></tr>
+              <tr><th scope="row">Cybersecurity</th><td data-label="Relationships"><code>ThreatenedBy</code>, <code>Exploits</code>, <code>DerivesCyberRequirement</code>, <code>ImpactsSafety</code></td></tr>
+            </tbody>
+          </table>
+      </section>
+
+      <section class="technical-section" id="methodology">
+        <div class="section-title">
+          <h2>The methodology</h2>
+        </div>
+        <p class="model-overview-lede">A structure to start from, so that you do not begin with an empty model.</p>
+        <div class="plain-grid">
+          <article>
+            <h3>Scope in proportion to risk</h3>
+            <p><code>ResolvedMethodology</code> sets the scope of the work by software safety class (A, B or C) and lifecycle stage.</p>
           </article>
           <article>
-            <h3>Rules &amp; gates</h3>
-            <p>ElementUsageRule and RelationUsageRule carry a RuleStrengthKind; MethodologyWorkflowSteps and QualityGate exit criteria.</p>
+            <h3>Viewpoints</h3>
+            <p>ISO/IEC/IEEE 42010 viewpoints for each audience and workflow stage. A view binds that intent to content.</p>
+          </article>
+          <article>
+            <h3>Rules and gates</h3>
+            <p><code>ElementUsageRule</code> and <code>RelationUsageRule</code> say how strongly something is required. Each <code>QualityGate</code> has its exit criteria.</p>
           </article>
           <article>
             <h3>Project binding</h3>
-            <p>ProjectMethodBinding pins a resolved method, with reusable ModelingPatterns and archetypes.</p>
+            <p><code>ModelMethodBinding</code> ties a project to its method, with patterns and archetypes to reuse.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="technical-section" id="standards">
+        <div class="section-title">
+          <h2>Standards coverage</h2>
+        </div>
+        <table class="data-table">
+          <thead><tr><th scope="col">Standard</th><th scope="col">What MEMO has for it</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">ISO 14971</th><td>Hazards, harms, risk controls, risk matrices, residual risk, risk management file views, and rules for the chain from hazard to control to verification</td></tr>
+            <tr><th scope="row">IEC 62304</th><td>Safety classes A, B and C, software architecture layers, verification obligations and scope by lifecycle stage</td></tr>
+            <tr><th scope="row">IEC 62366-1</th><td>Use specification, use errors and usability evaluation</td></tr>
+            <tr><th scope="row">IEC 81001-5-1 and FDA cybersecurity guidance</th><td>Threat modeling, trust boundaries, links from vulnerability to mitigation, and the effect on safety</td></tr>
+            <tr><th scope="row">ISO/IEC/IEEE 42010</th><td>Viewpoints, views, stakeholder concerns and architecture decisions</td></tr>
+          </tbody>
+        </table>
+        <p class="fine-print">Every standard and method that MEMO is based on is listed in <a href="attributions.html#references">Attributions</a>.</p>
+      </section>
+
+      <section class="technical-section" id="tools">
+        <div class="section-title">
+          <h2>The tools</h2>
+        </div>
+        <p class="model-overview-lede">
+          <code>memo compile</code> reads the SysML v2 files. <code>memo validate</code> checks the model against the
+          rules and names each element that has a gap.
+        </p>
+        <div class="terminal-block">
+          <div class="terminal-header">
+            <span class="terminal-dot"></span>
+            <span class="terminal-dot"></span>
+            <span class="terminal-dot"></span>
+            <span class="terminal-title">terminal</span>
+          </div>
+          <pre class="terminal-body"><span class="t-prompt">$</span> <span class="t-cmd">memo validate .</span>
+Model: 27 elements, 22 relationships
+Errors (1):
+  <span class="t-err">&#10006; [CR-MED-001]</span> Hazard/Undetected temperature deviation: ISO 14971 requires
+    each identified hazard to have risk control measures.
+
+<span class="t-out">Overall: 96% (25/26 elements complete)</span></pre>
+        </div>
+        <div class="plain-grid">
+          <article>
+            <h3>Build the model</h3>
+            <p>Load the ontology and the methodology, read your SysML files, resolve the relationships and keep stable identifiers. The result is a graph you can query.</p>
+          </article>
+          <article>
+            <h3>Check in CI</h3>
+            <p>Write the result as text, JSON or JUnit, so a build fails before a gap is merged.</p>
+          </article>
+          <article>
+            <h3>Check standards coverage</h3>
+            <p><code>memo validate --standards</code> lists the ISO 14971, IEC 62304 and IEC 62366-1 clauses the model claims to cover.</p>
+          </article>
+          <article>
+            <h3>Rules</h3>
+            <p>Closure, coverage, cross-layer, lifecycle and quantitative rules, from the ontology and from your project. Each finding names its element.</p>
+          </article>
+          <article>
+            <h3>Choose a compiler</h3>
+            <p>The tools use SysML Toolkit, which is open source, or SysIDE Pro. <a href="https://memoarchitect.com/memo/how-to/install/compilers/">Install a compiler</a>.</p>
+          </article>
+          <article>
+            <h3>In Architect</h3>
+            <p>Change impact, structure matrices, design history file documents, and import and export are in <a href="memo-architect.html">MEMO Architect</a>.</p>
           </article>
         </div>
       </section>
@@ -226,21 +255,32 @@
     <footer class="site-footer">
       <div class="footer-inner">
         <div class="footer-brand">
-          <img src="assets/logo.svg" alt="" width="28" height="25">
+          <img src="assets/memo-mark.png" alt="" width="80" height="64">
           <span>meMO</span>
         </div>
-        <div class="footer-links">
-          <a href="memo.html">Ontology</a>
-          <a href="memo-tools.html">Tools</a>
+        <div class="footer-group">
+          <h2>Product</h2>
+          <a href="memo.html">Ontology &amp; Tools</a>
           <a href="memo-architect.html">Architect</a>
+          <a href="examples.html">Examples &amp; Case Studies</a>
           <a href="releases.html">Release notes</a>
-          <a href="https://memoarchitect.com/memo/">Documentation</a>
+        </div>
+        <div class="footer-group">
+          <h2>Documentation</h2>
+          <a href="https://memoarchitect.com/memo/">Ontology and tools docs</a>
+          <a href="https://memoarchitect.com/memo-architect/">Architect docs</a>
+          <a href="https://memoarchitect.com/memo/getting-started/">Getting started</a>
           <a href="https://memoarchitect.com/blog/">Blog</a>
+        </div>
+        <div class="footer-group">
+          <h2>Community</h2>
+          <a href="talks.html">Talks &amp; Articles</a>
           <a href="https://memoarchitect.com/community/">Community &amp; Discussions</a>
           <a href="https://github.com/memoarchitect/community/discussions/categories/announcements">Announcements</a>
-          <a href="https://github.com/memoarchitect/memo">GitHub repository</a>
+          <a href="https://github.com/memoarchitect">GitHub</a>
+          <a href="attributions.html">Attributions</a>
         </div>
-        <div class="footer-copy">MIT License &middot; MEMO Ontology 1.1.0</div>
+        <div class="footer-copy">MIT License &middot; MEMO 1.1.0</div>
       </div>
     </footer>
   <!-- Statcounter (invisible): page-view counts for memoarchitect.com -->
