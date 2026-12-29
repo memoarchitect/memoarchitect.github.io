@@ -836,7 +836,7 @@ main.detail { max-width: none; box-shadow: none; }
 .credit-heading small { margin: 4px 0 0; color: var(--muted); font-size: 0.92rem; font-weight: 400; }
 
 .topbar { min-height: 84px; }
-.brand { gap: 14px; font-size: 1.35rem; }
+
 .brand img,
 .footer-brand img { display: block; width: auto; height: 64px; filter: brightness(1.35); }
 .footer-brand { gap: 12px; font-size: 1.1rem; }
