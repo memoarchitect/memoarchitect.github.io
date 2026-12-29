@@ -10,7 +10,7 @@
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://memoarchitect.com/">
     <link rel="icon" type="image/png" href="assets/favicon.png">
-    <link rel="stylesheet" href="styles.css?v=6896938c79">
+    <link rel="stylesheet" href="styles.css?v=ff00eccb9c">
   </head>
   <body>
     <header class="topbar">
@@ -18,13 +18,41 @@
         <img src="assets/memo-mark.png" alt="" width="80" height="64">
       </a>
       <nav aria-label="Primary navigation">
-        <a href="memo.html">Ontology &amp; Tools</a>
-        <a href="memo-architect.html">Architect</a>
+        <div class="nav-group">
+          <a href="memo.html">Ontology &amp; Tools</a>
+          <button type="button" aria-expanded="false" aria-controls="nav-ontology" aria-label="More on Ontology and Tools"></button>
+          <ul id="nav-ontology">
+            <li><a href="memo.html#about">About</a></li>
+            <li><a href="memo.html#install">Install</a></li>
+            <li><a href="https://memoarchitect.com/memo/">Documentation</a></li>
+            <li><a href="https://memoarchitect.com/memo/getting-started/">Getting started</a></li>
+            <li><a href="https://github.com/memoarchitect/memo">GitHub repository</a></li>
+            <li><a href="releases.html">Release notes</a></li>
+          </ul>
+        </div>
+        <div class="nav-group">
+          <a href="memo-architect.html">Architect</a>
+          <button type="button" aria-expanded="false" aria-controls="nav-architect" aria-label="More on Architect"></button>
+          <ul id="nav-architect">
+            <li><a href="memo-architect.html#about">About</a></li>
+            <li><a href="memo-architect.html#install">Install</a></li>
+            <li><a href="https://memoarchitect.com/memo-architect/">Documentation</a></li>
+            <li><a href="https://github.com/memoarchitect/memo-architect">GitHub repository</a></li>
+          </ul>
+        </div>
         <a href="examples.html">Examples &amp; Case Studies</a>
         <a href="talks.html">Talks &amp; Articles</a>
-        <a href="https://memoarchitect.com/memo/">Documentation</a>
+        <div class="nav-group">
+          <a href="community.html">Community</a>
+          <button type="button" aria-expanded="false" aria-controls="nav-community" aria-label="More on Community"></button>
+          <ul id="nav-community">
+            <li><a href="community.html">About</a></li>
+            <li><a href="https://github.com/orgs/memoarchitect/discussions">Discussions</a></li>
+            <li><a href="https://github.com/memoarchitect/community/discussions/categories/announcements">Announcements</a></li>
+            <li><a href="https://memoarchitect.com/blog/">Blog</a></li>
+          </ul>
+        </div>
         <a href="attributions.html">Attributions</a>
-        <a href="https://github.com/memoarchitect">GitHub</a>
       </nav>
     </header>
 
@@ -38,60 +66,140 @@
             requirements, risk controls, tests and design history file documents to it.
           </p>
           <div class="cover-actions">
-            <a class="btn-primary" href="examples.html">See an example</a>
-            <a class="btn-secondary" href="https://memoarchitect.com/memo/getting-started/">Get started</a>
+            <a class="btn-primary" href="memo.html">Explore Ontology</a>
+            <a class="btn-secondary" href="memo-architect.html">Experience Architect</a>
           </div>
         </div>
-        <a class="cover-figure" href="https://memoarchitect.com/memo/assets/memo-architecture-assurance-v-model.png"
-           aria-label="Open the full-size MEMO architecture and assurance V-model">
-          <img src="https://memoarchitect.com/memo/assets/memo-architecture-assurance-v-model.png" width="1536" height="1024"
-               alt="MEMO architecture and assurance V-model, inspired by Arcadia: five architecture layers and the assurance disciplines that connect to every layer">
-        </a>
+        <div class="cover-visual">
+          <img src="assets/hero/layers.webp" width="2000" height="1600" alt="Five layers of an architecture as stacked glass plates: operational, functional, logical, implementation and realization, joined by vertical threads" class="shown" fetchpriority="high">
+          <img src="assets/hero/blocks.webp" width="2000" height="1600" alt="A controller as raised blocks, with straight connections to its sensors, motor, clamp, speaker, network and battery" fetchpriority="low">
+          <img src="assets/hero/pump.webp" width="2000" height="1600" alt="An infusion pump taken apart: front, screen, circuit board, motor, battery and housing" fetchpriority="low">
+          <img src="assets/hero/matrix.webp" width="2000" height="1600" alt="A trace matrix as a field of blocks, raised where a test covers an item" fetchpriority="low">
+          <img src="assets/hero/thread.webp" width="2000" height="1600" alt="Cards for need, requirement, architecture, risk control, test and evidence, joined by one thread" fetchpriority="low">
+        </div>
       </section>
 
-      <section class="home-cards talks" id="product-guides" aria-label="Where to start">
-        <a class="stack-card" href="memo.html">
-          <h2>Ontology &amp; Tools</h2>
-          <p>A SysML v2 library of medical-device definitions, and the <code>memo</code> command that checks a model.</p>
-          <small>For system architects, and software and hardware engineers</small>
-        </a>
-        <a class="stack-card" href="memo-architect.html">
-          <h2>Architect</h2>
-          <p>A web app for diagrams, traceability, risk analysis and design history file documents.</p>
-          <small>For safety, security, verification, regulatory and quality teams</small>
-        </a>
-        <a class="stack-card" href="examples.html">
-          <h2>Examples &amp; Case Studies</h2>
-          <p>Complete device models and small examples that open in your browser.</p>
-          <small>For reviewers, project leads and anyone who wants to look first</small>
-        </a>
+      <section class="home-model-section" id="product-guides">
+        <div class="home-model-inner">
+          <div class="home-model-copy">
+            <div>
+              <p class="eyebrow">MEMO Ontology</p>
+              <h2>One model, two connected dimensions<span>.</span></h2>
+            </div>
+            <p class="home-model-lede">The ontology gives SysML v2 the terms and rules of a medical device. Safety, security and verification connect to every layer of the architecture.</p>
+          </div>
+          <a class="home-model-frame" href="https://memoarchitect.com/memo/assets/memo-architecture-assurance-v-model.png" aria-label="Open the full-size MEMO architecture and assurance V-model">
+            <span class="home-model-zoom">Open full size &nearr;</span>
+            <img class="home-model-image" src="https://memoarchitect.com/memo/assets/memo-architecture-assurance-v-model.png" width="1536" height="1024" alt="MEMO architecture and assurance V-model, inspired by Arcadia: five architecture layers and the assurance disciplines that connect to every layer">
+          </a>
+          <div class="thread-chain" role="img" aria-label="The chain in the model: need, requirement, architecture, behavior, risk control, verification, evidence">
+          <div class="thread-node thread-need">Need</div>
+          <div class="thread-arrow">&rarr;</div>
+          <div class="thread-node thread-req">Requirement</div>
+          <div class="thread-arrow">&rarr;</div>
+          <div class="thread-node thread-arch">Architecture</div>
+          <div class="thread-arrow">&rarr;</div>
+          <div class="thread-node thread-behavior">Behavior</div>
+          <div class="thread-arrow">&rarr;</div>
+          <div class="thread-node thread-risk">Risk control</div>
+          <div class="thread-arrow">&rarr;</div>
+          <div class="thread-node thread-ver">Verification</div>
+          <div class="thread-arrow">&rarr;</div>
+          <div class="thread-node thread-evi">Evidence</div>
+          </div>
+          <a class="btn-primary" href="memo.html">Explore Ontology</a>
+        </div>
       </section>
 
-      <section class="home-features" aria-label="What MEMO does">
-        <a class="home-feature" href="memo-architect.html#ai">
-          <img src="assets/screenshots/architect-ai-tools.webp" width="1600" height="1000" alt="The settings that connect Claude Code, Cursor and VS Code to a model" loading="lazy">
-          <h2>AI ready</h2>
-          <p>The model is plain text in Git. Claude Code, Cursor and VS Code can search it, follow traces and run the checks.</p>
-        </a>
-        <a class="home-feature" href="memo-architect.html#documents">
-          <img src="assets/screenshots/architect-documents.webp" width="1600" height="1000" alt="The Documents page with templates for plans, requirements and risk management" loading="lazy">
-          <h2>Documents from the model</h2>
-          <p>Design history file documents start from a template, and MEMO fills their tables from the model.</p>
-        </a>
-        <a class="home-feature" href="memo-architect.html#cybersecurity">
-          <img src="assets/screenshots/architect-cybersecurity.webp" width="1600" height="1000" alt="The Attack surface page of the GPCA infusion pump, with two entry points to review" loading="lazy">
-          <h2>Cybersecurity</h2>
-          <p>The attack surface is worked out from the ports and connections in the architecture.</p>
-        </a>
-        <a class="home-feature" href="memo-architect.html#verification">
-          <img src="assets/screenshots/architect-traceability.webp" width="1600" height="1000" alt="Requirements of the GPCA infusion pump, each with its test case" loading="lazy">
-          <h2>Traceability</h2>
-          <p>See which requirements have a test case, and which have none.</p>
-        </a>
+      <section class="home-model-section architect-section">
+        <div class="home-model-inner">
+          <div class="home-model-copy">
+            <div>
+              <p class="eyebrow">MEMO Architect</p>
+              <h2>One model, many ways to see it<span>.</span></h2>
+            </div>
+            <p class="home-model-lede">Architecture, behavior, risk, cybersecurity and design history file documents, all drawn from the same model.</p>
+          </div>
+<!-- deck -->
+        <div class="deck" role="group" aria-label="Diagrams and pages of MEMO Architect">
+          <ul class="deck-cards" tabindex="0">
+            <li class="deck-card"><a href="assets/screenshots/deck/states.webp" aria-label="Enlarge: State machine"><img src="assets/screenshots/deck/states.webp" width="1600" height="1000" alt="State machine in MEMO Architect" loading="lazy" draggable="false"></a><p><b>State machine</b> The modes the device can be in, and what moves it from one to the next.</p></li>
+            <li class="deck-card"><a href="assets/screenshots/deck/activity.webp" aria-label="Enlarge: Activity diagram"><img src="assets/screenshots/deck/activity.webp" width="1600" height="1000" alt="Activity diagram in MEMO Architect" loading="lazy" draggable="false"></a><p><b>Activity diagram</b> Who does what, step by step, in lanes.</p></li>
+            <li class="deck-card"><a href="assets/screenshots/deck/threat.webp" aria-label="Enlarge: Threat model"><img src="assets/screenshots/deck/threat.webp" width="1600" height="1000" alt="Threat model in MEMO Architect" loading="lazy" draggable="false"></a><p><b>Threat model</b> The way in, the attacker, the weakness and the fix.</p></li>
+            <li class="deck-card"><a href="assets/screenshots/deck/book.webp" aria-label="Enlarge: Architecture book"><img src="assets/screenshots/deck/book.webp" width="1600" height="1000" alt="Architecture book in MEMO Architect" loading="lazy" draggable="false"></a><p><b>Architecture book</b> Diagrams and text, read like a book.</p></li>
+            <li class="deck-card"><a href="assets/screenshots/deck/btree.webp" aria-label="Enlarge: Behavior tree"><img src="assets/screenshots/deck/btree.webp" width="1600" height="1000" alt="Behavior tree in MEMO Architect" loading="lazy" draggable="false"></a><p><b>Behavior tree</b> What the device tries, in order, when something goes wrong.</p></li>
+            <li class="deck-card"><a href="assets/screenshots/deck/dhf.webp" aria-label="Enlarge: DHF document"><img src="assets/screenshots/deck/dhf.webp" width="1600" height="1000" alt="DHF document in MEMO Architect" loading="lazy" draggable="false"></a><p><b>DHF document</b> A risk management plan with tables filled from the model.</p></li>
+            <li class="deck-card"><a href="assets/screenshots/deck/context.webp" aria-label="Enlarge: Context diagram"><img src="assets/screenshots/deck/context.webp" width="1600" height="1000" alt="Context diagram in MEMO Architect" loading="lazy" draggable="false"></a><p><b>Context diagram</b> The people, places and systems around the device.</p></li>
+            <li class="deck-card"><a href="assets/screenshots/deck/traceability.webp" aria-label="Enlarge: Trace matrix"><img src="assets/screenshots/deck/traceability.webp" width="1600" height="1000" alt="Trace matrix in MEMO Architect" loading="lazy" draggable="false"></a><p><b>Trace matrix</b> Which test covers which requirement.</p></li>
+            <li class="deck-card" data-first><a href="assets/screenshots/deck/ports.webp" aria-label="Enlarge: Internal block diagram"><img src="assets/screenshots/deck/ports.webp" width="1600" height="1000" alt="Internal block diagram in MEMO Architect" loading="lazy" draggable="false"></a><p><b>Internal block diagram</b> What is inside the device, and what flows between the parts.</p></li>
+            <li class="deck-card"><a href="assets/screenshots/deck/v-model.webp" aria-label="Enlarge: Architecture-centric V-model"><img src="assets/screenshots/deck/v-model.webp" width="1600" height="1000" alt="Architecture-centric V-model: the steps that build the system on the left, the steps that assure it on the right, and the MEMO model in the middle" loading="lazy" draggable="false"></a><p><b>Architecture-centric V-model</b> Building the system and assuring it both connect to one model.</p></li>
+            <li class="deck-card"><a href="assets/screenshots/deck/ai.webp" aria-label="Enlarge: AI changes, reviewed by you"><img src="assets/screenshots/deck/ai.webp" width="1600" height="1000" alt="Changes to a model proposed by an AI tool, listed for review in MEMO Architect" loading="lazy" draggable="false"></a><p><b>AI changes, reviewed by you</b> Your AI tool proposes changes to the model. Nothing is written until you apply it.</p></li>
+            <li class="deck-card"><a href="assets/screenshots/deck/screens.webp" aria-label="Enlarge: UI screens"><img src="assets/screenshots/deck/screens.webp" width="1600" height="1000" alt="UI screens in MEMO Architect" loading="lazy" draggable="false"></a><p><b>UI screens</b> Mark the regions of a screen and link them to the model.</p></li>
+            <li class="deck-card"><a href="assets/screenshots/deck/sequence.webp" aria-label="Enlarge: Sequence diagram"><img src="assets/screenshots/deck/sequence.webp" width="1600" height="1000" alt="Sequence diagram in MEMO Architect" loading="lazy" draggable="false"></a><p><b>Sequence diagram</b> Who tells whom, and when.</p></li>
+            <li class="deck-card"><a href="assets/screenshots/deck/notebooks.webp" aria-label="Enlarge: Jupyter notebooks"><img src="assets/screenshots/deck/notebooks.webp" width="1600" height="1000" alt="Jupyter notebook with a chart of the requirements that have a verification case" loading="lazy" draggable="false"></a><p><b>Jupyter notebooks</b> Open a notebook on your model, and chart what is in it.</p></li>
+            <li class="deck-card"><a href="assets/screenshots/deck/soup.webp" aria-label="Enlarge: SOUP list"><img src="assets/screenshots/deck/soup.webp" width="1600" height="1000" alt="SOUP list in MEMO Architect" loading="lazy" draggable="false"></a><p><b>SOUP list</b> Every third-party software item, its versions and where it is used.</p></li>
+            <li class="deck-card"><a href="assets/screenshots/deck/riskmatrix.webp" aria-label="Enlarge: Risk matrix"><img src="assets/screenshots/deck/riskmatrix.webp" width="1600" height="1000" alt="Risk matrix in MEMO Architect" loading="lazy" draggable="false"></a><p><b>Risk matrix</b> Every risk by severity and probability, before and after controls.</p></li>
+            <li class="deck-card"><a href="assets/screenshots/deck/python.webp" aria-label="Enlarge: Python queries"><img src="assets/screenshots/deck/python.webp" width="1600" height="1000" alt="Python query in a Jupyter notebook that lists every risk control with its file and line" loading="lazy" draggable="false"></a><p><b>Python queries</b> Ask the model a question in a few lines of Python.</p></li>
+            <li class="deck-card"><a href="assets/screenshots/deck/usecases.webp" aria-label="Enlarge: Use case diagram"><img src="assets/screenshots/deck/usecases.webp" width="1600" height="1000" alt="Use case diagram in MEMO Architect" loading="lazy" draggable="false"></a><p><b>Use case diagram</b> What each person does with the device.</p></li>
+            <li class="deck-card"><a href="assets/screenshots/deck/stride.webp" aria-label="Enlarge: Cybersecurity"><img src="assets/screenshots/deck/stride.webp" width="1600" height="1000" alt="Cybersecurity in MEMO Architect" loading="lazy" draggable="false"></a><p><b>Cybersecurity</b> Threats sorted by STRIDE, with what each attack needs.</p></li>
+            <li class="deck-card"><a href="assets/screenshots/deck/blocks.webp" aria-label="Enlarge: Block diagram"><img src="assets/screenshots/deck/blocks.webp" width="1600" height="1000" alt="Block diagram in MEMO Architect" loading="lazy" draggable="false"></a><p><b>Block diagram</b> The device, broken down part by part.</p></li>
+            <li class="deck-card"><a href="assets/screenshots/deck/risk.webp" aria-label="Enlarge: Risk chain"><img src="assets/screenshots/deck/risk.webp" width="1600" height="1000" alt="Risk chain in MEMO Architect" loading="lazy" draggable="false"></a><p><b>Risk chain</b> From cause to hazard to harm, with the controls that stop it.</p></li>
+            <li class="deck-card"><a href="assets/screenshots/deck/requirements.webp" aria-label="Enlarge: Requirements"><img src="assets/screenshots/deck/requirements.webp" width="1600" height="1000" alt="Requirements in MEMO Architect" loading="lazy" draggable="false"></a><p><b>Requirements</b> Each requirement, and the need it comes from.</p></li>
+          </ul>
+        </div>
+<!-- /deck -->
+          <p class="deck-note">Screens of Architect 1.1.0, and of JupyterLab opened from it, with example models and sample data.</p>
+          <a class="btn-primary" href="memo-architect.html">Experience Architect</a>
+        </div>
+      </section>
+
+      <section class="problem">
+        <div class="problem-copy">
+          <p class="eyebrow">The problem</p>
+          <h2>Medical devices are complex systems. Most teams still manage them as disconnected text.</h2>
+          <p>Before every design freeze or audit, senior engineers stop for weeks to rebuild the traceability by hand, across Word, Excel, Visio and requirements tools.</p>
+        </div>
+        <div class="evidence-map" aria-label="Evidence drift map">
+          <div class="map-title">Why compliance breaks when design moves</div>
+          <div class="map-row"><b>Architecture blind spots</b><span>ALM tools link text to text without knowing which component implements a control</span></div>
+          <div class="map-row"><b>Cross-tool fragmentation</b><span>PLM BOMs, SBOMs, ICDs, risk sheets, and test logs never share one model</span></div>
+          <div class="map-row"><b>Silent DHF drift</b><span>One interface or software update invalidates diagrams, risks, and tests quietly</span></div>
+          <div class="map-callout">The question every auditor asks: prove what changed, what it affected, and what evidence is still valid.</div>
+        </div>
+      </section>
+
+      <section class="standards-section">
+        <p class="eyebrow">Standards coverage</p>
+        <h2>Built for regulated medical devices<span>.</span></h2>
+        <div class="standards-grid">
+          <div class="standard-card"><h3>ISO 14971</h3><p>Hazards, harms, risk controls, risk matrices and residual risk.</p></div>
+          <div class="standard-card"><h3>IEC 62304</h3><p>Software safety classes, software architecture and verification.</p></div>
+          <div class="standard-card"><h3>ISO/IEC/IEEE 42010</h3><p>Viewpoints, views, stakeholder concerns and architecture decisions.</p></div>
+          <div class="standard-card"><h3>IEC 81001-5-1</h3><p>Threats, trust boundaries, vulnerabilities and their impact on safety.</p></div>
+        </div>
+      </section>
+
+      <section class="community-section" id="community">
+        <p class="eyebrow">Community</p>
+        <h2>Learn, explore, contribute<span>.</span></h2>
+        <ul class="community-links">
+          <li><a href="https://github.com/memoarchitect/community/discussions/new?category=q-a">Ask a question</a><span>Describe your modeling goal, with the smallest example that shows it.</span></li>
+          <li><a href="https://github.com/memoarchitect/community/discussions/new?category=ideas">Share an idea</a><span>Propose a view, an import, a rule or an addition to the ontology.</span></li>
+          <li><a href="https://github.com/memoarchitect/community/discussions/categories/announcements">Announcements</a><span>Releases, ontology updates and the roadmap.</span></li>
+          <li><a href="community.html">All of the community</a><span>Discussion categories, how to contribute, and the code of conduct.</span></li>
+        </ul>
+      </section>
+
+      <section class="cta-section">
+        <h2>Create. Compile. Assure<span>.</span></h2>
+        <p>Open a complete infusion pump model in your browser.</p>
+        <div class="cover-actions">
+          <a class="btn-primary" href="examples.html">See an example</a>
+        </div>
       </section>
       <script>
         // Sections of the earlier home page that moved to another page.
-        const moved = { '#resources': 'talks.html', '#repositories': 'talks.html#repositories' }[location.hash];
+        const moved = { '#resources': 'talks.html', '#repositories': 'memo.html#repositories' }[location.hash];
         if (moved) location.replace(moved);
       </script>
     </main>
@@ -99,30 +207,37 @@
     <footer class="site-footer">
       <div class="footer-inner">
         <div class="footer-brand">
-          <img src="assets/memo-mark.png" alt="" width="80" height="64">
-          <span>meMO</span>
+          <img src="assets/memo-mark.png" alt="meMO" width="80" height="64">
         </div>
         <div class="footer-group">
-          <h2>Product</h2>
+          <h2>Ontology</h2>
           <a href="memo.html">Ontology &amp; Tools</a>
-          <a href="memo-architect.html">Architect</a>
-          <a href="examples.html">Examples &amp; Case Studies</a>
+          <a href="https://memoarchitect.com/memo/">Documentation</a>
+          <a href="https://memoarchitect.com/memo/getting-started/">Getting started</a>
+          <a href="https://github.com/memoarchitect/memo">GitHub repository</a>
           <a href="releases.html">Release notes</a>
         </div>
         <div class="footer-group">
-          <h2>Documentation</h2>
-          <a href="https://memoarchitect.com/memo/">Ontology and tools docs</a>
-          <a href="https://memoarchitect.com/memo-architect/">Architect docs</a>
-          <a href="https://memoarchitect.com/memo/getting-started/">Getting started</a>
+          <h2>Architect</h2>
+          <a href="memo-architect.html">MEMO Architect</a>
+          <a href="https://memoarchitect.com/memo-architect/">Documentation</a>
+          <a href="memo-architect.html#install">Install</a>
+          <a href="https://github.com/memoarchitect/memo-architect">GitHub repository</a>
+          <a href="https://memoarchitect.com/memo-architect/release-notes/">Release notes</a>
+        </div>
+        <div class="footer-group">
+          <h2>Explore</h2>
+          <a href="examples.html">Examples &amp; Case Studies</a>
+          <a href="talks.html">Talks &amp; Articles</a>
           <a href="https://memoarchitect.com/blog/">Blog</a>
+          <a href="attributions.html">Attributions</a>
         </div>
         <div class="footer-group">
           <h2>Community</h2>
-          <a href="talks.html">Talks &amp; Articles</a>
-          <a href="https://memoarchitect.com/community/">Community &amp; Discussions</a>
+          <a href="community.html">About the community</a>
+          <a href="https://github.com/orgs/memoarchitect/discussions">Discussions</a>
           <a href="https://github.com/memoarchitect/community/discussions/categories/announcements">Announcements</a>
-          <a href="https://github.com/memoarchitect">GitHub</a>
-          <a href="attributions.html">Attributions</a>
+          <a href="community.html#join-a-conversation">Contribute</a>
         </div>
         <div class="footer-copy">MIT License &middot; MEMO 1.1.0</div>
       </div>
@@ -136,5 +251,7 @@
   <script type="text/javascript" src="https://www.statcounter.com/counter/counter.js" async></script>
   <noscript><img src="https://c.statcounter.com/13358161/0/22784a47/1/" alt="" width="1" height="1" style="position:absolute;left:-9999px" referrerpolicy="no-referrer-when-downgrade"></noscript>
   <!-- End of Statcounter -->
+    <script type="module" src="deck.js?v=aecc41590b"></script>
+    <script type="module" src="top-menu.js?v=4a1b0a8351"></script>
   </body>
 </html>

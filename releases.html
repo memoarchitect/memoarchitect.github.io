@@ -6,7 +6,7 @@
     <title>meMO Release notes | What changed in each release</title>
     <meta name="description" content="What changed in each meMO release, what breaks, and how to move across it.">
     <link rel="icon" type="image/png" href="assets/favicon.png">
-    <link rel="stylesheet" href="styles.css?v=6896938c79">
+    <link rel="stylesheet" href="styles.css?v=ff00eccb9c">
   </head>
   <body>
     <header class="topbar">
@@ -14,20 +14,54 @@
         <img src="assets/memo-mark.png" alt="" width="80" height="64">
       </a>
       <nav aria-label="Primary navigation">
-        <a href="memo.html">Ontology &amp; Tools</a>
-        <a href="memo-architect.html">Architect</a>
+        <div class="nav-group">
+          <a href="memo.html">Ontology &amp; Tools</a>
+          <button type="button" aria-expanded="false" aria-controls="nav-ontology" aria-label="More on Ontology and Tools"></button>
+          <ul id="nav-ontology">
+            <li><a href="memo.html#about">About</a></li>
+            <li><a href="memo.html#install">Install</a></li>
+            <li><a href="https://memoarchitect.com/memo/">Documentation</a></li>
+            <li><a href="https://memoarchitect.com/memo/getting-started/">Getting started</a></li>
+            <li><a href="https://github.com/memoarchitect/memo">GitHub repository</a></li>
+            <li><a href="releases.html">Release notes</a></li>
+          </ul>
+        </div>
+        <div class="nav-group">
+          <a href="memo-architect.html">Architect</a>
+          <button type="button" aria-expanded="false" aria-controls="nav-architect" aria-label="More on Architect"></button>
+          <ul id="nav-architect">
+            <li><a href="memo-architect.html#about">About</a></li>
+            <li><a href="memo-architect.html#install">Install</a></li>
+            <li><a href="https://memoarchitect.com/memo-architect/">Documentation</a></li>
+            <li><a href="https://github.com/memoarchitect/memo-architect">GitHub repository</a></li>
+          </ul>
+        </div>
         <a href="examples.html">Examples &amp; Case Studies</a>
         <a href="talks.html">Talks &amp; Articles</a>
-        <a href="https://memoarchitect.com/memo/">Documentation</a>
+        <div class="nav-group">
+          <a href="community.html">Community</a>
+          <button type="button" aria-expanded="false" aria-controls="nav-community" aria-label="More on Community"></button>
+          <ul id="nav-community">
+            <li><a href="community.html">About</a></li>
+            <li><a href="https://github.com/orgs/memoarchitect/discussions">Discussions</a></li>
+            <li><a href="https://github.com/memoarchitect/community/discussions/categories/announcements">Announcements</a></li>
+            <li><a href="https://memoarchitect.com/blog/">Blog</a></li>
+          </ul>
+        </div>
         <a href="attributions.html">Attributions</a>
-        <a href="https://github.com/memoarchitect">GitHub</a>
       </nav>
     </header>
 
     <div class="page-layout">
-    <aside class="side-menu" role="navigation" aria-label="Pages and sections"></aside>
+    <aside class="side-menu" role="navigation" aria-label="Release notes">
+      <p>Release notes</p>
+      <ul>
+        <li><a href="https://memoarchitect.com/memo/release-notes/">All ontology and tools releases</a></li>
+        <li><a href="https://memoarchitect.com/memo-architect/release-notes/">All Architect releases</a></li>
+      </ul>
+    </aside>
     <main class="detail">
-      <section class="detail-hero">
+      <section class="detail-hero" id="about" aria-label="About">
         <p class="eyebrow">Release notes</p>
         <h1>What changed in each release<span>.</span></h1>
         <p class="lede">
@@ -930,30 +964,37 @@
     <footer class="site-footer">
       <div class="footer-inner">
         <div class="footer-brand">
-          <img src="assets/memo-mark.png" alt="" width="80" height="64">
-          <span>meMO</span>
+          <img src="assets/memo-mark.png" alt="meMO" width="80" height="64">
         </div>
         <div class="footer-group">
-          <h2>Product</h2>
+          <h2>Ontology</h2>
           <a href="memo.html">Ontology &amp; Tools</a>
-          <a href="memo-architect.html">Architect</a>
-          <a href="examples.html">Examples &amp; Case Studies</a>
+          <a href="https://memoarchitect.com/memo/">Documentation</a>
+          <a href="https://memoarchitect.com/memo/getting-started/">Getting started</a>
+          <a href="https://github.com/memoarchitect/memo">GitHub repository</a>
           <a href="releases.html">Release notes</a>
         </div>
         <div class="footer-group">
-          <h2>Documentation</h2>
-          <a href="https://memoarchitect.com/memo/">Ontology and tools docs</a>
-          <a href="https://memoarchitect.com/memo-architect/">Architect docs</a>
-          <a href="https://memoarchitect.com/memo/getting-started/">Getting started</a>
+          <h2>Architect</h2>
+          <a href="memo-architect.html">MEMO Architect</a>
+          <a href="https://memoarchitect.com/memo-architect/">Documentation</a>
+          <a href="memo-architect.html#install">Install</a>
+          <a href="https://github.com/memoarchitect/memo-architect">GitHub repository</a>
+          <a href="https://memoarchitect.com/memo-architect/release-notes/">Release notes</a>
+        </div>
+        <div class="footer-group">
+          <h2>Explore</h2>
+          <a href="examples.html">Examples &amp; Case Studies</a>
+          <a href="talks.html">Talks &amp; Articles</a>
           <a href="https://memoarchitect.com/blog/">Blog</a>
+          <a href="attributions.html">Attributions</a>
         </div>
         <div class="footer-group">
           <h2>Community</h2>
-          <a href="talks.html">Talks &amp; Articles</a>
-          <a href="https://memoarchitect.com/community/">Community &amp; Discussions</a>
+          <a href="community.html">About the community</a>
+          <a href="https://github.com/orgs/memoarchitect/discussions">Discussions</a>
           <a href="https://github.com/memoarchitect/community/discussions/categories/announcements">Announcements</a>
-          <a href="https://github.com/memoarchitect">GitHub</a>
-          <a href="attributions.html">Attributions</a>
+          <a href="community.html#join-a-conversation">Contribute</a>
         </div>
         <div class="footer-copy">MIT License &middot; MEMO 1.1.0</div>
       </div>
@@ -967,6 +1008,7 @@
   <script type="text/javascript" src="https://www.statcounter.com/counter/counter.js" async></script>
   <noscript><img src="https://c.statcounter.com/13358161/0/22784a47/1/" alt="" width="1" height="1" style="position:absolute;left:-9999px" referrerpolicy="no-referrer-when-downgrade"></noscript>
   <!-- End of Statcounter -->
-    <script type="module" src="side-menu.js?v=2ab6f28ea6"></script>
+    <script type="module" src="side-menu.js?v=3897ba24a7"></script>
+    <script type="module" src="top-menu.js?v=4a1b0a8351"></script>
   </body>
 </html>

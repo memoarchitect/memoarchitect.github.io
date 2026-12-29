@@ -13,6 +13,7 @@ MEMO product family and links each product to its guide.
 | [memoarchitect.com/memo-architect.html](https://memoarchitect.com/memo-architect.html) | MEMO Architect: diagrams, traceability, books and DHF documents |
 | [memoarchitect.com/examples.html](https://memoarchitect.com/examples.html) | Examples & Case Studies: the complete device models and the small examples |
 | [memoarchitect.com/talks.html](https://memoarchitect.com/talks.html) | Talks & Articles: talks, slides and articles, why MEMO exists, and the repositories |
+| [memoarchitect.com/community.html](https://memoarchitect.com/community.html) | Community: where to ask, suggest, report and contribute. memoarchitect.com/community/ redirects here |
 | [memoarchitect.com/releases.html](https://memoarchitect.com/releases.html) | The main changes in each release |
 | [memoarchitect.com/attributions.html](https://memoarchitect.com/attributions.html) | Attributions: the authors and licenses of included content, and the standards, methods and tools MEMO is based on |
 
