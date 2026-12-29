@@ -3,10 +3,14 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>meMO | Medical Engineering Modeling Ontology</title>
-    <meta name="description" content="Git-native Model-Based Systems Engineering (MBSE) for medical devices: a SysML v2 ontology, a command line tool that checks the model, and a web app for diagrams, traceability and documents.">
+    <title>meMO | Connecting assurance to architecture</title>
+    <meta name="description" content="Connecting assurance to architecture. MEMO is Git-native Model-Based Systems Engineering (MBSE) for medical devices: a SysML v2 ontology, a command line tool that checks the model, and a web app for diagrams, traceability and documents.">
+    <meta property="og:title" content="meMO | Connecting assurance to architecture">
+    <meta property="og:description" content="Connecting assurance to architecture. MEMO is Git-native Model-Based Systems Engineering (MBSE) for medical devices: a SysML v2 ontology, a command line tool that checks the model, and a web app for diagrams, traceability and documents.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://memoarchitect.com/">
     <link rel="icon" type="image/png" href="assets/favicon.png">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=6896938c79">
   </head>
   <body>
     <header class="topbar">
@@ -28,7 +32,7 @@
       <section class="cover">
         <div class="cover-copy">
           <p class="eyebrow">Architecture-centric MBSE for medical devices</p>
-          <h1>Safety evidence should stay true when the system changes<span>.</span></h1>
+          <h1>Connecting assurance to architecture<span>.</span></h1>
           <p>
             <strong>meMO</strong> keeps your system architecture in Git as SysML v2 text, and connects
             requirements, risk controls, tests and design history file documents to it.
@@ -36,9 +40,6 @@
           <div class="cover-actions">
             <a class="btn-primary" href="examples.html">See an example</a>
             <a class="btn-secondary" href="https://memoarchitect.com/memo/getting-started/">Get started</a>
-          </div>
-          <div class="cover-meta">
-            <a href="releases.html#release-1-1">MEMO 1.1.0</a> &middot; Open source, MIT License
           </div>
         </div>
         <a class="cover-figure" href="https://memoarchitect.com/memo/assets/memo-architecture-assurance-v-model.png"
@@ -48,97 +49,50 @@
         </a>
       </section>
 
-      <section class="needs-section" id="product-guides">
-        <h2>Who are you, and what do you need?</h2>
-        <table class="data-table needs-table">
-          <thead><tr><th scope="col">You are</th><th scope="col">You need to</th><th scope="col">Go to</th></tr></thead>
-          <tbody>
-            <tr><th scope="row">System architects</th><td>Describe how the device is used, what it does, its parts and its interfaces</td><td><a href="memo.html#ontology">The ontology</a></td></tr>
-            <tr><th scope="row">Software and hardware engineers</th><td>Keep the design in Git and check the model on every change</td><td><a href="memo.html#tools">The tools</a></td></tr>
-            <tr><th scope="row">Safety and security engineers</th><td>Follow a hazard or threat to its control, and find what is missing</td><td><a href="memo-architect.html#safety">Risk and cybersecurity in Architect</a></td></tr>
-            <tr><th scope="row">Verification engineers</th><td>See which requirements and controls have a test and a result</td><td><a href="memo-architect.html#verification">Traceability in Architect</a></td></tr>
-            <tr><th scope="row">Regulatory and quality staff</th><td>Prepare design history file documents, and see which standards the model covers</td><td><a href="memo-architect.html#documents">Documents in Architect</a><br><a href="memo.html#standards">Standards coverage</a></td></tr>
-            <tr><th scope="row">Reviewers and project leads</th><td>Read a complete device model without installing anything</td><td><a href="examples.html">Examples &amp; Case Studies</a></td></tr>
-            <tr><th scope="row">Anyone new to MEMO</th><td>Watch a talk, or read the slides and articles</td><td><a href="talks.html">Talks &amp; Articles</a></td></tr>
-            <tr><th scope="row">Contributors</th><td>Read the source, ask a question or propose a change</td><td><a href="#repositories">Repositories</a><br><a href="https://memoarchitect.com/community/">Community</a></td></tr>
-          </tbody>
-        </table>
-      </section>
-
-      <section class="home-section" id="stack">
-        <h2>Four parts. Use the ones you need.</h2>
-        <div class="plain-grid four">
-          <article>
-            <h3><a href="memo.html#ontology">Ontology</a></h3>
-            <p>Typed SysML v2 elements and Arcadia-inspired architecture layers for safety, interfaces, behavior, hardware, software and evidence.</p>
-          </article>
-          <article>
-            <h3><a href="memo.html#methodology">Methodology</a></h3>
-            <p>Predefined viewpoints, rules, workflow stages, review gates and project bindings, as a structure to start from.</p>
-          </article>
-          <article>
-            <h3><a href="memo.html#tools">Tools</a></h3>
-            <p>The compiler front end, the rule checks and the <code>memo</code> command, on your computer and in CI.</p>
-          </article>
-          <article>
-            <h3><a href="memo-architect.html">Architect</a></h3>
-            <p>A web app for diagrams, traceability, structure matrices and design history file review, over the same model.</p>
-          </article>
-        </div>
-        <p class="fine-print">All four are stable at version 1.1.0.</p>
-      </section>
-
-      <section class="problem">
-        <div class="problem-copy">
-          <h2>One change can quietly break the evidence.</h2>
-          <p>
-            A medical device combines clinical workflows, hardware, firmware, software, screens, cybersecurity boundaries and SOUP,
-            built by teams that work in parallel. The evidence is spread over documents, drawings, spreadsheets and tools that link text to text.
-          </p>
-          <p>
-            Before a design freeze, a 510(k), a PMA or an EU MDR audit, engineers rebuild the traceability by hand.
-            The auditor asks what changed, what it affected and which evidence is still valid.
-          </p>
-        </div>
-        <a class="problem-figure" href="assets/architecture-centric-development.svg" aria-label="Open the full-size picture of architecture-centric development">
-          <img
-            src="assets/architecture-centric-development.svg"
-            alt="Architecture-centric medical device development: building the system and assuring the system both connect to a central MEMO model"
-            loading="lazy"
-          >
+      <section class="home-cards talks" id="product-guides" aria-label="Where to start">
+        <a class="stack-card" href="memo.html">
+          <h2>Ontology &amp; Tools</h2>
+          <p>A SysML v2 library of medical-device definitions, and the <code>memo</code> command that checks a model.</p>
+          <small>For system architects, and software and hardware engineers</small>
         </a>
-        <div class="plain-grid four problem-causes">
-          <article><h3>Architecture is not visible</h3><p>Requirements tools do not know which component implements a control.</p></article>
-          <article><h3>Tools are separate</h3><p>BOMs, SBOMs, interface documents, risk sheets and test logs never share one model.</p></article>
-          <article><h3>Documents go out of date</h3><p>One interface or software update makes diagrams, risks and tests invalid, and nothing reports it.</p></article>
-          <article><h3>Models are locked in</h3><p>Binary model files do not work with Git or CI, and reviewers cannot open them.</p></article>
-        </div>
+        <a class="stack-card" href="memo-architect.html">
+          <h2>Architect</h2>
+          <p>A web app for diagrams, traceability, risk analysis and design history file documents.</p>
+          <small>For safety, security, verification, regulatory and quality teams</small>
+        </a>
+        <a class="stack-card" href="examples.html">
+          <h2>Examples &amp; Case Studies</h2>
+          <p>Complete device models and small examples that open in your browser.</p>
+          <small>For reviewers, project leads and anyone who wants to look first</small>
+        </a>
       </section>
 
-      <section class="home-section" id="how-it-works">
-        <h2>Connect every safety claim to the architecture.</h2>
-        <p class="chain">Need &rarr; Requirement &rarr; Architecture &rarr; Behavior &rarr; Risk control &rarr; Verification &rarr; Evidence &rarr; View</p>
-        <div class="plain-grid three">
-          <article><h3>1. Start from the architecture</h3><p>Keep clinical workflows, functions, subsystems, interfaces, software and hardware in Git.</p></article>
-          <article><h3>2. Connect the tools you already use</h3><p>Link BOMs, CycloneDX SBOMs, requirements in CSV, external documents, test logs and Jupyter notebooks. You do not have to replace them.</p></article>
-          <article><h3>3. Review and export</h3><p>Review impact and traceability in the browser, and export Word and PDF documents from the model.</p></article>
-        </div>
-      </section>
-
-      <section class="home-section" id="repositories">
-        <h2>Repositories</h2>
-        <ul class="example-list">
-          <li><a href="https://github.com/memoarchitect/memo">memo</a><span>The ontology and methodology in SysML v2, with small examples. The <a href="https://github.com/memoarchitect/memo/tree/main/packages/tools">tools</a> are in <code>packages/tools</code>.</span></li>
-          <li><a href="https://github.com/memoarchitect/memo-architect">memo-architect</a><span>The web app for diagrams, traceability, scenarios, structure matrices, validation and document review.</span></li>
-          <li><a href="https://github.com/memoarchitect/memo-gpca-example">memo-gpca-example</a><span>The model of the GPCA infusion pump.</span></li>
-          <li><a href="https://github.com/memoarchitect/memo-surgical-robotics-example">memo-surgical-robotics-example</a><span>The models of the surgical robot and the robot cell.</span></li>
-          <li><a href="https://github.com/memoarchitect/community">community</a><span>Questions, proposals and <a href="https://github.com/memoarchitect/community/discussions/categories/announcements">announcements</a> in GitHub Discussions.</span></li>
-          <li><a href="https://github.com/memoarchitect">All repositories</a><span>The MEMO organization on GitHub.</span></li>
-        </ul>
+      <section class="home-features" aria-label="What MEMO does">
+        <a class="home-feature" href="memo-architect.html#ai">
+          <img src="assets/screenshots/architect-ai-tools.webp" width="1600" height="1000" alt="The settings that connect Claude Code, Cursor and VS Code to a model" loading="lazy">
+          <h2>AI ready</h2>
+          <p>The model is plain text in Git. Claude Code, Cursor and VS Code can search it, follow traces and run the checks.</p>
+        </a>
+        <a class="home-feature" href="memo-architect.html#documents">
+          <img src="assets/screenshots/architect-documents.webp" width="1600" height="1000" alt="The Documents page with templates for plans, requirements and risk management" loading="lazy">
+          <h2>Documents from the model</h2>
+          <p>Design history file documents start from a template, and MEMO fills their tables from the model.</p>
+        </a>
+        <a class="home-feature" href="memo-architect.html#cybersecurity">
+          <img src="assets/screenshots/architect-cybersecurity.webp" width="1600" height="1000" alt="The Attack surface page of the GPCA infusion pump, with two entry points to review" loading="lazy">
+          <h2>Cybersecurity</h2>
+          <p>The attack surface is worked out from the ports and connections in the architecture.</p>
+        </a>
+        <a class="home-feature" href="memo-architect.html#verification">
+          <img src="assets/screenshots/architect-traceability.webp" width="1600" height="1000" alt="Requirements of the GPCA infusion pump, each with its test case" loading="lazy">
+          <h2>Traceability</h2>
+          <p>See which requirements have a test case, and which have none.</p>
+        </a>
       </section>
       <script>
-        // The resources section of the earlier home page is now a page.
-        if (location.hash === '#resources') location.replace('talks.html');
+        // Sections of the earlier home page that moved to another page.
+        const moved = { '#resources': 'talks.html', '#repositories': 'talks.html#repositories' }[location.hash];
+        if (moved) location.replace(moved);
       </script>
     </main>
 

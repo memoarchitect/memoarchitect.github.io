@@ -6,7 +6,7 @@
     <title>meMO Architect</title>
     <meta name="description" content="MEMO Architect is a web app that opens a MEMO model as diagrams, traceability, risk analysis, books and design history file documents.">
     <link rel="icon" type="image/png" href="assets/favicon.png">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=6896938c79">
   </head>
   <body>
     <header class="topbar">
@@ -24,12 +24,19 @@
       </nav>
     </header>
 
+    <div class="page-layout">
+    <aside class="side-menu" role="navigation" aria-label="Pages and sections"></aside>
     <main class="detail">
       <section class="detail-hero">
         <h1>Architect<span>.</span></h1>
         <p class="lede">
           A web app that runs on your computer and opens your MEMO model as diagrams, tables, books and documents.
           Every page reads the same SysML v2 files, and changes are saved to those files.
+        </p>
+        <p class="for-who">
+          <strong>For safety and security engineers</strong> who <a href="#safety">follow a hazard or threat to its control</a>.
+          <strong>For verification engineers</strong> who <a href="#verification">look for requirements and controls without a test or a result</a>.
+          <strong>For regulatory and quality staff</strong> who <a href="#documents">prepare design history file documents</a>.
         </p>
         <div class="hero-actions">
           <a class="btn-primary" href="#install">Install</a>
@@ -47,60 +54,115 @@
       </p>
 
       <figure class="screenshot">
-        <img src="assets/screenshots/architect-risk.png" width="1600" height="800"
-             alt="The Risk Analysis page of MEMO Architect with the GPCA infusion pump: seven hazards, and the risk chain of the over infusion risk">
-        <figcaption>Risk Analysis for the <a href="examples.html#gpca">GPCA infusion pump</a></figcaption>
+        <img src="assets/screenshots/architect-home.webp" width="1600" height="1000" alt="The home page of MEMO Architect with the surgical robot">
+        <figcaption>MEMO Architect 1.1.0 with the <a href="examples.html#surgical-robot">surgical robot</a>. The pictures below show the <a href="examples.html#gpca">GPCA infusion pump</a>, the robot cell and the gastric bypass example.</figcaption>
       </figure>
 
       <section class="technical-section" id="features">
         <div class="section-title">
-          <h2>What it does for you</h2>
+          <h2>What you can do with it</h2>
         </div>
-        <div class="plain-grid three">
-          <article id="architecture">
-            <h3>System architects</h3>
-            <p>Follow a system from its clinical procedures to its functions, logical structure and interfaces. Switch between diagrams, matrices and tables without changing the model.</p>
+        <div class="features">
+          <article class="feature" id="documents">
+            <a href="assets/screenshots/architect-documents.webp" aria-label="Open the picture of Design history file documents"><img src="assets/screenshots/architect-documents.webp" width="1600" height="1000" alt="The Documents page with templates for plans, requirements and risk management" loading="lazy"></a>
+            <div>
+              <small>Regulatory and quality staff</small>
+              <h3>Design history file documents</h3>
+              <p>Start from 76 document templates, each labelled with its standard. MEMO fills their tables from the model, and shows where each document stands.</p>
+            </div>
           </article>
-          <article id="design">
-            <h3>Software and hardware engineers</h3>
-            <p>See the software, SOUP, SBOM, hardware and BOM of a system, and what a change to one element affects.</p>
+          <article class="feature" id="safety">
+            <a href="assets/screenshots/architect-risk-matrix.webp" aria-label="Open the picture of ISO 14971 risk analysis"><img src="assets/screenshots/architect-risk-matrix.webp" width="1600" height="1000" alt="The Risk Matrix of the GPCA infusion pump" loading="lazy"></a>
+            <div>
+              <small>Safety engineers</small>
+              <h3>ISO 14971 risk analysis</h3>
+              <p>Hazards, failure modes and use-related risks in one place, with the risk matrix before and after the controls.</p>
+            </div>
           </article>
-          <article id="safety">
-            <h3>Safety and security engineers</h3>
-            <p>Follow a thread from intended use through hazards, controls, requirements and architecture to verification and evidence. Work on cybersecurity in the same model.</p>
+          <article class="feature" id="cybersecurity">
+            <a href="assets/screenshots/architect-cybersecurity.webp" aria-label="Open the picture of Cybersecurity and attack surface"><img src="assets/screenshots/architect-cybersecurity.webp" width="1600" height="1000" alt="The Attack surface page of the GPCA infusion pump, with two entry points to review" loading="lazy"></a>
+            <div>
+              <small>Security engineers</small>
+              <h3>Cybersecurity and attack surface</h3>
+              <p>The attack surface is worked out from the ports and connections in the architecture. Work with STRIDE threats, vulnerabilities, weaknesses and SPECTRA tables on the same page.</p>
+            </div>
           </article>
-          <article id="verification">
-            <h3>Verification engineers</h3>
-            <p>Find closure gaps, stale evidence, missing acceptance criteria, controls that are not allocated, and scenarios that are not covered.</p>
+          <article class="feature" id="design">
+            <a href="assets/screenshots/architect-soup.webp" aria-label="Open the picture of SOUP, SBOM and BOM"><img src="assets/screenshots/architect-soup.webp" width="1600" height="1000" alt="The SOUP library of the robot cell" loading="lazy"></a>
+            <div>
+              <small>Software and hardware engineers</small>
+              <h3>SOUP, SBOM and BOM</h3>
+              <p>See the supplier, versions and safety class of each SOUP item, and which system uses it. Import a CycloneDX SBOM or a hardware BOM.</p>
+            </div>
           </article>
-          <article id="documents">
-            <h3>Regulatory and quality staff</h3>
-            <p>Generate design history file documents from the model, see the status of each one, and prepare design reviews, safety reviews and targeted re-verification.</p>
+          <article class="feature" id="verification">
+            <a href="assets/screenshots/architect-traceability.webp" aria-label="Open the picture of Traceability"><img src="assets/screenshots/architect-traceability.webp" width="1600" height="1000" alt="Requirements of the GPCA infusion pump, each with its test case" loading="lazy"></a>
+            <div>
+              <small>Verification engineers</small>
+              <h3>Traceability</h3>
+              <p>Open a ready-made trace, such as requirement to test case, and see at once what has no link. Export it as a spreadsheet or a Word file.</p>
+            </div>
           </article>
-          <article id="reading">
-            <h3>Reviewers and project leads</h3>
-            <p>Read a system as a book, chapter by chapter, and export a book, chapter or view to Word or PDF.</p>
+          <article class="feature" id="architecture">
+            <a href="assets/screenshots/architect-systems.webp" aria-label="Open the picture of Systems, from the outside in"><img src="assets/screenshots/architect-systems.webp" width="1600" height="1000" alt="The Nested System Explorer with the GPCA infusion pump" loading="lazy"></a>
+            <div>
+              <small>System architects</small>
+              <h3>Systems, from the outside in</h3>
+              <p>Open a system and go down through its logical, hardware and software parts, with their connections drawn for you.</p>
+            </div>
+          </article>
+          <article class="feature" id="clinical">
+            <a href="assets/screenshots/architect-clinical-procedures.webp" aria-label="Open the picture of Clinical procedures"><img src="assets/screenshots/architect-clinical-procedures.webp" width="1600" height="1000" alt="A gastric bypass procedure with its clinical scenarios" loading="lazy"></a>
+            <div>
+              <small>Clinical and usability engineers</small>
+              <h3>Clinical procedures</h3>
+              <p>Describe a procedure once, with its workflows, scenarios and steps, and compare how different systems perform it.</p>
+            </div>
+          </article>
+          <article class="feature" id="ai">
+            <a href="assets/screenshots/architect-ai-tools.webp" aria-label="Open the picture of AI ready"><img src="assets/screenshots/architect-ai-tools.webp" width="1600" height="1000" alt="The settings that connect Claude Code, Cursor and VS Code to a model" loading="lazy"></a>
+            <div>
+              <small>Anyone who works with an AI coding tool</small>
+              <h3>AI ready</h3>
+              <p>The model is plain text in Git, and MEMO includes an MCP server. Claude Code, Cursor and VS Code can search the model, follow traces and run the checks. A change that a tool proposes in Architect waits until you apply it.</p>
+            </div>
+          </article>
+          <article class="feature" id="reading">
+            <a href="assets/screenshots/architect-books.webp" aria-label="Open the picture of Books"><img src="assets/screenshots/architect-books.webp" width="1600" height="1000" alt="A chapter of the GPCA pump architecture book, with its context diagram" loading="lazy"></a>
+            <div>
+              <small>Reviewers and project leads</small>
+              <h3>Books</h3>
+              <p>Read a system as a book, chapter by chapter, with live diagrams. Export a book, a chapter or a view to Word or PDF.</p>
+            </div>
           </article>
         </div>
       </section>
 
       <section class="technical-section" id="pages">
         <div class="section-title">
-          <h2>Main pages</h2>
+          <h2>Also in Architect</h2>
         </div>
         <ul class="example-list">
-          <li><strong>System Explorer</strong><span>Choose a system and follow its architecture, assurance and documents.</span></li>
-          <li><strong>Books</strong><span>Browse the viewpoints as tiles, or read a book chapter by chapter.</span></li>
           <li><strong>Model Explorer</strong><span>Browse, filter and search all elements of the model.</span></li>
           <li><strong>Diagrams</strong><span>Architecture, behavior, risk and interface diagrams.</span></li>
           <li><strong>Flows and scenarios</strong><span>Walk through activities and interactions step by step.</span></li>
           <li><strong>Structure matrix (DSM)</strong><span>See the dependencies between parts, for impact analysis.</span></li>
-          <li><strong>Traceability</strong><span>Matrices from requirement to verification, with completeness.</span></li>
-          <li><strong>DHF Workbench</strong><span>The design history file documents, with the status of each.</span></li>
-          <li><strong>Import and export</strong><span>CSV, CycloneDX SBOM, hardware BOM and <a href="https://memoarchitect.com/memo-architect/cli/import/">other formats</a>.</span></li>
           <li><strong>Ontology</strong><span>Browse the MEMO types and relationships.</span></li>
+          <li><strong>Gaps and reviews</strong><span>Stale evidence, missing acceptance criteria, controls that are not allocated and scenarios that are not covered.</span></li>
+          <li><strong>Model Assistant</strong><span>Ask about the model in plain English, with your own API key. It proposes edits, and you decide which to apply.</span></li>
+          <li><strong>JupyterLab</strong><span>Open notebooks for calculations on the model.</span></li>
         </ul>
         <p class="fine-print"><strong>People decide.</strong> Architect shows gaps and the scope of a change. The rules and human review remain the authority. The model supports the reviewer and does not replace them.</p>
+      </section>
+
+      <section class="technical-section" id="connect">
+        <div class="section-title">
+          <h2>Connect the tools you already use</h2>
+        </div>
+        <p class="model-overview-lede">
+          Import requirements from CSV, a CycloneDX SBOM, a hardware BOM and <a href="https://memoarchitect.com/memo-architect/cli/import/">other formats</a>.
+          Link external documents, test logs and Jupyter notebooks. You do not have to replace those tools.
+        </p>
       </section>
 
       <section class="technical-section" id="install">
@@ -129,6 +191,7 @@
         </p>
       </section>
     </main>
+    </div>
 
     <footer class="site-footer">
       <div class="footer-inner">
@@ -170,5 +233,6 @@
   <script type="text/javascript" src="https://www.statcounter.com/counter/counter.js" async></script>
   <noscript><img src="https://c.statcounter.com/13358161/0/22784a47/1/" alt="" width="1" height="1" style="position:absolute;left:-9999px" referrerpolicy="no-referrer-when-downgrade"></noscript>
   <!-- End of Statcounter -->
+    <script type="module" src="side-menu.js?v=2ab6f28ea6"></script>
   </body>
 </html>

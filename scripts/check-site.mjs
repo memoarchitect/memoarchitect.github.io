@@ -1,3 +1,4 @@
+import { createHash } from 'node:crypto';
 import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { dirname, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -19,6 +20,14 @@ const productPages = {
     packages: { '@memoarchitect/architect': pkg.memoVersions.architect },
   },
 };
+
+// The addresses of the stylesheet and the side menu hold a hash of their content.
+// A browser that kept an older copy then loads the new one together with the new page.
+const versioned = (file) =>
+  `${file}?v=${createHash('sha256').update(readFileSync(resolve(root, file))).digest('hex').slice(0, 10)}`;
+const stylesUrl = versioned('styles.css');
+const sideMenuUrl = versioned('side-menu.js');
+const sideMenuPages = [...readFileSync(resolve(root, 'side-menu.js'), 'utf8').matchAll(/\['([\w-]+\.html)'/g)].map((match) => match[1]);
 
 // Pages kept only so that old links work. They have no menu or footer.
 const redirects = ['memo-tools.html'];
@@ -46,6 +55,16 @@ for (const name of htmlFiles) {
     if (!html.includes('1.0 stability guarantee.')) failures.push(`${name}: missing the 1.0 stability guarantee notice`);
   }
   if (!redirects.includes(name)) {
+    if (!html.includes(`<link rel="stylesheet" href="${stylesUrl}">`)) {
+      failures.push(`${name}: the stylesheet address must be ${stylesUrl}`);
+    }
+    if (name !== 'index.html') {
+      if (!html.includes(`<script type="module" src="${sideMenuUrl}"></script>`)) {
+        failures.push(`${name}: the side menu address must be ${sideMenuUrl}`);
+      }
+      if (!html.includes('<aside class="side-menu"')) failures.push(`${name}: missing the place for the side menu`);
+      if (!sideMenuPages.includes(name)) failures.push(`${name}: not listed in side-menu.js`);
+    }
     if (menuOf(html) !== homeMenu) failures.push(`${name}: the menu differs from the menu of index.html`);
     if (!html.slice(html.indexOf('<footer')).includes(` ${pkg.version}`)) {
       failures.push(`${name}: the footer does not name version ${pkg.version}`);

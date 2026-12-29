@@ -6,7 +6,7 @@
     <title>meMO Ontology &amp; Tools</title>
     <meta name="description" content="The MEMO ontology is a SysML v2 library of medical-device definitions. The memo command reads a model and checks it against the MEMO rules.">
     <link rel="icon" type="image/png" href="assets/favicon.png">
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="styles.css?v=6896938c79">
   </head>
   <body>
     <header class="topbar">
@@ -24,6 +24,8 @@
       </nav>
     </header>
 
+    <div class="page-layout">
+    <aside class="side-menu" role="navigation" aria-label="Pages and sections"></aside>
     <main class="detail">
       <section class="detail-hero">
         <h1>Ontology &amp; Tools<span>.</span></h1>
@@ -32,12 +34,13 @@
           The <strong>tools</strong> are one command, <code>memo</code>, that reads the model and checks it.
           SysML v2 is the language. MEMO adds the medical-device vocabulary and the method.
         </p>
+        <p class="for-who">
+          <strong>For system architects</strong> who describe how a device is used, what it does, its parts and its interfaces.
+          <strong>For software and hardware engineers</strong> who keep the design in Git and check it on every change.
+          <strong>For regulatory and quality staff</strong> who need to see <a href="#standards">which standards the model covers</a>.
+        </p>
         <div class="hero-actions">
           <a class="btn-primary" href="#install">Install</a>
-          <a class="btn-secondary" href="#ontology">The ontology</a>
-          <a class="btn-secondary" href="#methodology">The methodology</a>
-          <a class="btn-secondary" href="#standards">Standards coverage</a>
-          <a class="btn-secondary" href="#tools">The tools</a>
           <a class="btn-secondary" href="https://memoarchitect.com/memo/">Documentation</a>
           <a class="btn-secondary" href="https://github.com/memoarchitect/memo">GitHub repository</a>
         </div>
@@ -251,6 +254,7 @@ Errors (1):
         </div>
       </section>
     </main>
+    </div>
 
     <footer class="site-footer">
       <div class="footer-inner">
@@ -292,5 +296,6 @@ Errors (1):
   <script type="text/javascript" src="https://www.statcounter.com/counter/counter.js" async></script>
   <noscript><img src="https://c.statcounter.com/13358161/0/22784a47/1/" alt="" width="1" height="1" style="position:absolute;left:-9999px" referrerpolicy="no-referrer-when-downgrade"></noscript>
   <!-- End of Statcounter -->
+    <script type="module" src="side-menu.js?v=2ab6f28ea6"></script>
   </body>
 </html>
