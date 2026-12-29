@@ -4,10 +4,7 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>meMO | Medical Engineering Modeling Ontology</title>
-    <meta
-      name="description"
-      content="Practical, Git-native Model-Based Systems Engineering (MBSE) for regulated medical devices — keeping architecture, ISO 14971 risk files, IEC 62304 software evidence, and DHF documents synchronized as the design changes."
-    >
+    <meta name="description" content="Git-native Model-Based Systems Engineering (MBSE) for medical devices: a SysML v2 ontology, a command line tool that checks the model, and a web app for diagrams, traceability and documents.">
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
@@ -17,431 +14,127 @@
         <span>meMO</span>
       </a>
       <nav aria-label="Primary navigation">
-        <a href="memo.html">ontology</a>
-        <a href="memo-tools.html">tools</a>
-        <a href="memo-architect.html">architect</a>
-        <a href="https://memoarchitect.com/examples/">examples</a>
-        <a href="releases.html">releases</a>
-        <a href="#resources">resources</a>
-        <a href="#product-guides" class="nav-docs">guides</a>
-        <a href="https://memoarchitect.com/memo/">documentation</a>
-        <a href="https://memoarchitect.com/blog/">blog</a>
-        <a href="https://memoarchitect.com/community/">community</a>
-        <a href="https://github.com/memoarchitect/community/discussions/categories/announcements">announcements</a>
+        <a href="memo.html">Ontology &amp; Tools</a>
+        <a href="memo-architect.html">Architect</a>
+        <a href="examples.html">Examples &amp; Case Studies</a>
+        <a href="/#resources">Documentation</a>
+        <a href="https://memoarchitect.com/blog/">Blog</a>
         <a href="https://github.com/memoarchitect">GitHub</a>
       </nav>
     </header>
 
     <main>
       <section class="cover">
-        <div class="pronounce">meMO / mee-moh</div>
         <div class="cover-copy">
-          <p class="eyebrow">Architecture-Centric MBSE &middot; System-as-Code for Medical Devices</p>
+          <p class="eyebrow">Architecture-centric MBSE for medical devices</p>
           <h1>Safety evidence should stay true when the system changes<span>.</span></h1>
           <p>
-            Requirements tools link flat text to flat text. <strong>meMO</strong> keeps
-            your system architecture in Git as code &mdash; connecting requirements,
-            risk controls, BOMs, and DHF documents directly to the design, federated
-            across the tools your team already uses.
+            <strong>meMO</strong> keeps your system architecture in Git as SysML v2 text, and connects
+            requirements, risk controls, tests and design history file documents to it.
           </p>
-          <aside class="stability-notice" aria-label="MEMO 1.0 release notice">
-            <strong>MEMO 1.1.0 is here.</strong> One command, <code>memo</code>, runs
-            Tools and Architect. Architect 1.1.0 also has a security fix, so update from 1.0.0.
-            <a href="releases.html#release-1-1">See what changed</a>.
-          </aside>
           <div class="cover-actions">
-            <a class="btn-primary" href="#product-guides">Explore MEMO</a>
-            <a class="btn-secondary" href="#repositories">Browse Repositories</a>
-            <a class="btn-secondary" href="https://github.com/memoarchitect" target="_blank" rel="noopener">GitHub Org &rarr;</a>
-          </div>
-          <div class="repo-strip" aria-label="Direct GitHub repository links">
-            <span class="repo-strip-label">Repos:</span>
-            <a class="repo-pill" href="https://github.com/memoarchitect/memo" target="_blank" rel="noopener"><svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>memo</a>
-            <a class="repo-pill" href="https://github.com/memoarchitect/memo/tree/main/packages/tools" target="_blank" rel="noopener">tools</a>
-            <a class="repo-pill" href="https://github.com/memoarchitect/memo-architect" target="_blank" rel="noopener">memo-architect</a>
-            <a class="repo-pill" href="https://github.com/memoarchitect/memo-gpca-example" target="_blank" rel="noopener">gpca-example</a>
-            <a class="repo-pill" href="https://github.com/memoarchitect/memo-surgical-robotics-example" target="_blank" rel="noopener">surgical-robotics-example</a>
-            <a class="repo-pill" href="https://github.com/memoarchitect/community" target="_blank" rel="noopener">community</a>
+            <a class="btn-primary" href="examples.html">See an example</a>
+            <a class="btn-secondary" href="#parts">What is in MEMO</a>
           </div>
           <div class="cover-meta">
-            <code>MEMO 1.1.0</code> &middot; open source MBSE &middot; ISO 14971 &middot; IEC 62304 &middot; IEC 62366 &middot; FDA Cybersecurity &middot; SysML v2 under the hood
+            <a href="releases.html#release-1-1">MEMO 1.1.0</a> &middot; Open source, MIT License
           </div>
+        </div>
+      </section>
+
+      <section class="stack-section" id="parts">
+        <h2>Where to start<span>.</span></h2>
+        <div class="stack-grid">
+          <a class="stack-card" href="memo.html">
+            <h3>Ontology &amp; Tools</h3>
+            <p>The SysML v2 definitions you model a medical device with, and the <code>memo</code> command that checks the model.</p>
+            <span class="stack-link">Read about the ontology and tools &rarr;</span>
+          </a>
+          <a class="stack-card" href="memo-architect.html">
+            <h3>Architect</h3>
+            <p>A web app that opens the same model as diagrams, traceability, risk analysis, books and documents.</p>
+            <span class="stack-link">Read about Architect &rarr;</span>
+          </a>
+          <a class="stack-card" href="examples.html">
+            <h3>Examples &amp; Case Studies</h3>
+            <p>An infusion pump, a surgical robot and small focused models. Open each one in your browser, with nothing to install.</p>
+            <span class="stack-link">Open the examples &rarr;</span>
+          </a>
         </div>
       </section>
 
       <section class="problem">
         <div class="problem-copy">
-          <p class="eyebrow">The problem</p>
-          <h2>Medical devices are complex systems. Most teams still manage them as disconnected text.</h2>
+          <p class="eyebrow">Why MEMO</p>
+          <h2>One change can quietly break the evidence.</h2>
           <p>
-            A modern medical device spans clinical workflows, hardware assemblies,
-            embedded firmware, application software, UI screens, cybersecurity boundaries,
-            and third-party SOUP &mdash; built by parallel teams moving on different cadences.
+            Requirements, risk files, diagrams, parts lists and test records usually live in
+            separate tools that link text to text. None of them knows which component carries
+            out a risk control, or what else depends on it.
           </p>
           <p>
-            Yet engineering evidence is scattered across Word docs, Visio diagrams,
-            Excel ICDs, PLM BOMs, SBOMs, and requirements-only ALM tools that only link
-            flat text to flat text. None of them understand the actual architecture:
-            which subsystem owns a function, which port carries a safety-critical signal,
-            or which ISO 14971 risk control breaks when a module changes.
-          </p>
-          <p>
-            So before every design freeze, 510(k), PMA, or EU MDR audit, senior engineers
-            stop building product for weeks to reconstruct traceability and DHF alignment
-            by hand. Meanwhile, legacy desktop MBSE tools lock architecture inside proprietary
-            binary databases that cannot live in Git, cannot federate PLM/CI/test data,
-            and cannot be read by clinical or RA/QA reviewers.
+            MEMO starts from the architecture and links everything else to it, so a review can
+            begin with what changed, what it affects and which evidence is still valid.
           </p>
         </div>
-        <div class="evidence-map" aria-label="Evidence drift map">
-          <div class="map-title">Why compliance breaks when design moves</div>
-          <div class="map-row"><b>Architecture blind spots</b><span>ALM tools link text to text without knowing which component implements a control</span></div>
-          <div class="map-row"><b>Cross-tool fragmentation</b><span>PLM BOMs, SBOMs, ICDs, risk sheets, and test logs never share one model</span></div>
-          <div class="map-row"><b>Silent DHF drift</b><span>One interface or software update invalidates diagrams, risks, and tests quietly</span></div>
-          <div class="map-row"><b>Walled-garden MBSE</b><span>Legacy binary tools lock out Git, CI automation, and non-specialist reviewers</span></div>
-          <div class="map-callout">The question every auditor asks: prove what changed, what it affected, and what evidence is still valid.</div>
-        </div>
-      </section>
-
-      <section class="thread-section">
-        <p class="eyebrow">Architecture-centric MBSE</p>
-        <h2>Anchor every safety claim to the real architecture<span>.</span></h2>
-        <p class="thread-lede">
-          <strong>Start from the architecture</strong> &mdash; clinical workflows, functions, subsystems, interfaces, software, and hardware in Git (powered by SysML v2 under the hood).
-          <strong>Federate your existing tools</strong> &mdash; link PLM BOMs, CycloneDX SBOMs, ALM/CSV requirements, external document URIs, bench/HIL telemetry, and Jupyter analyses without rip-and-replace.
-          <strong>Review in the browser &amp; export DHF</strong> &mdash; impact, traceability, and Word/PDF documents stay true automatically.
-        </p>
-        <div class="thread-chain">
-          <div class="thread-node thread-need">Need</div>
-          <div class="thread-arrow">&rarr;</div>
-          <div class="thread-node thread-req">Requirement</div>
-          <div class="thread-arrow">&rarr;</div>
-          <div class="thread-node thread-arch">Architecture</div>
-          <div class="thread-arrow">&rarr;</div>
-          <div class="thread-node thread-behavior">Behavior</div>
-          <div class="thread-arrow">&rarr;</div>
-          <div class="thread-node thread-risk">Risk Control</div>
-          <div class="thread-arrow">&rarr;</div>
-          <div class="thread-node thread-ver">Verification</div>
-          <div class="thread-arrow">&rarr;</div>
-          <div class="thread-node thread-evi">Evidence</div>
-          <div class="thread-arrow">&rarr;</div>
-          <div class="thread-node thread-view">View</div>
-        </div>
-        <div style="margin-top: 32px; max-width: 1080px; margin-inline: auto;">
+        <a class="problem-figure" href="assets/architecture-centric-development.svg" aria-label="Open the full-size picture of architecture-centric development">
           <img
             src="assets/architecture-centric-development.svg"
-            alt="Architecture-centric medical device development V-model showing Build the system and Assure the system tiers connected bidirectionally to a central MEMO architecture modeling, analysis, and generation hub"
-            style="width: 100%; height: auto; border-radius: 14px; box-shadow: 0 12px 32px rgba(8, 39, 68, 0.10);"
+            alt="Architecture-centric medical device development: building the system and assuring the system both connect to a central MEMO model"
             loading="lazy"
           >
-        </div>
-      </section>
-
-      <section class="home-model-section">
-        <div class="home-model-inner">
-          <div class="home-model-copy">
-            <div>
-              <p class="eyebrow">Architecture + assurance</p>
-              <h2>One model, two connected dimensions<span>.</span></h2>
-            </div>
-            <p class="home-model-lede">Operational intent moves through functional, logical, implementation, and realization layers while assurance disciplines connect across the lifecycle.</p>
-          </div>
-          <a class="home-model-frame"
-             href="https://memoarchitect.com/memo/assets/memo-architecture-assurance-v-model.png"
-             aria-label="Open the full-size MEMO architecture and assurance V-model">
-            <span class="home-model-zoom">Open full size &nearr;</span>
-            <img class="home-model-image"
-                 src="https://memoarchitect.com/memo/assets/memo-architecture-assurance-v-model.png"
-                 alt="MEMO architecture and assurance V-model showing five architecture layers and cross-cutting lifecycle disciplines"
-                 loading="lazy">
-          </a>
-        </div>
-      </section>
-
-      <section class="stack-section">
-        <p class="eyebrow">The stack</p>
-        <h2>Four parts, adopt what you need<span>.</span></h2>
-        <div class="stack-grid">
-          <a class="stack-card" href="memo.html">
-            <div class="stack-num">01</div>
-            <h3>Ontology</h3>
-            <p>Typed SysML v2 elements and Arcadia-inspired architecture layers for safety, interfaces, behavior, hardware/software, and evidence.</p>
-            <span class="stack-status stable">v1.1.0 &middot; Stable</span>
-          </a>
-          <a class="stack-card" href="memo.html">
-            <div class="stack-num">02</div>
-            <h3>Methodology</h3>
-            <p>Predefined viewpoints, rules, workflow stages, review gates, and project bindings. A working structure to start from.</p>
-            <span class="stack-status stable">v1.1.0 &middot; Stable</span>
-          </a>
-          <a class="stack-card" href="memo-tools.html">
-            <div class="stack-num">03</div>
-            <h3>Tools</h3>
-            <p>Compiler front end, rule validator, and CLI that check the model. Run <code>memo validate</code> in CI.</p>
-            <span class="stack-status stable">v1.1.0 &middot; Stable</span>
-          </a>
-          <a class="stack-card" href="memo-architect.html">
-            <div class="stack-num">04</div>
-            <h3>Architect</h3>
-            <p>A web app for diagrams, traceability, DSM, and DHF review. Every page reads the same source model.</p>
-            <span class="stack-status stable">v1.1.0 &middot; Stable</span>
-          </a>
-        </div>
+        </a>
       </section>
 
       <section class="standards-section">
-        <p class="eyebrow">Standards coverage</p>
-        <h2>Built for regulated medical devices<span>.</span></h2>
+        <h2>Standards it supports<span>.</span></h2>
         <div class="standards-grid">
           <div class="standard-card">
             <h3>ISO 14971</h3>
-            <p>Hazards, harms, risk controls, risk matrices, residual risk, risk management file views, and closure rules for hazard-control-verification chains.</p>
+            <p>Hazards, harms, risk controls and residual risk, with rules that find a missing control or verification.</p>
           </div>
           <div class="standard-card">
             <h3>IEC 62304</h3>
-            <p>Safety classification (A/B/C), software architecture layers, verification obligations, and lifecycle-stage scoping.</p>
-          </div>
-          <div class="standard-card">
-            <h3>ISO/IEC/IEEE 42010</h3>
-            <p>Architecture viewpoints, views, stakeholder concerns, and architecture decisions.</p>
+            <p>Software safety classes, software architecture, SOUP and verification.</p>
           </div>
           <div class="standard-card">
             <h3>IEC 81001-5-1</h3>
-            <p>Cybersecurity threat modeling, trust boundaries, vulnerability/mitigation links, and impact-on-safety connections.</p>
+            <p>Threats, trust boundaries, mitigations and their effect on safety.</p>
+          </div>
+          <div class="standard-card">
+            <h3>ISO/IEC/IEEE 42010</h3>
+            <p>Stakeholders, concerns, viewpoints, views and architecture decisions.</p>
           </div>
         </div>
       </section>
 
       <section class="resources-section" id="resources">
-        <p class="eyebrow">Resources</p>
-        <h2>Learn, explore, contribute<span>.</span></h2>
-        <p class="resources-lede">Presentations, source code, and documentation to get started with meMO.</p>
-
+        <h2>Documentation and resources<span>.</span></h2>
         <div class="resources-groups">
           <div class="resource-group" id="product-guides">
-            <h3 class="resource-group-title">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="M8 21h8"/><path d="M12 17v4"/></svg>
-              Presentations
-            </h3>
-            <div class="resource-cards">
-              <a class="resource-card" href="assets/resources/MEMO_Introduction.pdf" target="_blank">
-                <div class="resource-icon resource-icon-pdf">PDF</div>
-                <div class="resource-info">
-                  <h4>meMO Introduction</h4>
-                  <p>System-as-Code Fest 2026 &middot; 34 slides covering the ontology, methodology, GPCA worked example, and adoption guidance.</p>
-                </div>
-                <span class="resource-action">Download &darr;</span>
-              </a>
-              <a class="resource-card" href="https://www.youtube.com/watch?v=fGEGZoKZZOA" target="_blank" rel="noopener">
-                <div class="resource-icon resource-icon-video">Video</div>
-                <div class="resource-info">
-                  <h4>Medical Device Architecture Modeling as Code</h4>
-                  <p>Somesh Kashyap presents ontology-backed safety assurance and the MEMO approach.</p>
-                </div>
-                <span class="resource-action">Watch &rarr;</span>
-              </a>
-            </div>
+            <h3 class="resource-group-title">Documentation</h3>
+            <ul class="link-list">
+              <li><a href="https://memoarchitect.com/memo/getting-started/">Getting started</a><span>Build and check a first model</span></li>
+              <li><a href="https://memoarchitect.com/memo/">Ontology and tools</a><span>Every definition, relationship, rule and command</span></li>
+              <li><a href="https://memoarchitect.com/memo-architect/">Architect</a><span>Installation and a guide to each page of the app</span></li>
+            </ul>
           </div>
-
+          <div class="resource-group">
+            <h3 class="resource-group-title">Watch and read</h3>
+            <ul class="link-list">
+              <li><a href="https://www.youtube.com/watch?v=fGEGZoKZZOA">Medical Device Architecture Modeling as Code</a><span>Video of Somesh Kashyap&rsquo;s talk</span></li>
+              <li><a href="assets/resources/MEMO_Introduction.pdf">meMO Introduction</a><span>PDF, 34 slides, System-as-Code Fest 2026</span></li>
+              <li><a href="https://memoarchitect.com/blog/">Blog</a><span>Modeling patterns and safety articles</span></li>
+            </ul>
+          </div>
           <div class="resource-group" id="repositories">
-            <h3 class="resource-group-title">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-              GitHub Repositories
-            </h3>
-            <p class="resources-lede">Jump directly to the source repositories for the ontology, CLI tools, Architect workbench, worked medical-device examples, and community hub.</p>
-            <div class="resource-cards">
-              <a class="resource-card" href="https://github.com/memoarchitect/memo" target="_blank" rel="noopener">
-                <div class="resource-icon resource-icon-repo">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-                </div>
-                <div class="resource-info">
-                  <h4>memoarchitect/memo</h4>
-                  <p>Portable SysML v2 ontology and methodology source, with focused examples. MIT licensed.</p>
-                </div>
-                <span class="resource-action">View &rarr;</span>
-              </a>
-              <a class="resource-card" href="https://github.com/memoarchitect/memo/tree/main/packages/tools" target="_blank" rel="noopener">
-                <div class="resource-icon resource-icon-repo">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-                </div>
-                <div class="resource-info">
-                  <h4>memoarchitect/memo &middot; packages/tools</h4>
-                  <p>SysML v2 compilation, semantic model builder, rule validator, and <code>memo</code> CLI.</p>
-                </div>
-                <span class="resource-action">View &rarr;</span>
-              </a>
-              <a class="resource-card" href="https://github.com/memoarchitect/memo-architect" target="_blank" rel="noopener">
-                <div class="resource-icon resource-icon-repo">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-                </div>
-                <div class="resource-info">
-                  <h4>memoarchitect/memo-architect</h4>
-                  <p>Visual workbench for diagrams, traceability, scenarios, DSM, validation, and DHF review.</p>
-                </div>
-                <span class="resource-action">View &rarr;</span>
-              </a>
-              <a class="resource-card" href="https://github.com/memoarchitect/memo-gpca-example" target="_blank" rel="noopener">
-                <div class="resource-icon resource-icon-repo">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-                </div>
-                <div class="resource-info">
-                  <h4>memoarchitect/memo-gpca-example</h4>
-                  <p>Worked Generic Patient-Controlled Analgesia (GPCA) infusion pump SysML v2 reference project.</p>
-                </div>
-                <span class="resource-action">View &rarr;</span>
-              </a>
-              <a class="resource-card" href="https://github.com/memoarchitect/memo-surgical-robotics-example" target="_blank" rel="noopener">
-                <div class="resource-icon resource-icon-repo">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-                </div>
-                <div class="resource-info">
-                  <h4>memoarchitect/memo-surgical-robotics-example</h4>
-                  <p>Worked surgical robotics &amp; robot cell SysML v2 System-of-Systems reference project.</p>
-                </div>
-                <span class="resource-action">View &rarr;</span>
-              </a>
-              <a class="resource-card" href="https://github.com/memoarchitect/community" target="_blank" rel="noopener">
-                <div class="resource-icon resource-icon-repo">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0 0 24 12c0-6.63-5.37-12-12-12z"/></svg>
-                </div>
-                <div class="resource-info">
-                  <h4>memoarchitect/community</h4>
-                  <p>Community hub, Q&amp;A, RFCs, and Announcements in GitHub Discussions.</p>
-                </div>
-                <span class="resource-action">View &rarr;</span>
-              </a>
-            </div>
+            <h3 class="resource-group-title">Source and community</h3>
+            <ul class="link-list">
+              <li><a href="https://github.com/memoarchitect/memo">memo</a><span>Repository of the ontology and tools</span></li>
+              <li><a href="https://github.com/memoarchitect/memo-architect">memo-architect</a><span>Repository of the web app</span></li>
+              <li><a href="https://memoarchitect.com/community/">Community &amp; Discussions</a><span>Questions, ideas and announcements</span></li>
+            </ul>
           </div>
-
-          <div class="resource-group">
-            <h3 class="resource-group-title">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
-              Live Model Dashboards
-            </h3>
-            <p class="resources-lede">Browse published SysML v2 models right in your browser — each dashboard launches read-only MEMO Architect, the Dedicated Book Viewer, and the interactive SysML Query REPL.</p>
-            <div class="resource-cards">
-              <a class="resource-card" href="https://memoarchitect.com/memo-gpca-example/">
-                <div class="resource-icon resource-icon-docs">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
-                </div>
-                <div class="resource-info">
-                  <h4>GPCA Infusion Pump</h4>
-                  <p>Complete worked medical-device reference model: clinical workflows, ISO 14971 risk chain, architecture, and verification.</p>
-                </div>
-                <span class="resource-action">Open &rarr;</span>
-              </a>
-              <a class="resource-card" href="https://memoarchitect.com/memo-surgical-robotics-example/">
-                <div class="resource-icon resource-icon-docs">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 1 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 1 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 1 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 1 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
-                </div>
-                <div class="resource-info">
-                  <h4>Surgical Robotics &amp; Robot Cell</h4>
-                  <p>End-to-end surgical robotic system and robot cell product family models in Architect, Book Viewer, and Query REPL.</p>
-                </div>
-                <span class="resource-action">Open &rarr;</span>
-              </a>
-              <a class="resource-card" href="https://memoarchitect.com/examples/">
-                <div class="resource-icon resource-icon-docs">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
-                </div>
-                <div class="resource-info">
-                  <h4>MEMO Built-in Examples</h4>
-                  <p>The focused SysML v2 examples shipped in <code>@memoarchitect/ontology</code> — open any example in Architect, Viewer, or REPL.</p>
-                </div>
-                <span class="resource-action">Open &rarr;</span>
-              </a>
-            </div>
-          </div>
-
-          <div class="resource-group">
-            <h3 class="resource-group-title">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
-              Documentation
-            </h3>
-            <p class="resources-lede">Choose the guide for the product you are using. The ontology defines the model; Tools compiles and checks it; Architect provides review views over that same source.</p>
-            <div class="resource-cards">
-              <a class="resource-card" href="memo.html">
-                <div class="resource-icon resource-icon-docs">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
-                </div>
-                <div class="resource-info">
-                  <h4>MEMO Ontology guide</h4>
-                  <p>Learn the SysML v2 vocabulary, layers, relationships, and worked medical-device modeling examples.</p>
-                </div>
-                <span class="resource-action">Explore &rarr;</span>
-              </a>
-              <a class="resource-card" href="memo-tools.html">
-                <div class="resource-icon resource-icon-docs">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"/><line x1="12" y1="19" x2="20" y2="19"/></svg>
-                </div>
-                <div class="resource-info">
-                  <h4>MEMO Tools guide</h4>
-                  <p>Compile the model, run the closure rules, and use the CLI in CI.</p>
-                </div>
-                <span class="resource-action">Explore &rarr;</span>
-              </a>
-              <a class="resource-card" href="memo-architect.html">
-                <div class="resource-icon resource-icon-docs">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18M9 9v12"/></svg>
-                </div>
-                <div class="resource-info">
-                  <h4>MEMO Architect guide</h4>
-                  <p>Explore the visual workbench for diagrams, traceability, scenarios, DSM, and DHF review.</p>
-                </div>
-                <span class="resource-action">Explore &rarr;</span>
-              </a>
-            </div>
-          </div>
-
-          <div class="resource-group">
-            <h3 class="resource-group-title">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-              Blog &amp; Community
-            </h3>
-            <p class="resources-lede">Read engineering deep dives, follow release announcements, and join architecture and regulatory modeling discussions.</p>
-            <div class="resource-cards">
-              <a class="resource-card" href="https://memoarchitect.com/blog/">
-                <div class="resource-icon resource-icon-docs">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
-                </div>
-                <div class="resource-info">
-                  <h4>Engineering Blog</h4>
-                  <p>Articles on SysML v2 modeling patterns, ISO 14971 safety threads, IEC 62304 assurance, and MEMO architecture.</p>
-                </div>
-                <span class="resource-action">Read &rarr;</span>
-              </a>
-              <a class="resource-card" href="https://memoarchitect.com/community/">
-                <div class="resource-icon resource-icon-docs">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
-                </div>
-                <div class="resource-info">
-                  <h4>Community &amp; Discussions</h4>
-                  <p>Ask questions, share modeling conventions, and propose ontology or Architect enhancements with the MEMO community.</p>
-                </div>
-                <span class="resource-action">Join &rarr;</span>
-              </a>
-              <a class="resource-card" href="https://github.com/memoarchitect/community/discussions/categories/announcements">
-                <div class="resource-icon resource-icon-docs">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 8A6 6 0 0 0 6 8c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.73 21a2 2 0 0 1-3.46 0"/></svg>
-                </div>
-                <div class="resource-info">
-                  <h4>Announcements</h4>
-                  <p>Follow official release milestones, ontology updates, and roadmap news in GitHub Discussions.</p>
-                </div>
-                <span class="resource-action">View &rarr;</span>
-              </a>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <section class="cta-section">
-        <h2>Create. Compile. Assure<span>.</span></h2>
-        <p>Author the architecture, federate your tools, and keep every safety claim verified as the design changes. <strong>It&rsquo;s a compiler for your assurance stack.</strong></p>
-        <div class="cta-actions">
-          <a class="btn-primary" href="#product-guides">Explore MEMO</a>
-          <a class="btn-secondary" href="https://github.com/memoarchitect/memo">View on GitHub</a>
         </div>
       </section>
     </main>
@@ -452,21 +145,26 @@
           <img src="assets/logo.svg" alt="" width="28" height="25">
           <span>meMO</span>
         </div>
-        <div class="footer-links">
-          <a href="memo.html">Ontology</a>
-          <a href="memo-tools.html">Tools</a>
+        <div class="footer-group">
+          <h2>Product</h2>
+          <a href="memo.html">Ontology &amp; Tools</a>
           <a href="memo-architect.html">Architect</a>
-          <a href="https://memoarchitect.com/memo-gpca-example/">GPCA</a>
-          <a href="https://memoarchitect.com/memo-surgical-robotics-example/">Robotics</a>
-          <a href="https://memoarchitect.com/examples/">Examples</a>
+          <a href="examples.html">Examples &amp; Case Studies</a>
           <a href="releases.html">Release notes</a>
-          <a href="attributions.html">Attributions</a>
-          <a href="#resources">Resources</a>
-          <a href="#product-guides">Guides</a>
+        </div>
+        <div class="footer-group">
+          <h2>Documentation</h2>
+          <a href="https://memoarchitect.com/memo/">Ontology and tools docs</a>
+          <a href="https://memoarchitect.com/memo-architect/">Architect docs</a>
+          <a href="https://memoarchitect.com/memo/case-studies/">Case studies</a>
           <a href="https://memoarchitect.com/blog/">Blog</a>
+        </div>
+        <div class="footer-group">
+          <h2>Community</h2>
           <a href="https://memoarchitect.com/community/">Community &amp; Discussions</a>
           <a href="https://github.com/memoarchitect/community/discussions/categories/announcements">Announcements</a>
-          <a href="https://github.com/memoarchitect/memo">GitHub</a>
+          <a href="https://github.com/memoarchitect">GitHub</a>
+          <a href="attributions.html">Attributions</a>
         </div>
         <div class="footer-copy">MIT License &middot; MEMO 1.1.0</div>
       </div>

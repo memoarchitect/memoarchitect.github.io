@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>meMO Examples &amp; Case Studies</title>
+    <meta name="description" content="Complete MEMO models of an infusion pump, a surgical robot and a robot cell, and small focused examples, all open in the browser.">
+    <link rel="stylesheet" href="styles.css">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="meMO home">
+        <img src="assets/logo.svg" alt="" width="34" height="31">
+        <span>meMO</span>
+      </a>
+      <nav aria-label="Primary navigation">
+        <a href="memo.html">Ontology &amp; Tools</a>
+        <a href="memo-architect.html">Architect</a>
+        <a href="examples.html" class="active" aria-current="page">Examples &amp; Case Studies</a>
+        <a href="/#resources">Documentation</a>
+        <a href="https://memoarchitect.com/blog/">Blog</a>
+        <a href="https://github.com/memoarchitect">GitHub</a>
+      </nav>
+    </header>
+
+    <main class="detail">
+      <section class="detail-hero">
+        <h1>Examples &amp; Case Studies<span>.</span></h1>
+        <p class="lede">
+          Read a complete device model, or open a small example that shows one idea. Every model opens in your browser.
+        </p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#case-studies">Case studies</a>
+          <a class="btn-secondary" href="#small-examples">Small examples</a>
+        </div>
+      </section>
+
+      <section class="technical-section" id="case-studies">
+        <div class="section-title">
+          <h2>Case studies</h2>
+        </div>
+
+        <article class="case" id="gpca">
+          <div>
+            <h3>GPCA infusion pump</h3>
+            <p>
+              A patient-controlled analgesia pump gives an opioid at a prescribed rate and lets the patient ask for extra doses within limits.
+              The model covers every layer, from clinical workflow to evidence. It is based on the public Generic PCA pump research.
+            </p>
+            <p class="case-question"><strong>Question to follow:</strong> what does the pump do when a patient asks for a dose during the lockout?</p>
+          </div>
+          <ul class="case-links">
+            <li><a class="btn-primary" href="https://memoarchitect.com/memo-gpca-example/architect/">Open in Architect</a></li>
+            <li><a href="https://memoarchitect.com/memo/case-studies/gpca/">Read the case study</a></li>
+            <li><a href="https://memoarchitect.com/memo/examples/gpca-walkthrough/">Follow the dose request</a></li>
+            <li><a href="https://memoarchitect.com/memo-gpca-example/viewer/">Read it as a book</a></li>
+            <li><a href="https://github.com/memoarchitect/memo-gpca-example">Source on GitHub</a></li>
+          </ul>
+        </article>
+
+        <article class="case" id="surgical-robot">
+          <div>
+            <h3>Surgical robot</h3>
+            <p>
+              A surgeon&rsquo;s console, a patient cart with instrument arms and a vision tower. One book shows how the robot works.
+              A second covers its requirements, risks, cybersecurity and verification. The robot is fictional.
+            </p>
+            <p class="case-question"><strong>Question to follow:</strong> how does the robot detect that a joint is not where it should be?</p>
+          </div>
+          <ul class="case-links">
+            <li><a class="btn-primary" href="https://memoarchitect.com/memo-surgical-robotics-example/models/surgical-robotic-system/architect/">Open in Architect</a></li>
+            <li><a href="https://memoarchitect.com/memo/case-studies/surgical-robot/">Read the case study</a></li>
+            <li><a href="https://memoarchitect.com/memo-surgical-robotics-example/viewer/">Read it as a book</a></li>
+            <li><a href="https://github.com/memoarchitect/memo-surgical-robotics-example">Source on GitHub</a></li>
+          </ul>
+        </article>
+
+        <article class="case" id="robot-cell">
+          <div>
+            <h3>Robot cell family</h3>
+            <p>
+              A system of systems: navigation, manipulation and perception, with the interfaces between them.
+              The robotic arm is modeled down to its hardware and software. The cell is fictional.
+            </p>
+            <p class="case-question"><strong>Question to follow:</strong> what does each system send to the others?</p>
+          </div>
+          <ul class="case-links">
+            <li><a class="btn-primary" href="https://memoarchitect.com/memo-surgical-robotics-example/models/robot-cell-family/architect/">Open in Architect</a></li>
+            <li><a href="https://memoarchitect.com/memo-surgical-robotics-example/viewer/">Read it as a book</a></li>
+            <li><a href="https://github.com/memoarchitect/memo-surgical-robotics-example/tree/main/robot-cell-family">Source on GitHub</a></li>
+          </ul>
+        </article>
+      </section>
+
+      <section class="technical-section" id="small-examples">
+        <div class="section-title">
+          <h2>Small examples</h2>
+        </div>
+        <p class="model-overview-lede">
+          Each one explains one idea, and all of them come with the ontology package. You can also open them from the
+          <a href="https://memoarchitect.com/examples/">examples dashboard</a>, with a query console for each.
+        </p>
+        <h3 class="credit-heading">Medical devices</h3>
+        <table class="data-table examples-table">
+          <thead><tr><th scope="col">Example</th><th scope="col">What it shows</th><th scope="col">Open</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Temperature alarm</th><td data-label="Shows">An alarm task connected to its detection function, risk control and verification. Start with this one.</td><td data-label="Open"><a href="https://memoarchitect.com/examples/models/temperature-alarm/architect/" aria-label="Open Temperature alarm in Architect">Architect</a> &middot; <a href="https://memoarchitect.com/memo/examples/temperature-alarm/">Guide</a></td></tr>
+            <tr><th scope="row">Embedded infusion pump</th><td data-label="Shows">Software modules, runtime components and deployment</td><td data-label="Open"><a href="https://memoarchitect.com/examples/models/embedded-infusion-pump/architect/" aria-label="Open Embedded infusion pump in Architect">Architect</a> &middot; <a href="https://memoarchitect.com/memo/examples/embedded-infusion-pump/">Guide</a></td></tr>
+            <tr><th scope="row">Connected patient monitor</th><td data-label="Shows">Interfaces, trust boundaries and cybersecurity</td><td data-label="Open"><a href="https://memoarchitect.com/examples/models/connected-patient-monitor/architect/" aria-label="Open Connected patient monitor in Architect">Architect</a> &middot; <a href="https://memoarchitect.com/memo/examples/connected-patient-monitor/">Guide</a></td></tr>
+            <tr><th scope="row">Software-only medical device</th><td data-label="Shows">Software architecture and its execution context</td><td data-label="Open"><a href="https://memoarchitect.com/examples/models/software-only-medical-device/architect/" aria-label="Open Software-only medical device in Architect">Architect</a> &middot; <a href="https://memoarchitect.com/memo/examples/software-only-medical-device/">Guide</a></td></tr>
+            <tr><th scope="row">IVD laboratory system</th><td data-label="Shows">Specimen, fluid and coded-measurement flows</td><td data-label="Open"><a href="https://memoarchitect.com/examples/models/ivd-laboratory-system/architect/" aria-label="Open IVD laboratory system in Architect">Architect</a> &middot; <a href="https://memoarchitect.com/memo/examples/ivd-laboratory-system/">Guide</a></td></tr>
+            <tr><th scope="row">Surgical robot interlock</th><td data-label="Shows">Independent channels and interlocks</td><td data-label="Open"><a href="https://memoarchitect.com/examples/models/surgical-robot/architect/" aria-label="Open Surgical robot interlock in Architect">Architect</a> &middot; <a href="https://memoarchitect.com/memo/examples/surgical-robot/">Guide</a></td></tr>
+            <tr><th scope="row">Manual surgical instrument</th><td data-label="Shows">Mechanical parts and patient contact</td><td data-label="Open"><a href="https://memoarchitect.com/examples/models/manual-surgical-instrument/architect/" aria-label="Open Manual surgical instrument in Architect">Architect</a> &middot; <a href="https://memoarchitect.com/memo/examples/manual-surgical-instrument/">Guide</a></td></tr>
+            <tr><th scope="row">Reusable instrument</th><td data-label="Shows">Cleaning, inspection and reprocessing</td><td data-label="Open"><a href="https://memoarchitect.com/examples/models/reusable-instrument/architect/" aria-label="Open Reusable instrument in Architect">Architect</a> &middot; <a href="https://memoarchitect.com/memo/examples/reusable-instrument/">Guide</a></td></tr>
+            <tr><th scope="row">Pulse oximeter</th><td data-label="Shows">An oxygen saturation measurement and its low-level alarm</td><td data-label="Open"><a href="https://memoarchitect.com/examples/models/pulse-oximeter/architect/" aria-label="Open Pulse oximeter in Architect">Architect</a> &middot; <a href="https://github.com/memoarchitect/memo/tree/main/examples/pulse-oximeter">Source</a></td></tr>
+            <tr><th scope="row">Patient warmer</th><td data-label="Shows">A small model to query from Python</td><td data-label="Open"><a href="https://memoarchitect.com/examples/models/patient-warmer/architect/" aria-label="Open Patient warmer in Architect">Architect</a> &middot; <a href="https://github.com/memoarchitect/memo/tree/main/examples/patient-warmer">Source</a></td></tr>
+          </tbody>
+        </table>
+        <h3 class="credit-heading">Clinical workflows</h3>
+        <table class="data-table examples-table">
+          <thead><tr><th scope="col">Example</th><th scope="col">What it shows</th><th scope="col">Open</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Surgical closure</th><td data-label="Shows">A clinical workflow and its scenarios</td><td data-label="Open"><a href="https://memoarchitect.com/examples/models/surgical-closure-workflow/architect/" aria-label="Open Surgical closure in Architect">Architect</a> &middot; <a href="https://memoarchitect.com/memo/examples/surgical-closure-workflow/">Guide</a></td></tr>
+            <tr><th scope="row">Gastric bypass variants</th><td data-label="Shows">One procedure compared on three platforms</td><td data-label="Open"><a href="https://memoarchitect.com/examples/models/gastric-bypass-variants/architect/" aria-label="Open Gastric bypass variants in Architect">Architect</a> &middot; <a href="https://memoarchitect.com/memo/examples/gastric-bypass-variants/">Guide</a></td></tr>
+          </tbody>
+        </table>
+        <h3 class="credit-heading">Modeling techniques</h3>
+        <table class="data-table examples-table">
+          <thead><tr><th scope="col">Example</th><th scope="col">What it shows</th><th scope="col">Open</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Functional, logical, physical</th><td data-label="Shows">A logical component realized by software and mechanics</td><td data-label="Open"><a href="https://memoarchitect.com/examples/models/functional-logical-physical/architect/" aria-label="Open Functional, logical, physical in Architect">Architect</a> &middot; <a href="https://memoarchitect.com/memo/examples/functional-logical-physical/">Guide</a></td></tr>
+            <tr><th scope="row">Multidimensional layers</th><td data-label="Shows">The same component in different views</td><td data-label="Open"><a href="https://memoarchitect.com/examples/models/multidimensional-layers/architect/" aria-label="Open Multidimensional layers in Architect">Architect</a> &middot; <a href="https://memoarchitect.com/memo/examples/multidimensional-layers/">Guide</a></td></tr>
+            <tr><th scope="row">Infusion system internal block diagram</th><td data-label="Shows">Nested blocks, boundary ports and typed interfaces</td><td data-label="Open"><a href="https://memoarchitect.com/examples/models/infusion-system-ibd/architect/" aria-label="Open Infusion system internal block diagram in Architect">Architect</a> &middot; <a href="https://github.com/memoarchitect/memo/tree/main/examples/infusion-system-ibd">Source</a></td></tr>
+            <tr><th scope="row">Nested architecture matrix</th><td data-label="Shows">Structure and traceability matrices with several levels</td><td data-label="Open"><a href="https://memoarchitect.com/examples/models/nested-architecture-dsm/architect/" aria-label="Open Nested architecture matrix in Architect">Architect</a> &middot; <a href="https://github.com/memoarchitect/memo/tree/main/examples/nested-architecture-dsm">Source</a></td></tr>
+            <tr><th scope="row">UI screen regions</th><td data-label="Shows">Areas of a screen traced to functions and risk controls</td><td data-label="Open"><a href="https://memoarchitect.com/examples/models/ui-screen-regions/architect/" aria-label="Open UI screen regions in Architect">Architect</a> &middot; <a href="https://github.com/memoarchitect/memo/tree/main/examples/ui-screen-regions">Source</a></td></tr>
+            <tr><th scope="row">ROS mobile robot</th><td data-label="Shows">Using the ROS 2 extension</td><td data-label="Open"><a href="https://memoarchitect.com/examples/models/ros-mobile-robot/architect/" aria-label="Open ROS mobile robot in Architect">Architect</a> &middot; <a href="https://github.com/memoarchitect/memo/tree/main/examples/ros-mobile-robot">Source</a></td></tr>
+            <tr><th scope="row">SysML diagram samples</th><td data-label="Shows">One view for each kind of diagram</td><td data-label="Open"><a href="https://memoarchitect.com/examples/models/sysml-diagram-samples/architect/" aria-label="Open SysML diagram samples in Architect">Architect</a> &middot; <a href="https://memoarchitect.com/memo/examples/sysml-diagram-samples/">Guide</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="assets/logo.svg" alt="" width="28" height="25">
+          <span>meMO</span>
+        </div>
+        <div class="footer-group">
+          <h2>Product</h2>
+          <a href="memo.html">Ontology &amp; Tools</a>
+          <a href="memo-architect.html">Architect</a>
+          <a href="examples.html">Examples &amp; Case Studies</a>
+          <a href="releases.html">Release notes</a>
+        </div>
+        <div class="footer-group">
+          <h2>Documentation</h2>
+          <a href="https://memoarchitect.com/memo/">Ontology and tools docs</a>
+          <a href="https://memoarchitect.com/memo-architect/">Architect docs</a>
+          <a href="https://memoarchitect.com/memo/case-studies/">Case studies</a>
+          <a href="https://memoarchitect.com/blog/">Blog</a>
+        </div>
+        <div class="footer-group">
+          <h2>Community</h2>
+          <a href="https://memoarchitect.com/community/">Community &amp; Discussions</a>
+          <a href="https://github.com/memoarchitect/community/discussions/categories/announcements">Announcements</a>
+          <a href="https://github.com/memoarchitect">GitHub</a>
+          <a href="attributions.html">Attributions</a>
+        </div>
+        <div class="footer-copy">MIT License &middot; MEMO 1.1.0</div>
+      </div>
+    </footer>
+  <!-- Statcounter (invisible): page-view counts for memoarchitect.com -->
+  <script type="text/javascript">
+  var sc_project=13358161;
+  var sc_invisible=1;
+  var sc_security="22784a47";
+  </script>
+  <script type="text/javascript" src="https://www.statcounter.com/counter/counter.js" async></script>
+  <noscript><img src="https://c.statcounter.com/13358161/0/22784a47/1/" alt="" width="1" height="1" style="position:absolute;left:-9999px" referrerpolicy="no-referrer-when-downgrade"></noscript>
+  <!-- End of Statcounter -->
+  </body>
+</html>

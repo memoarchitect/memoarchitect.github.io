@@ -3,8 +3,8 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>meMO Architect | Workbench</title>
-    <meta name="description" content="meMO Architect — a web app for diagrams, traceability, DSM, and DHF review over the same source model.">
+    <title>meMO Architect</title>
+    <meta name="description" content="MEMO Architect is a web app that opens a MEMO model as diagrams, traceability, risk analysis, books and design history file documents.">
     <link rel="stylesheet" href="styles.css">
   </head>
   <body>
@@ -14,47 +14,87 @@
         <span>meMO</span>
       </a>
       <nav aria-label="Primary navigation">
-        <a href="memo.html">ontology</a>
-        <a href="memo-tools.html">tools</a>
-        <a href="memo-architect.html" class="active">architect</a>
-        <a href="https://memoarchitect.com/examples/">examples</a>
-        <a href="https://memoarchitect.com/memo-architect/" class="nav-docs">documentation</a>
-        <a href="https://memoarchitect.com/blog/">blog</a>
-        <a href="https://memoarchitect.com/community/">community</a>
-        <a href="https://github.com/memoarchitect/community/discussions/categories/announcements">announcements</a>
+        <a href="memo.html">Ontology &amp; Tools</a>
+        <a href="memo-architect.html" class="active" aria-current="page">Architect</a>
+        <a href="examples.html">Examples &amp; Case Studies</a>
+        <a href="/#resources">Documentation</a>
+        <a href="https://memoarchitect.com/blog/">Blog</a>
         <a href="https://github.com/memoarchitect">GitHub</a>
       </nav>
     </header>
 
     <main class="detail">
-      <a class="back-link" href="/">&larr; Back to overview</a>
       <section class="detail-hero">
-        <p class="eyebrow">Layer 04 &middot; Architect <span class="wip-badge">Published preview</span></p>
-        <h1>A web app over the same model<span>.</span></h1>
+        <h1>Architect<span>.</span></h1>
         <p class="lede">
-          Explore a system, read the views in its books and trace requirements to verification. Each tool reads the same SysML source.
+          A web app that runs on your computer and opens your MEMO model as diagrams, tables, books and documents.
+          Every page reads the same SysML v2 files, and changes are saved to those files.
         </p>
         <div class="hero-actions">
-          <a class="btn-primary" href="#live-dashboards">Try live dashboards</a>
-          <a class="btn-secondary" href="#install">Install from npm</a>
+          <a class="btn-primary" href="examples.html">Try it in your browser</a>
+          <a class="btn-secondary" href="#install">Install</a>
           <a class="btn-secondary" href="https://memoarchitect.com/memo-architect/">Documentation</a>
           <a class="btn-secondary" href="https://github.com/memoarchitect/memo-architect">GitHub repository</a>
-          <a class="btn-secondary" href="https://www.npmjs.com/package/@memoarchitect/architect">View on npm</a>
         </div>
       </section>
 
-      <aside class="stability-notice" aria-label="1.0 stability guarantee">
-        <strong>1.0 stability guarantee.</strong>
-        MEMO Architect 1.1.0 follows Semantic Versioning (SemVer) and installs the matching
-        1.1.0 Ontology and Tools packages automatically, giving teams a stable, reproducible
-        workbench across 1.x releases.
-      </aside>
+      <figure class="screenshot">
+        <img src="assets/screenshots/architect-risk.png" width="1600" height="1000"
+             alt="The Risk Analysis page of MEMO Architect with the GPCA infusion pump: seven hazards, and the risk chain of the over infusion risk">
+        <figcaption>Risk Analysis for the <a href="examples.html#gpca">GPCA infusion pump</a></figcaption>
+      </figure>
+
+      <section class="technical-section" id="features">
+        <div class="section-title">
+          <h2>What you can do</h2>
+        </div>
+        <div class="plain-grid three">
+          <article>
+            <h3>Explore the system</h3>
+            <p>Choose a system and follow its clinical procedures, functions, logical structure, software and hardware.</p>
+          </article>
+          <article>
+            <h3>Draw and walk through</h3>
+            <p>Use architecture, interface, behavior and risk diagrams, and walk through a flow step by step.</p>
+          </article>
+          <article>
+            <h3>Trace and find gaps</h3>
+            <p>Follow a hazard to its control, requirement and test. Traceability and structure matrices show what is missing.</p>
+          </article>
+          <article>
+            <h3>See what a change affects</h3>
+            <p>List the elements, tests and documents that depend on the element you change.</p>
+          </article>
+          <article>
+            <h3>Read it as a book</h3>
+            <p>Read the views of a system chapter by chapter, and export a book, chapter or view to Word or PDF.</p>
+          </article>
+          <article>
+            <h3>Prepare documents</h3>
+            <p>Generate design history file documents from the model, and see the status of each one.</p>
+          </article>
+        </div>
+      </section>
+
+      <section class="technical-section" id="live-dashboards">
+        <div class="section-title">
+          <h2>Try it first</h2>
+        </div>
+        <p class="model-overview-lede">
+          Each published example opens in Architect in your browser. Edits there are not saved.
+        </p>
+        <p class="link-row-inline">
+          <a href="https://memoarchitect.com/memo-gpca-example/architect/">Infusion pump &rarr;</a>
+          <a href="https://memoarchitect.com/memo-surgical-robotics-example/models/surgical-robotic-system/architect/">Surgical robot &rarr;</a>
+          <a href="examples.html">All examples &rarr;</a>
+        </p>
+      </section>
 
       <section class="technical-section" id="install">
         <div class="section-title">
-          <p class="eyebrow">Installation</p>
-          <h2>Install and start the visual workbench</h2>
+          <h2>Install</h2>
         </div>
+        <p class="model-overview-lede">Requires Node.js 26 or later and a <a href="https://memoarchitect.com/memo/how-to/install/compilers/">SysML v2 compiler</a>. Run these commands in the folder of your model.</p>
         <div class="terminal-block">
           <div class="terminal-header">
             <span class="terminal-dot"></span>
@@ -66,141 +106,14 @@
 <span class="t-prompt">$</span> <span class="t-cmd">npx memo dashboard</span>
 <span class="t-out">&rarr; open http://127.0.0.1:3000</span></pre>
         </div>
-        <p>
-          Requires Node.js 26 or later. Tools provides the <code>memo</code> command.
-          Install the same version of both packages. The matching Ontology comes with them.
+        <p class="after-terminal">
+          <a href="memo.html#tools">MEMO Tools</a> provides the <code>memo</code> command. The matching ontology comes with it.
+          <a href="https://www.npmjs.com/package/@memoarchitect/architect">Architect on npm</a>
         </p>
-      </section>
-
-      <section class="technical-section" id="live-dashboards">
-        <div class="section-title">
-          <p class="eyebrow">Live in your browser &middot; Read-only</p>
-          <h2>Explore published model dashboards</h2>
-        </div>
-        <p>
-          Open any reference model or built-in example directly in your browser —
-          each dashboard launches read-only <strong>MEMO Architect</strong>, the
-          <strong>Dedicated Book Viewer</strong>, and the interactive
-          <strong>SysML Query REPL</strong>, auto-rebuilt on every npm release.
+        <p class="fine-print">
+          <strong>1.0 stability guarantee.</strong> Architect follows Semantic Versioning across 1.x releases. Use the same version of
+          Architect and Tools. See the <a href="releases.html#release-1-1">release notes</a>.
         </p>
-        <div class="modes-grid">
-          <a class="mode-card" href="https://memoarchitect.com/memo-gpca-example/" style="text-decoration:none;color:inherit;">
-            <div class="mode-icon">&#9877;</div>
-            <h3>GPCA Infusion Pump &rarr;</h3>
-            <p>Full worked medical-device reference model: clinical workflows, ISO 14971 risk chain, architecture, requirements, and verification.</p>
-          </a>
-          <a class="mode-card" href="https://memoarchitect.com/memo-surgical-robotics-example/" style="text-decoration:none;color:inherit;">
-            <div class="mode-icon">&#9881;</div>
-            <h3>Surgical Robotics &amp; Robot Cell &rarr;</h3>
-            <p>End-to-end surgical robotic system and multi-system robot cell product family models, with Architect, Book Viewer, and Query REPL.</p>
-          </a>
-          <a class="mode-card" href="https://memoarchitect.com/examples/" style="text-decoration:none;color:inherit;">
-            <div class="mode-icon">&#9733;</div>
-            <h3>MEMO Built-in Examples &rarr;</h3>
-            <p>The focused SysML v2 examples shipped in <code>@memoarchitect/ontology</code> — open any example in Architect, Viewer, or REPL.</p>
-          </a>
-        </div>
-      </section>
-
-      <section class="modes-section">
-        <p class="eyebrow">Explore and review</p>
-        <div class="modes-grid">
-          <div class="mode-card">
-            <div class="mode-icon">&#9678;</div>
-            <h3>System Explorer</h3>
-            <p>Choose a system and follow its architecture, assurance and documents.</p>
-          </div>
-          <div class="mode-card">
-            <div class="mode-icon">&#9783;</div>
-            <h3>Books</h3>
-            <p>Browse viewpoints as tiles or read a book chapter by chapter. Export a book, chapter or view to Word or PDF.</p>
-          </div>
-          <div class="mode-card">
-            <div class="mode-icon">&#9776;</div>
-            <h3>Model Explorer</h3>
-            <p>Browse all model elements with filtering, search, and detail views.</p>
-          </div>
-          <div class="mode-card">
-            <div class="mode-icon">&#9671;</div>
-            <h3>Diagram</h3>
-            <p>Architecture, behavior, risk, and interface diagrams (ReactFlow + ELK).</p>
-          </div>
-          <div class="mode-card">
-            <div class="mode-icon">&#8644;</div>
-            <h3>Action Flow</h3>
-            <p>Activity and interaction flows you can walk through, step by step.</p>
-          </div>
-          <div class="mode-card">
-            <div class="mode-icon">&#9638;</div>
-            <h3>DSM</h3>
-            <p>Dependency structure matrix for impact analysis.</p>
-          </div>
-          <div class="mode-card">
-            <div class="mode-icon">&#9654;</div>
-            <h3>Scenario</h3>
-            <p>Interaction scenarios and behavioral walkthroughs.</p>
-          </div>
-          <div class="mode-card">
-            <div class="mode-icon">&#9711;</div>
-            <h3>Ontology</h3>
-            <p>Navigate the meMO type system and relationships.</p>
-          </div>
-        </div>
-      </section>
-
-      <section class="detail-grid">
-        <article>
-          <small>Model review</small>
-          <h2>Navigate the safety thread</h2>
-          <p>
-            Explore requirements, hazards, controls, allocations, interfaces,
-            scenarios, and tests without losing the end-to-end evidence context.
-            Follow a thread from intended use through evidence.
-          </p>
-        </article>
-        <article>
-          <small>Engineering views</small>
-          <h2>Different reviews, same model</h2>
-          <p>
-            Traceability matrix, DSM, impact analysis, and completeness dashboards.
-            DHF workbench with per-artifact status. All projections over the
-            same source.
-          </p>
-        </article>
-        <article>
-          <small>Human judgment</small>
-          <h2>Assistance, not automation of safety</h2>
-          <p>
-            Gap surfacing and change-impact scoping can improve throughput, while
-            closure rules and human review remain the authority. The model supports
-            the reviewer; it does not replace them.
-          </p>
-        </article>
-      </section>
-
-      <section class="technical-section">
-        <div class="section-title">
-          <p class="eyebrow">What engineers need</p>
-          <h2>Views that answer review questions</h2>
-        </div>
-        <div class="technical-grid">
-          <article>
-            <h3>Traceability review</h3>
-            <p>Follow a safety thread from intended use through hazards, controls, requirements, architecture, verification, and evidence.</p>
-          </article>
-          <article>
-            <h3>Gap triage</h3>
-            <p>Surface closure gaps, stale evidence, missing acceptance criteria, unallocated controls, and scenario coverage problems.</p>
-          </article>
-          <article>
-            <h3>Architecture views</h3>
-            <p>Switch between diagrams, DSM, traceability, ontology, DHF, and review dashboards without changing the underlying source.</p>
-          </article>
-          <article>
-            <h3>Review preparation</h3>
-            <p>Prepare model-backed summaries for design reviews, safety reviews, DHF updates, and targeted re-verification discussions.</p>
-          </article>
-        </div>
       </section>
     </main>
 
@@ -210,22 +123,28 @@
           <img src="assets/logo.svg" alt="" width="28" height="25">
           <span>meMO</span>
         </div>
-        <div class="footer-links">
-          <a href="memo.html">Ontology</a>
-          <a href="memo-tools.html">Tools</a>
+        <div class="footer-group">
+          <h2>Product</h2>
+          <a href="memo.html">Ontology &amp; Tools</a>
           <a href="memo-architect.html">Architect</a>
-          <a href="https://memoarchitect.com/memo-gpca-example/">GPCA</a>
-          <a href="https://memoarchitect.com/memo-surgical-robotics-example/">Robotics</a>
-          <a href="https://memoarchitect.com/examples/">Examples</a>
+          <a href="examples.html">Examples &amp; Case Studies</a>
           <a href="releases.html">Release notes</a>
-          <a href="attributions.html">Attributions</a>
-          <a href="https://memoarchitect.com/memo-architect/">Documentation</a>
+        </div>
+        <div class="footer-group">
+          <h2>Documentation</h2>
+          <a href="https://memoarchitect.com/memo/">Ontology and tools docs</a>
+          <a href="https://memoarchitect.com/memo-architect/">Architect docs</a>
+          <a href="https://memoarchitect.com/memo/case-studies/">Case studies</a>
           <a href="https://memoarchitect.com/blog/">Blog</a>
+        </div>
+        <div class="footer-group">
+          <h2>Community</h2>
           <a href="https://memoarchitect.com/community/">Community &amp; Discussions</a>
           <a href="https://github.com/memoarchitect/community/discussions/categories/announcements">Announcements</a>
-          <a href="https://github.com/memoarchitect/memo-architect">GitHub repository</a>
+          <a href="https://github.com/memoarchitect">GitHub</a>
+          <a href="attributions.html">Attributions</a>
         </div>
-        <div class="footer-copy">MIT License &middot; MEMO Architect 1.1.0</div>
+        <div class="footer-copy">MIT License &middot; MEMO 1.1.0</div>
       </div>
     </footer>
   <!-- Statcounter (invisible): page-view counts for memoarchitect.com -->
