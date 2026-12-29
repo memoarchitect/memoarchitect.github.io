@@ -20,6 +20,7 @@
         <a href="examples.html" class="active" aria-current="page">Examples &amp; Case Studies</a>
         <a href="talks-and-references.html">Talks &amp; References</a>
         <a href="https://memoarchitect.com/memo/">Documentation</a>
+        <a href="attributions.html">Attributions</a>
         <a href="https://github.com/memoarchitect">GitHub</a>
       </nav>
     </header>
@@ -45,7 +46,7 @@
               A patient-controlled analgesia pump gives an opioid at a prescribed rate and lets the patient ask for extra doses within limits.
               The model covers every layer, from clinical workflow to evidence. It is based on the public Generic PCA pump research.
             </p>
-            <p class="case-question"><strong>Question to follow:</strong> what does the pump do when a patient asks for a dose during the lockout?</p>
+            <p class="case-question"><strong>For safety engineers:</strong> what does the pump do when a patient asks for a dose during the lockout?</p>
           </div>
           <ul class="case-links">
             <li><a class="btn-primary" href="https://memoarchitect.com/memo-gpca-example/architect/">Open in Architect</a></li>
@@ -63,7 +64,7 @@
               A surgeon&rsquo;s console, a patient cart with instrument arms and a vision tower. One book shows how the robot works.
               A second covers its requirements, risks, cybersecurity and verification. The robot is fictional.
             </p>
-            <p class="case-question"><strong>Question to follow:</strong> how does the robot detect that a joint is not where it should be?</p>
+            <p class="case-question"><strong>For verification engineers:</strong> how does the robot detect that a joint is not where it should be?</p>
           </div>
           <ul class="case-links">
             <li><a class="btn-primary" href="https://memoarchitect.com/memo-surgical-robotics-example/models/surgical-robotic-system/architect/">Open in Architect</a></li>
@@ -80,7 +81,7 @@
               A system of systems: navigation, manipulation and perception, with the interfaces between them.
               The robotic arm is modeled down to its hardware and software. The cell is fictional.
             </p>
-            <p class="case-question"><strong>Question to follow:</strong> what does each system send to the others?</p>
+            <p class="case-question"><strong>For system architects:</strong> what does each system send to the others?</p>
           </div>
           <ul class="case-links">
             <li><a class="btn-primary" href="https://memoarchitect.com/memo-surgical-robotics-example/models/robot-cell-family/architect/">Open in Architect</a></li>
@@ -98,33 +99,39 @@
         <p class="model-overview-lede">
           Each name opens the model in Architect. The <a href="https://memoarchitect.com/examples/">examples dashboard</a> also has a query console for each one.
         </p>
-        <h3 class="credit-heading">Medical devices</h3>
+        <h3 class="credit-heading">Safety and use<small>For safety and usability engineers</small></h3>
         <ul class="example-list">
           <li><a href="https://memoarchitect.com/examples/models/temperature-alarm/architect/">Temperature alarm</a><span>An alarm task connected to its detection function, risk control and verification. Start with this one. <a href="https://memoarchitect.com/memo/examples/temperature-alarm/" aria-label="Guide to Temperature alarm">Guide</a></span></li>
-          <li><a href="https://memoarchitect.com/examples/models/embedded-infusion-pump/architect/">Embedded infusion pump</a><span>Software modules, runtime components and deployment. <a href="https://memoarchitect.com/memo/examples/embedded-infusion-pump/" aria-label="Guide to Embedded infusion pump">Guide</a></span></li>
-          <li><a href="https://memoarchitect.com/examples/models/connected-patient-monitor/architect/">Connected patient monitor</a><span>Interfaces, trust boundaries and cybersecurity. <a href="https://memoarchitect.com/memo/examples/connected-patient-monitor/" aria-label="Guide to Connected patient monitor">Guide</a></span></li>
-          <li><a href="https://memoarchitect.com/examples/models/software-only-medical-device/architect/">Software-only medical device</a><span>Software architecture and its execution context. <a href="https://memoarchitect.com/memo/examples/software-only-medical-device/" aria-label="Guide to Software-only medical device">Guide</a></span></li>
-          <li><a href="https://memoarchitect.com/examples/models/ivd-laboratory-system/architect/">IVD laboratory system</a><span>Specimen, fluid and coded-measurement flows. <a href="https://memoarchitect.com/memo/examples/ivd-laboratory-system/" aria-label="Guide to IVD laboratory system">Guide</a></span></li>
           <li><a href="https://memoarchitect.com/examples/models/surgical-robot/architect/">Surgical robot interlock</a><span>Independent channels and interlocks. <a href="https://memoarchitect.com/memo/examples/surgical-robot/" aria-label="Guide to Surgical robot interlock">Guide</a></span></li>
-          <li><a href="https://memoarchitect.com/examples/models/manual-surgical-instrument/architect/">Manual surgical instrument</a><span>Mechanical parts and patient contact. <a href="https://memoarchitect.com/memo/examples/manual-surgical-instrument/" aria-label="Guide to Manual surgical instrument">Guide</a></span></li>
-          <li><a href="https://memoarchitect.com/examples/models/reusable-instrument/architect/">Reusable instrument</a><span>Cleaning, inspection and reprocessing. <a href="https://memoarchitect.com/memo/examples/reusable-instrument/" aria-label="Guide to Reusable instrument">Guide</a></span></li>
           <li><a href="https://memoarchitect.com/examples/models/pulse-oximeter/architect/">Pulse oximeter</a><span>An oxygen saturation measurement and its low-level alarm. <a href="https://github.com/memoarchitect/memo/tree/main/examples/pulse-oximeter" aria-label="Source of Pulse oximeter">Source</a></span></li>
-          <li><a href="https://memoarchitect.com/examples/models/patient-warmer/architect/">Patient warmer</a><span>A small model to query from Python. <a href="https://github.com/memoarchitect/memo/tree/main/examples/patient-warmer" aria-label="Source of Patient warmer">Source</a></span></li>
+          <li><a href="https://memoarchitect.com/examples/models/reusable-instrument/architect/">Reusable instrument</a><span>Cleaning, inspection and reprocessing. <a href="https://memoarchitect.com/memo/examples/reusable-instrument/" aria-label="Guide to Reusable instrument">Guide</a></span></li>
+          <li><a href="https://memoarchitect.com/examples/models/ui-screen-regions/architect/">UI screen regions</a><span>Areas of a screen traced to functions and risk controls. <a href="https://github.com/memoarchitect/memo/tree/main/examples/ui-screen-regions" aria-label="Source of UI screen regions">Source</a></span></li>
         </ul>
-        <h3 class="credit-heading">Clinical workflows</h3>
+        <h3 class="credit-heading">Software and cybersecurity<small>For software and security engineers</small></h3>
         <ul class="example-list">
-          <li><a href="https://memoarchitect.com/examples/models/surgical-closure-workflow/architect/">Surgical closure</a><span>A clinical workflow and its scenarios. <a href="https://memoarchitect.com/memo/examples/surgical-closure-workflow/" aria-label="Guide to Surgical closure">Guide</a></span></li>
-          <li><a href="https://memoarchitect.com/examples/models/gastric-bypass-variants/architect/">Gastric bypass variants</a><span>One procedure compared on three platforms. <a href="https://memoarchitect.com/memo/examples/gastric-bypass-variants/" aria-label="Guide to Gastric bypass variants">Guide</a></span></li>
+          <li><a href="https://memoarchitect.com/examples/models/embedded-infusion-pump/architect/">Embedded infusion pump</a><span>Software modules, runtime components and deployment. <a href="https://memoarchitect.com/memo/examples/embedded-infusion-pump/" aria-label="Guide to Embedded infusion pump">Guide</a></span></li>
+          <li><a href="https://memoarchitect.com/examples/models/software-only-medical-device/architect/">Software-only medical device</a><span>Software architecture and its execution context. <a href="https://memoarchitect.com/memo/examples/software-only-medical-device/" aria-label="Guide to Software-only medical device">Guide</a></span></li>
+          <li><a href="https://memoarchitect.com/examples/models/connected-patient-monitor/architect/">Connected patient monitor</a><span>Interfaces, trust boundaries and cybersecurity. <a href="https://memoarchitect.com/memo/examples/connected-patient-monitor/" aria-label="Guide to Connected patient monitor">Guide</a></span></li>
+          <li><a href="https://memoarchitect.com/examples/models/ros-mobile-robot/architect/">ROS mobile robot</a><span>Using the ROS 2 extension. <a href="https://github.com/memoarchitect/memo/tree/main/examples/ros-mobile-robot" aria-label="Source of ROS mobile robot">Source</a></span></li>
         </ul>
-        <h3 class="credit-heading">Modeling techniques</h3>
+        <h3 class="credit-heading">Systems and hardware<small>For system architects and hardware engineers</small></h3>
         <ul class="example-list">
           <li><a href="https://memoarchitect.com/examples/models/functional-logical-physical/architect/">Functional, logical, physical</a><span>A logical component realized by software and mechanics. <a href="https://memoarchitect.com/memo/examples/functional-logical-physical/" aria-label="Guide to Functional, logical, physical">Guide</a></span></li>
           <li><a href="https://memoarchitect.com/examples/models/multidimensional-layers/architect/">Multidimensional layers</a><span>The same component in different views. <a href="https://memoarchitect.com/memo/examples/multidimensional-layers/" aria-label="Guide to Multidimensional layers">Guide</a></span></li>
           <li><a href="https://memoarchitect.com/examples/models/infusion-system-ibd/architect/">Infusion system internal block diagram</a><span>Nested blocks, boundary ports and typed interfaces. <a href="https://github.com/memoarchitect/memo/tree/main/examples/infusion-system-ibd" aria-label="Source of Infusion system internal block diagram">Source</a></span></li>
-          <li><a href="https://memoarchitect.com/examples/models/nested-architecture-dsm/architect/">Nested architecture matrix</a><span>Structure and traceability matrices with several levels. <a href="https://github.com/memoarchitect/memo/tree/main/examples/nested-architecture-dsm" aria-label="Source of Nested architecture matrix">Source</a></span></li>
-          <li><a href="https://memoarchitect.com/examples/models/ui-screen-regions/architect/">UI screen regions</a><span>Areas of a screen traced to functions and risk controls. <a href="https://github.com/memoarchitect/memo/tree/main/examples/ui-screen-regions" aria-label="Source of UI screen regions">Source</a></span></li>
-          <li><a href="https://memoarchitect.com/examples/models/ros-mobile-robot/architect/">ROS mobile robot</a><span>Using the ROS 2 extension. <a href="https://github.com/memoarchitect/memo/tree/main/examples/ros-mobile-robot" aria-label="Source of ROS mobile robot">Source</a></span></li>
+          <li><a href="https://memoarchitect.com/examples/models/ivd-laboratory-system/architect/">IVD laboratory system</a><span>Specimen, fluid and coded-measurement flows. <a href="https://memoarchitect.com/memo/examples/ivd-laboratory-system/" aria-label="Guide to IVD laboratory system">Guide</a></span></li>
+          <li><a href="https://memoarchitect.com/examples/models/manual-surgical-instrument/architect/">Manual surgical instrument</a><span>Mechanical parts and patient contact. <a href="https://memoarchitect.com/memo/examples/manual-surgical-instrument/" aria-label="Guide to Manual surgical instrument">Guide</a></span></li>
+        </ul>
+        <h3 class="credit-heading">Clinical workflows<small>For clinical reviewers and system architects</small></h3>
+        <ul class="example-list">
+          <li><a href="https://memoarchitect.com/examples/models/surgical-closure-workflow/architect/">Surgical closure</a><span>A clinical workflow and its scenarios. <a href="https://memoarchitect.com/memo/examples/surgical-closure-workflow/" aria-label="Guide to Surgical closure">Guide</a></span></li>
+          <li><a href="https://memoarchitect.com/examples/models/gastric-bypass-variants/architect/">Gastric bypass variants</a><span>One procedure compared on three platforms. <a href="https://memoarchitect.com/memo/examples/gastric-bypass-variants/" aria-label="Guide to Gastric bypass variants">Guide</a></span></li>
+        </ul>
+        <h3 class="credit-heading">Diagrams and analysis<small>For anyone who builds views or queries</small></h3>
+        <ul class="example-list">
           <li><a href="https://memoarchitect.com/examples/models/sysml-diagram-samples/architect/">SysML diagram samples</a><span>One view for each kind of diagram. <a href="https://memoarchitect.com/memo/examples/sysml-diagram-samples/" aria-label="Guide to SysML diagram samples">Guide</a></span></li>
+          <li><a href="https://memoarchitect.com/examples/models/nested-architecture-dsm/architect/">Nested architecture matrix</a><span>Structure and traceability matrices with several levels. <a href="https://github.com/memoarchitect/memo/tree/main/examples/nested-architecture-dsm" aria-label="Source of Nested architecture matrix">Source</a></span></li>
+          <li><a href="https://memoarchitect.com/examples/models/patient-warmer/architect/">Patient warmer</a><span>A small model to query from Python. <a href="https://github.com/memoarchitect/memo/tree/main/examples/patient-warmer" aria-label="Source of Patient warmer">Source</a></span></li>
         </ul>
       </section>
     </main>
