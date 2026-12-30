@@ -6,7 +6,7 @@
     <title>meMO Ontology &amp; Tools</title>
     <meta name="description" content="The MEMO ontology is a SysML v2 library of medical-device definitions. The memo command reads a model and checks it against the MEMO rules.">
     <link rel="icon" type="image/png" href="assets/favicon.png">
-    <link rel="stylesheet" href="styles.css?v=ff00eccb9c">
+    <link rel="stylesheet" href="styles.css?v=d3b37aca09">
   </head>
   <body>
     <header class="topbar">
@@ -19,6 +19,7 @@
           <button type="button" aria-expanded="false" aria-controls="nav-ontology" aria-label="More on Ontology and Tools"></button>
           <ul id="nav-ontology">
             <li><a href="memo.html#about">About</a></li>
+            <li><a href="packages.html">Packages</a></li>
             <li><a href="memo.html#install">Install</a></li>
             <li><a href="https://memoarchitect.com/memo/">Documentation</a></li>
             <li><a href="https://memoarchitect.com/memo/getting-started/">Getting started</a></li>
@@ -56,6 +57,7 @@
     <aside class="side-menu" role="navigation" aria-label="Ontology &amp; Tools">
       <p>Ontology &amp; Tools</p>
       <ul>
+        <li><a href="packages.html">Packages</a></li>
         <li><a href="https://memoarchitect.com/memo/">Documentation</a></li>
         <li><a href="https://memoarchitect.com/memo/tutorials/">Tutorials</a></li>
         <li><a href="https://github.com/memoarchitect/memo">GitHub repository</a></li>
@@ -125,7 +127,7 @@
         <table class="data-table">
           <thead><tr><th scope="col">You want to</th><th scope="col">Install</th></tr></thead>
           <tbody>
-            <tr><th scope="row"><small>System architects</small> Write a model in your own SysML v2 editor</th><td data-label="Install">The ontology. It holds only SysML v2 files, with no program to run.</td></tr>
+            <tr><th scope="row"><small>System architects</small> Write a model in your own SysML v2 editor</th><td data-label="Install">The ontology, and the default methodology if you use it. They hold only SysML v2 files, with no program to run.</td></tr>
             <tr><th scope="row"><small>Software and hardware engineers</small> Check a model on your computer or in CI</th><td data-label="Install">The tools. The matching ontology comes with them.</td></tr>
             <tr><th scope="row"><small>Safety, verification, regulatory and quality</small> Work with diagrams, traceability and documents</th><td data-label="Install"><a href="memo-architect.html#install">MEMO Architect</a> and the tools.</td></tr>
           </tbody>
@@ -141,13 +143,13 @@
             <span class="terminal-dot"></span>
             <span class="terminal-title">terminal</span>
           </div>
-          <pre class="terminal-body"><span class="t-prompt">$</span> <span class="t-cmd">npm install --save-exact @memoarchitect/tools@1.1.0</span>
+          <pre class="terminal-body"><span class="t-prompt">$</span> <span class="t-cmd">npm install --save-exact @memoarchitect/tools@1.3.0</span>
 <span class="t-prompt">$</span> <span class="t-cmd">npx memo --help</span></pre>
         </div>
             <p><a href="https://www.npmjs.com/package/@memoarchitect/tools">Tools on npm</a></p>
           </div>
           <div>
-            <h3>Ontology only</h3>
+            <h3>Ontology and methodology only</h3>
         <div class="terminal-block">
           <div class="terminal-header">
             <span class="terminal-dot"></span>
@@ -155,11 +157,13 @@
             <span class="terminal-dot"></span>
             <span class="terminal-title">terminal</span>
           </div>
-          <pre class="terminal-body"><span class="t-prompt">$</span> <span class="t-cmd">npm install --save-exact @memoarchitect/ontology@1.1.0</span></pre>
+          <pre class="terminal-body"><span class="t-prompt">$</span> <span class="t-cmd">npm install --save-exact @memoarchitect/ontology@1.3.0 \
+    @memoarchitect/methodology-default@1.3.0</span></pre>
         </div>
-            <p><a href="https://www.npmjs.com/package/@memoarchitect/ontology">Ontology on npm</a></p>
+            <p><a href="https://www.npmjs.com/package/@memoarchitect/ontology">Ontology on npm</a>, or <a href="https://memoarchitect.com/memo/how-to/install/kpar/">install with Sysand</a></p>
           </div>
         </div>
+        <p class="after-terminal">You need only one part, or the anatomy of one body system? See <a href="packages.html#install">which package to install</a>.</p>
         <p class="fine-print">
           <strong>1.0 stability guarantee.</strong> The ontology and tools follow Semantic Versioning. Definitions, relationships,
           commands, compiled JSON schemas, rules and file layouts stay backwards-compatible across 1.x releases.
@@ -210,15 +214,15 @@
           </article>
         </div>
         <h3 class="credit-heading">Packages in the ontology</h3>
+        <p class="after-terminal"><code>import memo::*</code> gives you all of them. You can also install or extend one alone. <a href="packages.html">See what each package holds</a></p>
           <table class="data-table">
-            <thead><tr><th scope="col">Package</th><th scope="col">Contents</th></tr></thead>
+            <thead><tr><th scope="col">Packages</th><th scope="col">Contents</th></tr></thead>
             <tbody>
-              <tr><th scope="row"><small>What the device is and does</small><code>memo::architecture</code></th><td data-label="Contents">Operational context, functions, behavior, logical structure, interfaces, software, hardware, deployment and physical realization</td></tr>
-              <tr><th scope="row"><small>Why the design is acceptable</small><code>memo::assurance</code></th><td data-label="Contents">Needs and requirements, safety risk, cybersecurity, human factors, verification, validation and their evidence</td></tr>
-              <tr><th scope="row"><small>Controlled outputs</small><code>memo::artifacts</code></th><td data-label="Contents">Artifact definitions, change and postmarket records, document views and risk management file content</td></tr>
-              <tr><th scope="row"><small>Shared foundation</small><code>memo::core</code></th><td data-label="Contents">Identity, terminology, dimensions, controlled values, common semantic bases and typed relationships</td></tr>
-              <tr><th scope="row"><small>How to apply the ontology</small><code>memo::methodology</code></th><td data-label="Contents">Profiles, patterns, rules, workflows, gates, archetypes and project-specific method resolution</td></tr>
-              <tr><th scope="row"><small>Checks and review projections</small><code>memo::rules</code>, <code>viewpoints</code>, <code>middleware</code></th><td data-label="Contents">Closure, coverage, cross-layer, lifecycle, ontology and quantitative rules, and reusable diagram and document views</td></tr>
+              <tr><th scope="row"><small>What the device is and does</small><a href="packages.html#layers">Layers</a></th><td data-label="Contents">Operational, functional, logical, implementation and realization, and <code>architecture</code>, which spans them</td></tr>
+              <tr><th scope="row"><small>Why the design is acceptable</small><a href="packages.html#disciplines">Disciplines</a></th><td data-label="Contents">Requirements, risk, cybersecurity, human factors and verification, and <code>assurance</code>, which spans them</td></tr>
+              <tr><th scope="row"><small>The clinical domain</small><a href="packages.html#clinical">Clinical</a></th><td data-label="Contents">Clinical procedures, indications and instruments, and the root type of anatomy</td></tr>
+              <tr><th scope="row"><small>Shared by all</small><a href="packages.html#basics">Basic elements</a></th><td data-label="Contents">Core, diagrams, documents and standards: identity, relationships, units, controlled artifacts, viewpoints and clauses</td></tr>
+              <tr><th scope="row"><small>Added when you need them</small><a href="packages.html#separate">Separate packages</a></th><td data-label="Contents">The default methodology with its profiles, patterns, workflows and gates, and human anatomy by body system</td></tr>
             </tbody>
           </table>
         <h3 class="credit-heading">Relationships by discipline</h3>
@@ -239,7 +243,7 @@
         <div class="section-title">
           <h2>The methodology</h2>
         </div>
-        <p class="model-overview-lede">A structure to start from, so that you do not begin with an empty model.</p>
+        <p class="model-overview-lede">A structure to start from, so that you do not begin with an empty model. It is a package of its own, <code>methodology-default</code>: import <code>memo_methodology::*</code> to use it.</p>
         <div class="plain-grid">
           <article>
             <h3>Scope in proportion to risk</h3>
@@ -354,6 +358,7 @@ Errors (1):
         <div class="footer-group">
           <h2>Ontology</h2>
           <a href="memo.html">Ontology &amp; Tools</a>
+          <a href="packages.html">Packages</a>
           <a href="https://memoarchitect.com/memo/">Documentation</a>
           <a href="https://memoarchitect.com/memo/getting-started/">Getting started</a>
           <a href="https://github.com/memoarchitect/memo">GitHub repository</a>
@@ -381,7 +386,7 @@ Errors (1):
           <a href="https://github.com/memoarchitect/community/discussions/categories/announcements">Announcements</a>
           <a href="community.html#join-a-conversation">Contribute</a>
         </div>
-        <div class="footer-copy">MIT License &middot; MEMO 1.1.0</div>
+        <div class="footer-copy">MIT License &middot; MEMO 1.3.0</div>
       </div>
     </footer>
   <!-- Statcounter (invisible): page-view counts for memoarchitect.com -->

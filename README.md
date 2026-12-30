@@ -10,6 +10,7 @@ MEMO product family and links each product to its guide.
 |---|---|
 | [memoarchitect.com](https://memoarchitect.com/) | A short landing page: what MEMO is, and three cards that lead to the main pages |
 | [memoarchitect.com/memo.html](https://memoarchitect.com/memo.html) | Ontology & Tools: the SysML v2 definitions, and the `memo` command that checks a model |
+| [memoarchitect.com/packages.html](https://memoarchitect.com/packages.html) | Packages: what each package of the ontology holds, what it builds on, which one to install and how to extend one |
 | [memoarchitect.com/memo-architect.html](https://memoarchitect.com/memo-architect.html) | MEMO Architect: diagrams, traceability, books and DHF documents |
 | [memoarchitect.com/examples.html](https://memoarchitect.com/examples.html) | Examples & Case Studies: the complete device models and the small examples |
 | [memoarchitect.com/talks.html](https://memoarchitect.com/talks.html) | Talks & Articles: talks, slides and articles, why MEMO exists, and the repositories |
@@ -18,6 +19,9 @@ MEMO product family and links each product to its guide.
 | [memoarchitect.com/attributions.html](https://memoarchitect.com/attributions.html) | Attributions: the authors and licenses of included content, and the standards, methods and tools MEMO is based on |
 
 `memo-tools.html` redirects to the Ontology & Tools page, so that old links work.
+
+`packages.js` reads the tables of the packages page for the map at its top. When a
+package changes, change its row.
 
 Every page has the same menu. When you change it, change it on every page.
 

@@ -6,7 +6,7 @@
     <title>meMO Architect</title>
     <meta name="description" content="MEMO Architect is a web app that opens a MEMO model as diagrams, traceability, risk analysis, books and design history file documents.">
     <link rel="icon" type="image/png" href="assets/favicon.png">
-    <link rel="stylesheet" href="styles.css?v=ff00eccb9c">
+    <link rel="stylesheet" href="styles.css?v=d3b37aca09">
   </head>
   <body>
     <header class="topbar">
@@ -19,6 +19,7 @@
           <button type="button" aria-expanded="false" aria-controls="nav-ontology" aria-label="More on Ontology and Tools"></button>
           <ul id="nav-ontology">
             <li><a href="memo.html#about">About</a></li>
+            <li><a href="packages.html">Packages</a></li>
             <li><a href="memo.html#install">Install</a></li>
             <li><a href="https://memoarchitect.com/memo/">Documentation</a></li>
             <li><a href="https://memoarchitect.com/memo/getting-started/">Getting started</a></li>
@@ -232,18 +233,18 @@ WHERE h.name = 'Opioid over infusion' RETURN c.name</pre>
             <span class="terminal-dot"></span>
             <span class="terminal-title">terminal</span>
           </div>
-          <pre class="terminal-body"><span class="t-prompt">$</span> <span class="t-cmd">npm install --save-exact @memoarchitect/architect@1.1.0 @memoarchitect/tools@1.1.0</span>
+          <pre class="terminal-body"><span class="t-prompt">$</span> <span class="t-cmd">npm install --save-exact @memoarchitect/architect@1.3.0 @memoarchitect/tools@1.3.0</span>
 <span class="t-prompt">$</span> <span class="t-cmd">npx memo dashboard</span>
 <span class="t-out">&rarr; open http://127.0.0.1:3000</span></pre>
         </div>
         <p class="after-terminal">
-          <a href="memo.html#tools">MEMO Tools</a> provides the <code>memo</code> command. The matching ontology comes with it.
+          <a href="memo.html#tools">MEMO Tools</a> provides the <code>memo</code> command. Architect always uses the <a href="packages.html">ontology</a> it comes with.
           <a href="https://www.npmjs.com/package/@memoarchitect/architect">Architect on npm</a>.
           <a href="https://github.com/memoarchitect/memo-architect">Source code on GitHub</a>.
         </p>
         <p class="fine-print">
           <strong>1.0 stability guarantee.</strong> Architect follows Semantic Versioning across 1.x releases. Use the same version of
-          Architect and Tools. See the <a href="releases.html#release-1-1">release notes</a>.
+          Architect and Tools. See the <a href="releases.html#release-1-3">release notes</a>.
         </p>
       </section>
     </main>
@@ -257,6 +258,7 @@ WHERE h.name = 'Opioid over infusion' RETURN c.name</pre>
         <div class="footer-group">
           <h2>Ontology</h2>
           <a href="memo.html">Ontology &amp; Tools</a>
+          <a href="packages.html">Packages</a>
           <a href="https://memoarchitect.com/memo/">Documentation</a>
           <a href="https://memoarchitect.com/memo/getting-started/">Getting started</a>
           <a href="https://github.com/memoarchitect/memo">GitHub repository</a>
@@ -284,7 +286,7 @@ WHERE h.name = 'Opioid over infusion' RETURN c.name</pre>
           <a href="https://github.com/memoarchitect/community/discussions/categories/announcements">Announcements</a>
           <a href="community.html#join-a-conversation">Contribute</a>
         </div>
-        <div class="footer-copy">MIT License &middot; MEMO 1.1.0</div>
+        <div class="footer-copy">MIT License &middot; MEMO 1.3.0</div>
       </div>
     </footer>
   <!-- Statcounter (invisible): page-view counts for memoarchitect.com -->

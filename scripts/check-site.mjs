@@ -29,6 +29,7 @@ const stylesUrl = versioned('styles.css');
 const sideMenuUrl = versioned('side-menu.js');
 const deckUrl = versioned('deck.js');
 const topMenuUrl = versioned('top-menu.js');
+const packagesUrl = versioned('packages.js');
 
 // Pages kept only so that old links work. They have no menu or footer.
 const redirects = ['memo-tools.html'];
@@ -55,6 +56,10 @@ for (const name of htmlFiles) {
     if (!html.includes(product.repoUrl)) failures.push(`${name}: missing its GitHub repository URL ${product.repoUrl}`);
     if (!html.includes('1.0 stability guarantee.')) failures.push(`${name}: missing the 1.0 stability guarantee notice`);
   }
+  for (const [, packageName, version] of html.matchAll(/(@memoarchitect\/[a-z-]+)@(\d+\.\d+\.\d+)/g)) {
+    const expected = pkg.memoVersions[packageName.split('/')[1]] ?? pkg.memoVersions.ontology;
+    if (version !== expected) failures.push(`${name}: ${packageName}@${version} must be ${expected}`);
+  }
   if (!redirects.includes(name)) {
     if (!html.includes(`<link rel="stylesheet" href="${stylesUrl}">`)) {
       failures.push(`${name}: the stylesheet address must be ${stylesUrl}`);
@@ -64,6 +69,9 @@ for (const name of htmlFiles) {
     }
     if (html.includes('class="deck"') && !html.includes(`<script type="module" src="${deckUrl}"></script>`)) {
       failures.push(`${name}: the deck address must be ${deckUrl}`);
+    }
+    if (html.includes('class="package-map"') && !html.includes(`<script type="module" src="${packagesUrl}"></script>`)) {
+      failures.push(`${name}: the package map address must be ${packagesUrl}`);
     }
     if (name !== 'index.html') {
       if (!html.includes(`<script type="module" src="${sideMenuUrl}"></script>`)) {

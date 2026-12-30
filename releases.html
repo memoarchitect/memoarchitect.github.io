@@ -6,7 +6,7 @@
     <title>meMO Release notes | What changed in each release</title>
     <meta name="description" content="What changed in each meMO release, what breaks, and how to move across it.">
     <link rel="icon" type="image/png" href="assets/favicon.png">
-    <link rel="stylesheet" href="styles.css?v=ff00eccb9c">
+    <link rel="stylesheet" href="styles.css?v=d3b37aca09">
   </head>
   <body>
     <header class="topbar">
@@ -19,6 +19,7 @@
           <button type="button" aria-expanded="false" aria-controls="nav-ontology" aria-label="More on Ontology and Tools"></button>
           <ul id="nav-ontology">
             <li><a href="memo.html#about">About</a></li>
+            <li><a href="packages.html">Packages</a></li>
             <li><a href="memo.html#install">Install</a></li>
             <li><a href="https://memoarchitect.com/memo/">Documentation</a></li>
             <li><a href="https://memoarchitect.com/memo/getting-started/">Getting started</a></li>
@@ -65,23 +66,169 @@
         <p class="eyebrow">Release notes</p>
         <h1>What changed in each release<span>.</span></h1>
         <p class="lede">
-          The ontology, tools and Architect are versioned together under
-          <a href="https://semver.org/">semantic versioning</a>. Before 1.0 a
-          breaking change to the ontology raises the
-          <strong>minor</strong> number; any other release
-          raises the <strong>patch</strong>. Each release is tagged in the
-          repositories, so the version a model was written against can always be
-          checked out.
+          MEMO follows <a href="https://semver.org/">semantic versioning</a>. From 1.3 each package has its own
+          version, and packages with the same first number work together. The version of the ontology is the MEMO version.
+          Before 1.0 a breaking change to the ontology raised the <strong>minor</strong> number.
+          Each release is tagged in the repositories, so the version a model was written against can always be checked out.
         </p>
       </section>
 
       <aside class="stability-notice" aria-label="Release notice">
-        <strong>1.1.0 is the current stable release.</strong>
+        <strong>1.3.0 is the current stable release.</strong>
         This page gives the main changes. For every release, with migration steps, read the
         <a href="https://memoarchitect.com/memo/release-notes/">ontology and tools release notes</a>
         and the <a href="https://memoarchitect.com/memo-architect/release-notes/">Architect release notes</a>.
-        All three packages follow Semantic Versioning across 1.x.
+        All packages follow Semantic Versioning across 1.x.
       </aside>
+
+      <section class="technical-section" id="release-1-3">
+        <div class="section-title">
+          <p class="eyebrow">Stable release &middot; Semantic Versioning</p>
+          <h2>MEMO 1.3.0</h2>
+        </div>
+        <p>
+          The ontology is now one package for each layer and discipline. Almost every model made with 1.2 works as it is.
+          Update a project with <code>memo upgrade</code>. <a href="packages.html">See the packages</a>
+        </p>
+        <h3>May need a change</h3>
+        <div class="detail-grid">
+          <article>
+            <small>Editors</small>
+            <h2>Definitions are in more folders</h2>
+            <p>
+              <code>memo upgrade</code> adds the folders of the new packages to a <code>syside.toml</code>. Another program that reads folders needs them too.
+            </p>
+          </article>
+          <article>
+            <small>Clinical</small>
+            <h2>Anatomy is no longer installed with clinical</h2>
+            <p>
+              A project adds the body systems it uses, such as <code>extension-anatomy-digestive</code>. The command adds them.
+            </p>
+          </article>
+          <article>
+            <small>AADL</small>
+            <h2>Logical ports no longer have AADL values</h2>
+            <p>
+              AADL describes software at run time, so it moved to the implementation layer. The command names <code>AADL::Feature</code> on a logical port that sets one.
+            </p>
+          </article>
+        </div>
+        <h3>Added and changed</h3>
+        <div class="detail-grid">
+          <article>
+            <small>Ontology</small>
+            <h2>Install or extend one package</h2>
+            <p>
+              18 packages: the layers, the disciplines, clinical and the basic elements. <code>import memo::*</code> brings in all of them, now also clinical procedures.
+            </p>
+          </article>
+          <article>
+            <small>Architect</small>
+            <h2>Architect uses the ontology it comes with</h2>
+            <p>
+              When a project lists another version, Architect names both and the command that updates the project. A release opened from the history keeps its own version.
+            </p>
+          </article>
+          <article>
+            <small>Upgrade</small>
+            <h2>Every version brings its script</h2>
+            <p>
+              <code>memo upgrade</code> runs the scripts of all versions in between, so a project can skip versions. It names every change it makes.
+            </p>
+          </article>
+          <article>
+            <small>Risk</small>
+            <h2>Risk analysis is part of the risk package</h2>
+            <p>
+              <code>extension-risk-analysis</code> is deprecated and only passes the content on.
+            </p>
+          </article>
+          <article>
+            <small>Human factors</small>
+            <h2>Critical tasks have a type</h2>
+            <p>
+              <code>CriticalTask</code> and <code>HazardRelatedUseScenario</code> hold what only they need. The old attributes work until 2.0.
+            </p>
+          </article>
+          <article>
+            <small>Versions</small>
+            <h2>Each package has its own version</h2>
+            <p>
+              A release publishes the packages that changed. <a href="https://memoarchitect.com/memo/reference/versions/">One table</a> lists the set that was tested together.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="technical-section" id="release-1-2">
+        <div class="section-title">
+          <p class="eyebrow">Stable release &middot; Semantic Versioning</p>
+          <h2>MEMO 1.2.0 to 1.2.2</h2>
+        </div>
+        <h3>Breaking</h3>
+        <div class="detail-grid">
+          <article>
+            <small>Packages</small>
+            <h2>The methodology and extensions are separate</h2>
+            <p>
+              <code>import memo::*</code> brings in the ontology only. A file that uses the methodology also imports <code>memo_methodology::*</code>. <code>memo upgrade</code> or <code>memo migrate-packages</code> makes the change.
+            </p>
+          </article>
+          <article>
+            <small>Anatomy</small>
+            <h2><code>memo anatomy generate</code> is gone</h2>
+            <p>
+              The anatomy package declares every class of the Foundational Model of Anatomy, more than 100,000. Use a structure by its name, such as <code>Stomach</code>.
+            </p>
+          </article>
+        </div>
+        <h3>Added and fixed</h3>
+        <div class="detail-grid">
+          <article>
+            <small>Sysand</small>
+            <h2>Install from Sysand or npm</h2>
+            <p>
+              MEMO Tools and Architect read the packages that Sysand installs, from MEMO and from any other publisher.
+            </p>
+          </article>
+          <article>
+            <small>Anatomy, 1.2.1</small>
+            <h2>One package for each body system</h2>
+            <p>
+              A project can install only the anatomy it uses. <code>extension-anatomy</code> brings in all of them.
+            </p>
+          </article>
+          <article>
+            <small>Speed, 1.2.2</small>
+            <h2>Projects with anatomy start fast</h2>
+            <p>
+              Only the structures that the model names are loaded. Words in comments no longer count, which could take a minute or more.
+            </p>
+          </article>
+          <article>
+            <small>Documents</small>
+            <h2>ISO 14971 documents include cybersecurity</h2>
+            <p>
+              The hazard analysis, the FMEA, the risk matrix and other documents list cybersecurity hazards, risks and mitigations with the others.
+            </p>
+          </article>
+          <article>
+            <small>Documents</small>
+            <h2>Ports are grouped by component</h2>
+            <p>
+              14 tables in the interface, architecture, hardware, software and usability documents, and the FMEA.
+            </p>
+          </article>
+          <article>
+            <small>Architect</small>
+            <h2>System pages list every part</h2>
+            <p>
+              The tile, the count, the list and <b>Breakdown</b> now agree. Steps in flow diagrams no longer cover each other.
+            </p>
+          </article>
+        </div>
+      </section>
 
       <section class="technical-section" id="release-1-1">
         <div class="section-title">
@@ -969,6 +1116,7 @@
         <div class="footer-group">
           <h2>Ontology</h2>
           <a href="memo.html">Ontology &amp; Tools</a>
+          <a href="packages.html">Packages</a>
           <a href="https://memoarchitect.com/memo/">Documentation</a>
           <a href="https://memoarchitect.com/memo/getting-started/">Getting started</a>
           <a href="https://github.com/memoarchitect/memo">GitHub repository</a>
@@ -996,7 +1144,7 @@
           <a href="https://github.com/memoarchitect/community/discussions/categories/announcements">Announcements</a>
           <a href="community.html#join-a-conversation">Contribute</a>
         </div>
-        <div class="footer-copy">MIT License &middot; MEMO 1.1.0</div>
+        <div class="footer-copy">MIT License &middot; MEMO 1.3.0</div>
       </div>
     </footer>
   <!-- Statcounter (invisible): page-view counts for memoarchitect.com -->

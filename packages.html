@@ -1,0 +1,343 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>meMO Packages | One package for each layer and discipline</title>
+    <meta name="description" content="What each MEMO package holds, what it builds on, which one to install, and how to extend one.">
+    <link rel="icon" type="image/png" href="assets/favicon.png">
+    <link rel="stylesheet" href="styles.css?v=d3b37aca09">
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="MEMO home">
+        <img src="assets/memo-mark.png" alt="" width="80" height="64">
+      </a>
+      <nav aria-label="Primary navigation">
+        <div class="nav-group">
+          <a href="memo.html">Ontology &amp; Tools</a>
+          <button type="button" aria-expanded="false" aria-controls="nav-ontology" aria-label="More on Ontology and Tools"></button>
+          <ul id="nav-ontology">
+            <li><a href="memo.html#about">About</a></li>
+            <li><a href="packages.html">Packages</a></li>
+            <li><a href="memo.html#install">Install</a></li>
+            <li><a href="https://memoarchitect.com/memo/">Documentation</a></li>
+            <li><a href="https://memoarchitect.com/memo/getting-started/">Getting started</a></li>
+            <li><a href="https://github.com/memoarchitect/memo">GitHub repository</a></li>
+            <li><a href="releases.html">Release notes</a></li>
+          </ul>
+        </div>
+        <div class="nav-group">
+          <a href="memo-architect.html">Architect</a>
+          <button type="button" aria-expanded="false" aria-controls="nav-architect" aria-label="More on Architect"></button>
+          <ul id="nav-architect">
+            <li><a href="memo-architect.html#about">About</a></li>
+            <li><a href="memo-architect.html#install">Install</a></li>
+            <li><a href="https://memoarchitect.com/memo-architect/">Documentation</a></li>
+            <li><a href="https://github.com/memoarchitect/memo-architect">GitHub repository</a></li>
+          </ul>
+        </div>
+        <a href="examples.html">Examples &amp; Case Studies</a>
+        <a href="talks.html">Talks &amp; Articles</a>
+        <div class="nav-group">
+          <a href="community.html">Community</a>
+          <button type="button" aria-expanded="false" aria-controls="nav-community" aria-label="More on Community"></button>
+          <ul id="nav-community">
+            <li><a href="community.html">About</a></li>
+            <li><a href="https://github.com/orgs/memoarchitect/discussions">Discussions</a></li>
+            <li><a href="https://github.com/memoarchitect/community/discussions/categories/announcements">Announcements</a></li>
+            <li><a href="https://memoarchitect.com/blog/">Blog</a></li>
+          </ul>
+        </div>
+        <a href="attributions.html">Attributions</a>
+      </nav>
+    </header>
+
+    <div class="page-layout">
+    <aside class="side-menu" role="navigation" aria-label="Packages">
+      <p>Packages</p>
+      <ul>
+        <li><a href="memo.html">Ontology &amp; Tools</a></li>
+        <li><a href="https://memoarchitect.com/memo/architecture/packages/">Documentation of the packages</a></li>
+        <li><a href="https://memoarchitect.com/memo/reference/versions/">Versions</a></li>
+        <li><a href="https://github.com/memoarchitect/memo">GitHub repository</a></li>
+      </ul>
+    </aside>
+    <main class="detail">
+      <section class="detail-hero" id="about" aria-label="About">
+        <p class="eyebrow">MEMO Ontology</p>
+        <h1>Packages<span>.</span></h1>
+        <p class="lede">
+          Each layer of the architecture and each assurance discipline is a package of its own.
+          Install <code>@memoarchitect/ontology</code> and you have all 18 of them. Install one alone when you need only that part, or extend one without touching the others.
+        </p>
+        <div class="hero-actions">
+          <a class="btn-primary" href="#install">Which one to install</a>
+          <a class="btn-secondary" href="#extend">Extend a package</a>
+        </div>
+      </section>
+
+      <section class="technical-section" id="map" aria-label="Package map">
+        <div class="section-title">
+          <h2>How the packages fit together</h2>
+        </div>
+        <p class="model-overview-lede">Choose a package to see what it holds and what it builds on.</p>
+        <div class="package-view">
+          <div class="package-map" role="group" aria-label="Package map">
+            <a class="pk pk-all" href="#install" data-pkg="ontology">Ontology <small>brings in everything below</small></a>
+            <div class="pk-group layer">
+              <h3>Layers</h3>
+              <div class="pk-body">
+                <a class="pk pk-span" href="#pkg-architecture" data-pkg="architecture">Architecture</a>
+                <div class="pk-stack">
+                <a class="pk" href="#pkg-operational" data-pkg="operational">Operational</a>
+                <a class="pk" href="#pkg-functional" data-pkg="functional">Functional</a>
+                <a class="pk" href="#pkg-logical" data-pkg="logical">Logical</a>
+                <a class="pk" href="#pkg-implementation" data-pkg="implementation">Implementation</a>
+                <a class="pk" href="#pkg-realization" data-pkg="realization">Realization</a>
+                </div>
+              </div>
+            </div>
+            <div class="pk-group discipline">
+              <h3>Disciplines</h3>
+              <div class="pk-body">
+                <div class="pk-stack">
+                <a class="pk" href="#pkg-requirements" data-pkg="requirements">Requirements</a>
+                <a class="pk" href="#pkg-risk" data-pkg="risk">Risk</a>
+                <a class="pk" href="#pkg-verification" data-pkg="verification">Verification</a>
+                <a class="pk" href="#pkg-cybersecurity" data-pkg="cybersecurity">Cybersecurity</a>
+                <a class="pk" href="#pkg-human-factors" data-pkg="human-factors">Human factors</a>
+                </div>
+                <a class="pk pk-span" href="#pkg-assurance" data-pkg="assurance">Assurance</a>
+              </div>
+            </div>
+            <div class="pk-group domain">
+              <h3>Clinical</h3>
+              <div class="pk-body">
+                <div class="pk-stack">
+                <a class="pk" href="#pkg-clinical" data-pkg="clinical">Clinical</a>
+                <a class="pk" href="#pkg-anatomy-base" data-pkg="anatomy-base">Anatomy base</a>
+                </div>
+              </div>
+            </div>
+            <div class="pk-group basic">
+              <h3>Basic elements</h3>
+              <div class="pk-body">
+                <div class="pk-stack">
+                <a class="pk" href="#pkg-standards" data-pkg="standards">Standards</a>
+                <a class="pk" href="#pkg-documents" data-pkg="documents">Documents</a>
+                <a class="pk" href="#pkg-diagrams" data-pkg="diagrams">Diagrams</a>
+                <a class="pk" href="#pkg-core" data-pkg="core">Core</a>
+                </div>
+              </div>
+            </div>
+          </div>
+          <aside class="package-info" aria-live="polite">
+            <h3>Ontology</h3>
+            <p>It declares nothing itself. It brings in the 18 packages, and <code>import memo::*</code> makes all of them available. Most projects need no more than that.</p>
+            <pre>npm install @memoarchitect/ontology</pre>
+          </aside>
+        </div>
+        <p class="package-key"><i class="chosen"></i> Chosen <i class="used"></i> It builds on these</p>
+        <div class="plain-grid three">
+          <article><h3>Each layer builds on the one before</h3><p>The functional layer uses the operational one, never the other way round. <code>architecture</code> spans the layers.</p></article>
+          <article><h3>A layer never uses a discipline</h3><p>A discipline names the elements it analyzes. The design does not depend on its analysis. <code>assurance</code> spans the disciplines.</p></article>
+          <article><h3>Every definition has one home</h3><p>No type is declared twice, so packages work together in one model without two types of the same name.</p></article>
+        </div>
+      </section>
+
+      <section class="technical-section" id="layers">
+        <div class="section-title"><h2>Layers</h2></div>
+        <p class="model-overview-lede">What the device is: from how it is used to how it is built.</p>
+        <table class="data-table package-table">
+          <thead><tr><th scope="col">Package</th><th scope="col">Contains</th><th scope="col">For example</th><th scope="col">Builds on</th></tr></thead>
+          <tbody>
+            <tr id="pkg-operational" data-import="memo_architecture_operational_use_cases"><th scope="row"><a href="https://github.com/memoarchitect/memo/tree/main/packages/operational">operational</a></th><td data-label="Contains">Use contexts, users, use cases, workflows, scenarios and steps.</td><td data-label="For example"><code>UseCase</code>, <code>OperationalWorkflow</code>, <code>OperativeScenario</code></td><td data-label="Builds on"><a href="#pkg-diagrams">diagrams</a>, <a href="#pkg-documents">documents</a>, <a href="#pkg-standards">standards</a></td></tr>
+            <tr id="pkg-functional" data-import="memo_architecture_functional"><th scope="row"><a href="https://github.com/memoarchitect/memo/tree/main/packages/functional">functional</a></th><td data-label="Contains">Functions, functional flows, scenarios and exchanges.</td><td data-label="For example"><code>SystemFunction</code>, <code>FunctionalFlow</code>, <code>FunctionalExchange</code></td><td data-label="Builds on"><a href="#pkg-operational">operational</a></td></tr>
+            <tr id="pkg-logical" data-import="memo_architecture_logical"><th scope="row"><a href="https://github.com/memoarchitect/memo/tree/main/packages/logical">logical</a></th><td data-label="Contains">Systems, components, interfaces, states and behavior trees.</td><td data-label="For example"><code>System</code>, <code>LogicalComponent</code>, <code>StateMachine</code></td><td data-label="Builds on"><a href="#pkg-functional">functional</a></td></tr>
+            <tr id="pkg-implementation" data-import="memo_architecture_implementation"><th scope="row"><a href="https://github.com/memoarchitect/memo/tree/main/packages/implementation">implementation</a></th><td data-label="Contains">Software, SOUP, hardware and user interface. It includes the AADL library.</td><td data-label="For example"><code>SoftwareComponent</code>, <code>SOUPVersion</code>, <code>PhysicalPort</code></td><td data-label="Builds on"><a href="#pkg-logical">logical</a></td></tr>
+            <tr id="pkg-realization" data-import="memo_architecture_realization"><th scope="row"><a href="https://github.com/memoarchitect/memo/tree/main/packages/realization">realization</a></th><td data-label="Contains">Deployment, physical parts and middleware.</td><td data-label="For example"><code>ProcessingNode</code>, <code>DeployedOn</code>, <code>RosNode</code></td><td data-label="Builds on"><a href="#pkg-implementation">implementation</a></td></tr>
+            <tr id="pkg-architecture" data-import="memo_architecture_decisions"><th scope="row"><a href="https://github.com/memoarchitect/memo/tree/main/packages/architecture">architecture</a></th><td data-label="Contains">Design decisions and variants. It spans all five layers.</td><td data-label="For example"><code>DesignDecision</code>, <code>Alternative</code>, <code>ProductFeature</code></td><td data-label="Builds on"><a href="#pkg-realization">realization</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="technical-section" id="disciplines">
+        <div class="section-title"><h2>Disciplines</h2></div>
+        <p class="model-overview-lede">Why the design is acceptable.</p>
+        <table class="data-table package-table">
+          <thead><tr><th scope="col">Package</th><th scope="col">Contains</th><th scope="col">For example</th><th scope="col">Builds on</th></tr></thead>
+          <tbody>
+            <tr id="pkg-requirements" data-import="memo_assurance_requirements"><th scope="row"><a href="https://github.com/memoarchitect/memo/tree/main/packages/requirements">requirements</a></th><td data-label="Contains">Needs, requirements and what they are derived from.</td><td data-label="For example"><code>Need</code>, <code>Requirement</code>, <code>NotificationSpec</code></td><td data-label="Builds on"><a href="#pkg-operational">operational</a></td></tr>
+            <tr id="pkg-risk" data-import="memo_assurance_safety_risk"><th scope="row"><a href="https://github.com/memoarchitect/memo/tree/main/packages/risk">risk</a></th><td data-label="Contains">Hazards, harms, risk controls, FMEA, essential performance and post-market surveillance.</td><td data-label="For example"><code>Hazard</code>, <code>RiskControlMeasure</code>, <code>FMEAWorksheet</code></td><td data-label="Builds on"><a href="#pkg-diagrams">diagrams</a>, <a href="#pkg-documents">documents</a>, <a href="#pkg-standards">standards</a></td></tr>
+            <tr id="pkg-verification" data-import="memo_assurance_verification_validation"><th scope="row"><a href="https://github.com/memoarchitect/memo/tree/main/packages/verification">verification</a></th><td data-label="Contains">Test workflows, cases, evidence and coverage.</td><td data-label="For example"><code>VerificationCase</code>, <code>TestRun</code>, <code>ValidationCase</code></td><td data-label="Builds on"><a href="#pkg-functional">functional</a>, <a href="#pkg-requirements">requirements</a></td></tr>
+            <tr id="pkg-cybersecurity" data-import="memo_assurance_cybersecurity"><th scope="row"><a href="https://github.com/memoarchitect/memo/tree/main/packages/cybersecurity">cybersecurity</a></th><td data-label="Contains">Assets, threats, attack paths, controls and vulnerabilities.</td><td data-label="For example"><code>Threat</code>, <code>AttackPath</code>, <code>Vulnerability</code></td><td data-label="Builds on"><a href="#pkg-implementation">implementation</a>, <a href="#pkg-requirements">requirements</a>, <a href="#pkg-risk">risk</a>, <a href="#pkg-verification">verification</a></td></tr>
+            <tr id="pkg-human-factors" data-import="memo_assurance_human_factors"><th scope="row"><a href="https://github.com/memoarchitect/memo/tree/main/packages/human-factors">human-factors</a></th><td data-label="Contains">Critical tasks, use errors and hazard-related use scenarios.</td><td data-label="For example"><code>CriticalTask</code>, <code>UseError</code>, <code>HazardRelatedUseScenario</code></td><td data-label="Builds on"><a href="#pkg-operational">operational</a></td></tr>
+            <tr id="pkg-assurance" data-import="memo_assurance_verification_validation_clinical_evaluation"><th scope="row"><a href="https://github.com/memoarchitect/memo/tree/main/packages/assurance">assurance</a></th><td data-label="Contains">Traceability rules, change control, releases of regulated devices and clinical evaluation. It spans all five disciplines.</td><td data-label="For example"><code>ChangeRequest</code>, <code>ConfigurationItem</code>, <code>RegulatedDevice</code></td><td data-label="Builds on"><a href="#pkg-architecture">architecture</a>, <a href="#pkg-cybersecurity">cybersecurity</a>, <a href="#pkg-human-factors">human-factors</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="technical-section" id="clinical">
+        <div class="section-title"><h2>Clinical</h2></div>
+        <p class="model-overview-lede">The clinical domain, on top of the operational layer.</p>
+        <table class="data-table package-table">
+          <thead><tr><th scope="col">Package</th><th scope="col">Contains</th><th scope="col">For example</th><th scope="col">Builds on</th></tr></thead>
+          <tbody>
+            <tr id="pkg-clinical" data-import="memo_extension_clinical"><th scope="row"><a href="https://github.com/memoarchitect/memo/tree/main/extensions/clinical">extension-clinical</a></th><td data-label="Contains">Clinical procedures, indications and instruments.</td><td data-label="For example"><code>ClinicalProcedure</code>, <code>ClinicalIndication</code>, <code>ClinicalInstrument</code></td><td data-label="Builds on"><a href="#pkg-anatomy-base">extension-anatomy-base</a>, <a href="#pkg-operational">operational</a></td></tr>
+            <tr id="pkg-anatomy-base" data-import="memo_extension_anatomy_vocabulary"><th scope="row"><a href="https://github.com/memoarchitect/memo/tree/main/extensions/anatomy_base">extension-anatomy-base</a></th><td data-label="Contains">The root type of all anatomy, and the anatomical relations. The body structures are in packages of their own.</td><td data-label="For example"><code>AnatomyEntity</code></td><td data-label="Builds on"><a href="#pkg-core">core</a></td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="technical-section" id="basics">
+        <div class="section-title"><h2>Basic elements</h2></div>
+        <p class="model-overview-lede">What all others share. They know no layer and no discipline.</p>
+        <table class="data-table package-table">
+          <thead><tr><th scope="col">Package</th><th scope="col">Contains</th><th scope="col">For example</th><th scope="col">Builds on</th></tr></thead>
+          <tbody>
+            <tr id="pkg-standards" data-import="memo_artifacts_standards_iso_14971"><th scope="row"><a href="https://github.com/memoarchitect/memo/tree/main/packages/standards">standards</a></th><td data-label="Contains">The standards and their clauses, such as ISO 14971, IEC 62304 and IEC 62366-1.</td><td data-label="For example">18 standards and regulations</td><td data-label="Builds on"><a href="#pkg-documents">documents</a></td></tr>
+            <tr id="pkg-documents" data-import="memo_artifacts_core"><th scope="row"><a href="https://github.com/memoarchitect/memo/tree/main/packages/documents">documents</a></th><td data-label="Contains">Controlled artifacts, document sections and tracing to the clauses of a standard.</td><td data-label="For example"><code>ControlledArtifact</code>, <code>DocumentDefinition</code>, <code>StandardClause</code></td><td data-label="Builds on"><a href="#pkg-core">core</a></td></tr>
+            <tr id="pkg-diagrams" data-import="memo_viewpoints_definitions_diagrams"><th scope="row"><a href="https://github.com/memoarchitect/memo/tree/main/packages/diagrams">diagrams</a></th><td data-label="Contains">Diagram types: viewpoints, view definitions, layout and matrices.</td><td data-label="For example"><code>MemoViewpoint</code>, <code>MemoInternalBlockView</code>, <code>MemoTraceabilityMatrixView</code></td><td data-label="Builds on"><a href="#pkg-core">core</a></td></tr>
+            <tr id="pkg-core" data-import="memo_core_common"><th scope="row"><a href="https://github.com/memoarchitect/memo/tree/main/packages/core">core</a></th><td data-label="Contains">Identity, relationships, consistency rules, terms, units and quantities.</td><td data-label="For example"><code>MemoRelationship</code>, <code>DerivesFrom</code>, <code>Validates</code></td><td data-label="Builds on">Nothing</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="technical-section" id="install">
+        <div class="section-title"><h2>Which one to install</h2></div>
+        <table class="data-table">
+          <thead><tr><th scope="col">You want to</th><th scope="col">Install</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Model a device</th><td data-label="Install"><code>ontology</code> and <code>methodology-default</code></td></tr>
+            <tr><th scope="row">Use only one part, for example risk management</th><td data-label="Install">That package, for example <code>risk</code>. What it builds on comes with it</td></tr>
+            <tr><th scope="row">Name the body structure that a step acts on</th><td data-label="Install">The <a href="#anatomy">anatomy</a> of that body system, for example <code>extension-anatomy-cardiovascular</code></td></tr>
+            <tr><th scope="row">Check a model, or work with MEMO Architect</th><td data-label="Install"><a href="memo.html#install">Tools</a> or <a href="memo-architect.html#install">Architect</a>. The ontology comes with them</td></tr>
+          </tbody>
+        </table>
+        <div class="install-grid">
+          <div>
+            <h3>All of MEMO</h3>
+            <div class="terminal-block">
+              <div class="terminal-header"><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-title">terminal</span></div>
+              <pre class="terminal-body"><span class="t-prompt">$</span> <span class="t-cmd">npm install --save-exact @memoarchitect/ontology@1.3.0 \
+    @memoarchitect/methodology-default@1.3.0</span></pre>
+            </div>
+          </div>
+          <div>
+            <h3>One package</h3>
+            <div class="terminal-block">
+              <div class="terminal-header"><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-title">terminal</span></div>
+              <pre class="terminal-body"><span class="t-prompt">$</span> <span class="t-cmd">npm install --save-exact @memoarchitect/risk@1.3.0</span></pre>
+            </div>
+          </div>
+        </div>
+        <p class="fine-print">
+          On npm each name starts with <code>@memoarchitect/</code>, and on <a href="https://memoarchitect.com/memo/how-to/install/kpar/">Sysand</a> with <code>memoarchitect/memo-</code>.
+          Each package has its own version. Packages with the same first number work together, and
+          <a href="https://memoarchitect.com/memo/reference/versions/">one table</a> lists the versions that were tested as a set.
+        </p>
+      </section>
+
+      <section class="technical-section" id="extend">
+        <div class="section-title"><h2>Extend a package</h2></div>
+        <p class="model-overview-lede">Specialize one of its types in a package of your own. You do not copy MEMO or change it, so you can still update.</p>
+        <div class="terminal-block">
+              <div class="terminal-header"><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-title">my-company-risk.sysml</span></div>
+              <pre class="terminal-body">package my_company_risk {
+    private import memo_assurance_safety_risk::*;
+
+    item def BatteryHazard specializes Hazard {
+        attribute cellChemistry : ScalarValues::String;
+    }
+}</pre>
+            </div>
+        <p class="after-terminal"><code>BatteryHazard</code> is a hazard like any other: tables and documents that list hazards include it. <a href="https://memoarchitect.com/memo/ontology/extensions/authoring/">Create an extension</a></p>
+      </section>
+
+      <section class="technical-section" id="separate" aria-label="Added when you need them">
+        <div class="section-title"><h2>Added when you need them</h2></div>
+        <p class="model-overview-lede">These packages do not come with the ontology.</p>
+        <table class="data-table">
+          <thead><tr><th scope="col">Package</th><th scope="col">Why it is separate</th></tr></thead>
+          <tbody>
+            <tr id="anatomy"><th scope="row"><a href="https://memoarchitect.com/memo/ontology/extensions/anatomy/">extension-anatomy</a></th><td data-label="Why it is separate">More than 100,000 structures of the Foundational Model of Anatomy, in packages by body system: cardiovascular, nervous, musculoskeletal, integumentary, endocrine, digestive, respiratory, urinary, reproductive, body regions, and general. Add the ones your model uses, or all of them with <code>extension-anatomy</code>.</td></tr>
+            <tr><th scope="row"><a href="memo.html#methodology">methodology-default</a></th><td data-label="Why it is separate">A project chooses its methodology.</td></tr>
+            <tr><th scope="row"><a href="memo.html#tools">tools</a></th><td data-label="Why it is separate">It is a program, not a model.</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <section class="technical-section" id="upgrade">
+        <div class="section-title"><h2>Coming from MEMO 1.2</h2></div>
+        <p class="model-overview-lede">
+          Almost every model works as it is, because <code>import memo::*</code> still gives the whole ontology.
+          Three cases need a change, and one command makes it:
+        </p>
+        <div class="terminal-block">
+              <div class="terminal-header"><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-dot"></span><span class="terminal-title">terminal</span></div>
+              <pre class="terminal-body"><span class="t-prompt">$</span> <span class="t-cmd">memo upgrade</span></pre>
+            </div>
+        <div class="plain-grid three">
+          <article><h3>Editors that read folders</h3><p>The definitions are now in one folder for each package. The command adds the folders to a <code>syside.toml</code>.</p></article>
+          <article><h3>Anatomy through clinical</h3><p>The clinical package no longer installs the body structures. The command adds the body systems your model uses.</p></article>
+          <article><h3>Logical ports with AADL values</h3><p>AADL moved to the implementation layer. The command names <code>AADL::Feature</code> on a logical port that sets a value such as <code>Latency</code>.</p></article>
+        </div>
+        <p class="after-terminal"><code>memo upgrade</code> is a command of MEMO Architect. With the tools alone, install the new packages and run <code>memo migrate</code>. <a href="releases.html#release-1-3">What is new in 1.3</a></p>
+      </section>
+    </main>
+    </div>
+
+    <footer class="site-footer">
+      <div class="footer-inner">
+        <div class="footer-brand">
+          <img src="assets/memo-mark.png" alt="meMO" width="80" height="64">
+        </div>
+        <div class="footer-group">
+          <h2>Ontology</h2>
+          <a href="memo.html">Ontology &amp; Tools</a>
+          <a href="packages.html">Packages</a>
+          <a href="https://memoarchitect.com/memo/">Documentation</a>
+          <a href="https://memoarchitect.com/memo/getting-started/">Getting started</a>
+          <a href="https://github.com/memoarchitect/memo">GitHub repository</a>
+          <a href="releases.html">Release notes</a>
+        </div>
+        <div class="footer-group">
+          <h2>Architect</h2>
+          <a href="memo-architect.html">MEMO Architect</a>
+          <a href="https://memoarchitect.com/memo-architect/">Documentation</a>
+          <a href="memo-architect.html#install">Install</a>
+          <a href="https://github.com/memoarchitect/memo-architect">GitHub repository</a>
+          <a href="https://memoarchitect.com/memo-architect/release-notes/">Release notes</a>
+        </div>
+        <div class="footer-group">
+          <h2>Explore</h2>
+          <a href="examples.html">Examples &amp; Case Studies</a>
+          <a href="talks.html">Talks &amp; Articles</a>
+          <a href="https://memoarchitect.com/blog/">Blog</a>
+          <a href="attributions.html">Attributions</a>
+        </div>
+        <div class="footer-group">
+          <h2>Community</h2>
+          <a href="community.html">About the community</a>
+          <a href="https://github.com/orgs/memoarchitect/discussions">Discussions</a>
+          <a href="https://github.com/memoarchitect/community/discussions/categories/announcements">Announcements</a>
+          <a href="community.html#join-a-conversation">Contribute</a>
+        </div>
+        <div class="footer-copy">MIT License &middot; MEMO 1.3.0</div>
+      </div>
+    </footer>
+  <!-- Statcounter (invisible): page-view counts for memoarchitect.com -->
+  <script type="text/javascript">
+  var sc_project=13358161;
+  var sc_invisible=1;
+  var sc_security="22784a47";
+  </script>
+  <script type="text/javascript" src="https://www.statcounter.com/counter/counter.js" async></script>
+  <noscript><img src="https://c.statcounter.com/13358161/0/22784a47/1/" alt="" width="1" height="1" style="position:absolute;left:-9999px" referrerpolicy="no-referrer-when-downgrade"></noscript>
+  <!-- End of Statcounter -->
+    <script type="module" src="side-menu.js?v=3897ba24a7"></script>
+    <script type="module" src="packages.js?v=9e9c56ff3e"></script>
+    <script type="module" src="top-menu.js?v=4a1b0a8351"></script>
+  </body>
+</html>

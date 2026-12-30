@@ -6,7 +6,7 @@
     <title>meMO Attributions | Sources and licenses</title>
     <meta name="description" content="The authors, sources and licenses of the content in meMO, and the standards, methods and tools it is based on.">
     <link rel="icon" type="image/png" href="assets/favicon.png">
-    <link rel="stylesheet" href="styles.css?v=ff00eccb9c">
+    <link rel="stylesheet" href="styles.css?v=d3b37aca09">
   </head>
   <body>
     <header class="topbar">
@@ -19,6 +19,7 @@
           <button type="button" aria-expanded="false" aria-controls="nav-ontology" aria-label="More on Ontology and Tools"></button>
           <ul id="nav-ontology">
             <li><a href="memo.html#about">About</a></li>
+            <li><a href="packages.html">Packages</a></li>
             <li><a href="memo.html#install">Install</a></li>
             <li><a href="https://memoarchitect.com/memo/">Documentation</a></li>
             <li><a href="https://memoarchitect.com/memo/getting-started/">Getting started</a></li>
@@ -80,18 +81,18 @@
         <p class="model-overview-lede">These works keep their own licenses. The MIT License of MEMO does not apply to them.</p>
         <div class="detail-grid credit-grid">
           <article>
-            <small>Ontology &middot; AADL</small>
+            <small>Implementation package &middot; AADL</small>
             <h2><a href="https://github.com/Systems-Modeling/SysML-v2-AADL-Release">SysML v2 Library for AADL</a></h2>
             <p><strong>Authors:</strong> Jerome Hugues (Galois Inc.), Joe Seibel and Lutz Wrage (CMU/SEI) and Pierre Dissaux (Ellidiss), of the OMG Real-Time, Embedded, and Safety-Critical Systems Working Group.</p>
             <p><strong>License:</strong> <a href="https://creativecommons.org/licenses/by-nd/4.0/">CC BY-ND 4.0</a>.</p>
-            <p><strong>Changes:</strong> none. MEMO includes copies of the library files. The <a href="https://github.com/memoarchitect/memo/blob/main/externals/sysmlv2-aadl/NOTICE.md">notice</a> names the exact version.</p>
+            <p><strong>Changes:</strong> none. MEMO includes copies of the library files. The <a href="https://github.com/memoarchitect/memo/blob/main/packages/implementation/externals/sysmlv2-aadl/NOTICE.md">notice</a> names the exact version.</p>
           </article>
           <article>
-            <small>Ontology &middot; Anatomy extension</small>
+            <small>Anatomy packages</small>
             <h2><a href="https://github.com/uw-sig/FMA">Foundational Model of Anatomy 5.1.0</a></h2>
             <p><strong>Author:</strong> Structural Informatics Group, University of Washington.</p>
             <p><strong>License:</strong> <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>.</p>
-            <p><strong>Changes:</strong> MEMO converted a part of the model from OWL to SysML v2 and added a few structures of its own. The <a href="https://github.com/memoarchitect/memo/blob/main/extensions/anatomy/NOTICE.md">notice</a> lists the changes. The gastric bypass example includes an extract.</p>
+            <p><strong>Changes:</strong> MEMO converted the classes of the model from OWL to SysML v2, divided them into packages by body system and added a few structures of its own. The <a href="https://github.com/memoarchitect/memo/blob/main/extensions/anatomy/NOTICE.md">notice</a> lists the changes.</p>
           </article>
           <article>
             <small>Tools &middot; Units and grammar</small>
@@ -133,6 +134,7 @@
             <tr><th scope="row"><a href="https://github.com/niklasvh/html2canvas">html2canvas</a></th><td data-label="Author">Niklas von Hertzen</td><td data-label="License">MIT</td></tr>
             <tr><th scope="row"><a href="https://github.com/cure53/DOMPurify">DOMPurify</a></th><td data-label="Author">Cure53 and other contributors</td><td data-label="License">Apache 2.0 or MPL 2.0</td></tr>
             <tr><th scope="row"><a href="https://github.com/dolanmiu/docx">docx</a></th><td data-label="Author">Dolan Miu</td><td data-label="License">MIT</td></tr>
+            <tr><th scope="row"><a href="https://github.com/eemeli/yaml">yaml</a></th><td data-label="Author">Eemeli Aro</td><td data-label="License">ISC</td></tr>
           </tbody>
         </table>
         <h3 class="credit-heading">Adapted source code</h3>
@@ -244,6 +246,7 @@
         <div class="footer-group">
           <h2>Ontology</h2>
           <a href="memo.html">Ontology &amp; Tools</a>
+          <a href="packages.html">Packages</a>
           <a href="https://memoarchitect.com/memo/">Documentation</a>
           <a href="https://memoarchitect.com/memo/getting-started/">Getting started</a>
           <a href="https://github.com/memoarchitect/memo">GitHub repository</a>
@@ -271,7 +274,7 @@
           <a href="https://github.com/memoarchitect/community/discussions/categories/announcements">Announcements</a>
           <a href="community.html#join-a-conversation">Contribute</a>
         </div>
-        <div class="footer-copy">MIT License &middot; MEMO 1.1.0</div>
+        <div class="footer-copy">MIT License &middot; MEMO 1.3.0</div>
       </div>
     </footer>
   <!-- Statcounter (invisible): page-view counts for memoarchitect.com -->
