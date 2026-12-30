@@ -6,7 +6,7 @@
     <title>meMO Release notes | What changed in each release</title>
     <meta name="description" content="What changed in each meMO release, what breaks, and how to move across it.">
     <link rel="icon" type="image/png" href="assets/favicon.png">
-    <link rel="stylesheet" href="styles.css?v=d3b37aca09">
+    <link rel="stylesheet" href="styles.css?v=b90d10a4ac">
   </head>
   <body>
     <header class="topbar">
@@ -66,7 +66,7 @@
         <p class="eyebrow">Release notes</p>
         <h1>What changed in each release<span>.</span></h1>
         <p class="lede">
-          MEMO follows <a href="https://semver.org/">semantic versioning</a>. From 1.3 each package has its own
+          MEMO follows <a href="https://semver.org/">semantic versioning</a>. From 2.0 each package has its own
           version, and packages with the same first number work together. The version of the ontology is the MEMO version.
           Before 1.0 a breaking change to the ontology raised the <strong>minor</strong> number.
           Each release is tagged in the repositories, so the version a model was written against can always be checked out.
@@ -74,43 +74,66 @@
       </section>
 
       <aside class="stability-notice" aria-label="Release notice">
-        <strong>1.3.0 is the current stable release.</strong>
+        <strong>2.0.0 is the current stable release.</strong>
         This page gives the main changes. For every release, with migration steps, read the
         <a href="https://memoarchitect.com/memo/release-notes/">ontology and tools release notes</a>
         and the <a href="https://memoarchitect.com/memo-architect/release-notes/">Architect release notes</a>.
-        All packages follow Semantic Versioning across 1.x.
+        A model that works with 2.0 works with every later 2.x release.
       </aside>
 
-      <section class="technical-section" id="release-1-3">
+      <section class="technical-section" id="release-2-0">
         <div class="section-title">
           <p class="eyebrow">Stable release &middot; Semantic Versioning</p>
-          <h2>MEMO 1.3.0</h2>
+          <h2>MEMO 2.0.0</h2>
         </div>
         <p>
-          The ontology is now one package for each layer and discipline. Almost every model made with 1.2 works as it is.
-          Update a project with <code>memo upgrade</code>. <a href="packages.html">See the packages</a>
+          The ontology is organized as its V-model, with one package for each layer and discipline, and one name for each thing.
+          Run <code>memo upgrade</code> in your project: it brings a model from any 1.x version to 2.0 and lists each change.
+          A model that imports <code>memo::*</code> and uses the common types, such as <code>System</code> and <code>Hazard</code>, needs no change.
+          <a href="packages.html">See the packages</a>
         </p>
-        <h3>May need a change</h3>
+        <h3>Breaking</h3>
         <div class="detail-grid">
           <article>
-            <small>Editors</small>
-            <h2>Definitions are in more folders</h2>
+            <small>Names</small>
+            <h2>One name for each thing</h2>
             <p>
-              <code>memo upgrade</code> adds the folders of the new packages to a <code>syside.toml</code>. Another program that reads folders needs them too.
+              <code>Interface</code> is now <code>MemoInterface</code>, <code>LogicalExchange</code> is <code>LogicalTransfer</code> and <code>MemoRequirement</code> is <code>Requirement</code>. <a href="https://memoarchitect.com/memo/reference/stability/#moving-to-20">All names that changed</a>
+            </p>
+          </article>
+          <article>
+            <small>Relationships</small>
+            <h2>One way to write a relationship</h2>
+            <p>
+              The 100 keywords that repeated a relationship type, such as <code>#mitigates</code>, are gone. Write the type: <code>connection a : Mitigates</code>.
+            </p>
+          </article>
+          <article>
+            <small>Attributes</small>
+            <h2>Elements have only their own attributes</h2>
+            <p>
+              A risk no longer has a part number, and only a <code>CriticalTask</code> has a potential harm. The upgrade keeps the values that your model sets.
+            </p>
+          </article>
+          <article>
+            <small>Removed</small>
+            <h2>Records that nothing read</h2>
+            <p>
+              <code>ModelingPattern</code>, <code>Archetype</code>, <code>ResolvedMethodology</code> and the element and relation usage rules are gone.
             </p>
           </article>
           <article>
             <small>Clinical</small>
             <h2>Anatomy is no longer installed with clinical</h2>
             <p>
-              A project adds the body systems it uses, such as <code>extension-anatomy-digestive</code>. The command adds them.
+              A project lists the body systems it uses, such as <code>extension-anatomy-digestive</code>. The upgrade adds them.
             </p>
           </article>
           <article>
             <small>AADL</small>
             <h2>Logical ports no longer have AADL values</h2>
             <p>
-              AADL describes software at run time, so it moved to the implementation layer. The command names <code>AADL::Feature</code> on a logical port that sets one.
+              AADL describes software at run time, so it is in the implementation layer. The upgrade names <code>AADL::Feature</code> on a logical port that sets one.
             </p>
           </article>
         </div>
@@ -120,42 +143,42 @@
             <small>Ontology</small>
             <h2>Install or extend one package</h2>
             <p>
-              18 packages: the layers, the disciplines, clinical and the basic elements. <code>import memo::*</code> brings in all of them, now also clinical procedures.
+              18 packages for the layers, the disciplines, clinical and the foundation. <code>import memo::*</code> brings in all of them.
             </p>
           </article>
           <article>
-            <small>Architect</small>
-            <h2>Architect uses the ontology it comes with</h2>
+            <small>Clinical and risk</small>
+            <h2>Two extensions are part of the ontology</h2>
             <p>
-              When a project lists another version, Architect names both and the command that updates the project. A release opened from the history keeps its own version.
-            </p>
-          </article>
-          <article>
-            <small>Upgrade</small>
-            <h2>Every version brings its script</h2>
-            <p>
-              <code>memo upgrade</code> runs the scripts of all versions in between, so a project can skip versions. It names every change it makes.
+              Clinical procedures and the extended risk records come with <code>memo::*</code>. <code>extension-risk-analysis</code> is no longer published.
             </p>
           </article>
           <article>
             <small>Risk</small>
-            <h2>Risk analysis is part of the risk package</h2>
+            <h2>Residual risk is checked</h2>
             <p>
-              <code>extension-risk-analysis</code> is deprecated and only passes the content on.
+              The rules now also look at a <code>Risk</code> that states its residual estimate itself, so a model can have new findings.
             </p>
           </article>
           <article>
-            <small>Human factors</small>
-            <h2>Critical tasks have a type</h2>
+            <small>Architect</small>
+            <h2>The same pages and features</h2>
             <p>
-              <code>CriticalTask</code> and <code>HazardRelatedUseScenario</code> hold what only they need. The old attributes work until 2.0.
+              Architect always uses the ontology it comes with. If a project lists another version, Architect names both.
             </p>
           </article>
           <article>
             <small>Versions</small>
             <h2>Each package has its own version</h2>
             <p>
-              A release publishes the packages that changed. <a href="https://memoarchitect.com/memo/reference/versions/">One table</a> lists the set that was tested together.
+              Packages with the same first number work together. <a href="https://memoarchitect.com/memo/reference/versions/">One table</a> lists the set that was tested.
+            </p>
+          </article>
+          <article>
+            <small>Tools</small>
+            <h2><code>memo migrate</code> works without Architect</h2>
+            <p>
+              <code>memo validate</code> also works with SysIDE when a project has its own <code>syside.toml</code>.
             </p>
           </article>
         </div>
@@ -1144,7 +1167,7 @@
           <a href="https://github.com/memoarchitect/community/discussions/categories/announcements">Announcements</a>
           <a href="community.html#join-a-conversation">Contribute</a>
         </div>
-        <div class="footer-copy">MIT License &middot; MEMO 1.3.0</div>
+        <div class="footer-copy">MIT License &middot; MEMO 2.0.0</div>
       </div>
     </footer>
   <!-- Statcounter (invisible): page-view counts for memoarchitect.com -->

@@ -54,7 +54,7 @@ for (const name of htmlFiles) {
     }
     if (!html.includes(product.docsUrl)) failures.push(`${name}: missing its documentation URL ${product.docsUrl}`);
     if (!html.includes(product.repoUrl)) failures.push(`${name}: missing its GitHub repository URL ${product.repoUrl}`);
-    if (!html.includes('1.0 stability guarantee.')) failures.push(`${name}: missing the 1.0 stability guarantee notice`);
+    if (!html.includes('Stability guarantee.')) failures.push(`${name}: missing the Stability guarantee notice`);
   }
   for (const [, packageName, version] of html.matchAll(/(@memoarchitect\/[a-z-]+)@(\d+\.\d+\.\d+)/g)) {
     const expected = pkg.memoVersions[packageName.split('/')[1]] ?? pkg.memoVersions.ontology;

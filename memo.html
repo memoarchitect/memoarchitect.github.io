@@ -6,7 +6,7 @@
     <title>meMO Ontology &amp; Tools</title>
     <meta name="description" content="The MEMO ontology is a SysML v2 library of medical-device definitions. The memo command reads a model and checks it against the MEMO rules.">
     <link rel="icon" type="image/png" href="assets/favicon.png">
-    <link rel="stylesheet" href="styles.css?v=d3b37aca09">
+    <link rel="stylesheet" href="styles.css?v=b90d10a4ac">
   </head>
   <body>
     <header class="topbar">
@@ -143,7 +143,7 @@
             <span class="terminal-dot"></span>
             <span class="terminal-title">terminal</span>
           </div>
-          <pre class="terminal-body"><span class="t-prompt">$</span> <span class="t-cmd">npm install --save-exact @memoarchitect/tools@1.3.0</span>
+          <pre class="terminal-body"><span class="t-prompt">$</span> <span class="t-cmd">npm install --save-exact @memoarchitect/tools@2.0.0</span>
 <span class="t-prompt">$</span> <span class="t-cmd">npx memo --help</span></pre>
         </div>
             <p><a href="https://www.npmjs.com/package/@memoarchitect/tools">Tools on npm</a></p>
@@ -157,16 +157,16 @@
             <span class="terminal-dot"></span>
             <span class="terminal-title">terminal</span>
           </div>
-          <pre class="terminal-body"><span class="t-prompt">$</span> <span class="t-cmd">npm install --save-exact @memoarchitect/ontology@1.3.0 \
-    @memoarchitect/methodology-default@1.3.0</span></pre>
+          <pre class="terminal-body"><span class="t-prompt">$</span> <span class="t-cmd">npm install --save-exact @memoarchitect/ontology@2.0.0 \
+    @memoarchitect/methodology-default@2.0.0</span></pre>
         </div>
             <p><a href="https://www.npmjs.com/package/@memoarchitect/ontology">Ontology on npm</a>, or <a href="https://memoarchitect.com/memo/how-to/install/kpar/">install with Sysand</a></p>
           </div>
         </div>
         <p class="after-terminal">You need only one part, or the anatomy of one body system? See <a href="packages.html#install">which package to install</a>.</p>
         <p class="fine-print">
-          <strong>1.0 stability guarantee.</strong> The ontology and tools follow Semantic Versioning. Definitions, relationships,
-          commands, compiled JSON schemas, rules and file layouts stay backwards-compatible across 1.x releases.
+          <strong>Stability guarantee.</strong> The ontology and tools follow Semantic Versioning. Definitions, relationships,
+          commands, compiled JSON schemas, rules and file layouts stay backwards-compatible across 2.x releases.
           Pin an exact version in <code>package.json</code> for reproducible CI and regulatory builds. See the <a href="releases.html">release notes</a>.
         </p>
       </section>
@@ -214,15 +214,15 @@
           </article>
         </div>
         <h3 class="credit-heading">Packages in the ontology</h3>
-        <p class="after-terminal"><code>import memo::*</code> gives you all of them. You can also install or extend one alone. <a href="packages.html">See what each package holds</a></p>
+        <p class="after-terminal"><code>import memo::*</code> gives you all of them. The packages follow the V-model above, and you can install or extend one alone. <a href="packages.html">See what each package holds</a></p>
           <table class="data-table">
             <thead><tr><th scope="col">Packages</th><th scope="col">Contents</th></tr></thead>
             <tbody>
-              <tr><th scope="row"><small>What the device is and does</small><a href="packages.html#layers">Layers</a></th><td data-label="Contents">Operational, functional, logical, implementation and realization, and <code>architecture</code>, which spans them</td></tr>
-              <tr><th scope="row"><small>Why the design is acceptable</small><a href="packages.html#disciplines">Disciplines</a></th><td data-label="Contents">Requirements, risk, cybersecurity, human factors and verification, and <code>assurance</code>, which spans them</td></tr>
+              <tr><th scope="row"><small>What the device is and does</small><a href="packages.html#layers">Layers</a></th><td data-label="Contents">Operational, functional, logical, implementation and realization, and <code>architecture</code>, which spans them with decisions, variants and stakeholders</td></tr>
+              <tr><th scope="row"><small>Why the design is acceptable</small><a href="packages.html#disciplines">Disciplines</a></th><td data-label="Contents">Requirements, risk, cybersecurity, human factors, and verification and validation, and <code>assurance</code>, which spans them with traceability, quality gates and change control</td></tr>
               <tr><th scope="row"><small>The clinical domain</small><a href="packages.html#clinical">Clinical</a></th><td data-label="Contents">Clinical procedures, indications and instruments, and the root type of anatomy</td></tr>
-              <tr><th scope="row"><small>Shared by all</small><a href="packages.html#basics">Basic elements</a></th><td data-label="Contents">Core, diagrams, documents and standards: identity, relationships, units, controlled artifacts, viewpoints and clauses</td></tr>
-              <tr><th scope="row"><small>Added when you need them</small><a href="packages.html#separate">Separate packages</a></th><td data-label="Contents">The default methodology with its profiles, patterns, workflows and gates, and human anatomy by body system</td></tr>
+              <tr><th scope="row"><small>Shared by all</small><a href="packages.html#foundation">Foundation</a></th><td data-label="Contents">Core, diagrams, documents and standards: elements, relationships, units, controlled artifacts, viewpoints and clauses</td></tr>
+              <tr><th scope="row"><small>Added when you need them</small><a href="packages.html#separate">Separate packages</a></th><td data-label="Contents">The default methodology with its modeling steps and profiles, and human anatomy by body system</td></tr>
             </tbody>
           </table>
         <h3 class="credit-heading">Relationships by discipline</h3>
@@ -246,20 +246,20 @@
         <p class="model-overview-lede">A structure to start from, so that you do not begin with an empty model. It is a package of its own, <code>methodology-default</code>: import <code>memo_methodology::*</code> to use it.</p>
         <div class="plain-grid">
           <article>
-            <h3>Scope in proportion to risk</h3>
-            <p><code>ResolvedMethodology</code> sets the scope of the work by software safety class (A, B or C) and lifecycle stage.</p>
+            <h3>Scope</h3>
+            <p><code>MethodologyDefinition</code> names the packages, standards, artifacts and viewpoints that a project works with.</p>
           </article>
           <article>
-            <h3>Viewpoints</h3>
-            <p>ISO/IEC/IEEE 42010 viewpoints for each audience and workflow stage. A view binds that intent to content.</p>
+            <h3>Viewpoints for each role</h3>
+            <p>ISO/IEC/IEEE 42010 viewpoints for each audience. <code>RoleView</code> says which ones a role sees. A view binds that intent to content.</p>
           </article>
           <article>
             <h3>Rules and gates</h3>
-            <p><code>ElementUsageRule</code> and <code>RelationUsageRule</code> say how strongly something is required. Each <code>QualityGate</code> has its exit criteria.</p>
+            <p><code>RulePolicy</code> tailors a rule, a standard or a layer, with its rationale and approval. Each <code>QualityGate</code> has its pass criteria.</p>
           </article>
           <article>
             <h3>Project binding</h3>
-            <p><code>ModelMethodBinding</code> ties a project to its method, with patterns and archetypes to reuse.</p>
+            <p><code>ModelMethodBinding</code> ties a model to its methodology and adds the rule policies of the project.</p>
           </article>
         </div>
       </section>
@@ -386,7 +386,7 @@ Errors (1):
           <a href="https://github.com/memoarchitect/community/discussions/categories/announcements">Announcements</a>
           <a href="community.html#join-a-conversation">Contribute</a>
         </div>
-        <div class="footer-copy">MIT License &middot; MEMO 1.3.0</div>
+        <div class="footer-copy">MIT License &middot; MEMO 2.0.0</div>
       </div>
     </footer>
   <!-- Statcounter (invisible): page-view counts for memoarchitect.com -->

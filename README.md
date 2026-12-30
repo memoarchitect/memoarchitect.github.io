@@ -69,6 +69,6 @@ site stops at memoarchitect.com.
 
 ## Release alignment
 
-The website version matches the MEMO Architect version. MEMO Ontology and MEMO
-Tools can have a different patch version, but all three packages align on major
-and minor versions.
+The website version matches the MEMO Architect version. Each package of MEMO has
+its own version, and all of them share the first number. `memoVersions` in
+`package.json` holds the versions that the install commands name.
