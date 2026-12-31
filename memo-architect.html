@@ -225,7 +225,7 @@ WHERE h.name = 'Opioid over infusion' RETURN c.name</pre>
         <div class="section-title">
           <h2>Install</h2>
         </div>
-        <p class="model-overview-lede">Requires Node.js 26 or later and a <a href="https://memoarchitect.com/memo/how-to/install/compilers/">SysML v2 compiler</a>. Run these commands in the folder of your model.</p>
+        <p class="model-overview-lede">Requires <strong>Node.js 26 or later</strong> and a <a href="https://memoarchitect.com/memo/how-to/install/compilers/">SysML v2 compiler</a>. Run these commands in the folder of your model.</p>
         <div class="terminal-block">
           <div class="terminal-header">
             <span class="terminal-dot"></span>
@@ -233,10 +233,13 @@ WHERE h.name = 'Opioid over infusion' RETURN c.name</pre>
             <span class="terminal-dot"></span>
             <span class="terminal-title">terminal</span>
           </div>
-          <pre class="terminal-body"><span class="t-prompt">$</span> <span class="t-cmd">npm install --save-exact @memoarchitect/architect@2.0.0 @memoarchitect/tools@2.0.0</span>
+          <pre class="terminal-body"><span class="t-prompt">$</span> <span class="t-cmd">node --version</span>
+<span class="t-out">v26 or later</span>
+<span class="t-prompt">$</span> <span class="t-cmd">npm install --save-exact @memoarchitect/architect@2.0.0 @memoarchitect/tools@2.0.0</span>
 <span class="t-prompt">$</span> <span class="t-cmd">npx memo dashboard</span>
 <span class="t-out">&rarr; open http://127.0.0.1:3000</span></pre>
         </div>
+        <p class="after-terminal">Keep the version number in the command. With an older Node.js and no version number, npm installs an old Architect without saying so.</p>
         <p class="after-terminal">
           <a href="memo.html#tools">MEMO Tools</a> provides the <code>memo</code> command. Architect always uses the <a href="packages.html">ontology</a> it comes with.
           <a href="https://www.npmjs.com/package/@memoarchitect/architect">Architect on npm</a>.
